@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:17:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:14:00 +0900</lastBuildDate>
+    <item>
+      <title>DRAMは2027年にさらに逼迫へ　マイクロンが需給見通しを示し、買い手の調達は希望量の半分に</title>
+      <link>https://invest.pug-o.jp/news/dram-supply-tightening-2027-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/dram-supply-tightening-2027-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
+      <description>米メモリ大手マイクロン・テクノロジーの経営陣は、2027年と2028年のメモリ需給が2026年よりさらに逼迫するとの見通しを示した。日本経済新聞の11月29日朝刊によると、DRAMは2027年にさらに逼迫し、買い手が希望する量の半分しか調達できない状況になっている。AI向けデータセンターの需要が拡大する一方、新工場の稼働は2027年半ば以降で、供給の立ち上がりには時間がかかるとしている。</description>
+    </item>
+    <item>
+      <title>ビットコイン、11月は約23.5％安で終了へ　2022年6月以来の大幅な月間下落</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-november-recap-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-recap-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
+      <description>ビットコインは11月を大幅な下落で終えようとしている。11月28日遅くの価格は5万9,309ドルで、月初の7万7,520.89ドルから23.49％の下落となった。11月4日に8万668.65ドルまで上昇した後、21日には5万5,711.45ドルまで下げ、月内の高値から安値までの下落率は30.94％に達した。市場心理を示すCrypto Fear &amp; Greed Indexは28日に10となり、極度の</description>
+    </item>
     <item>
       <title>ビットコイン、29日朝も5万9,000ドル台で推移　現物ETFは8営業日連続の純流出</title>
       <link>https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/boj-december-hike-skip-view-ueda-nagoya-1129.html</guid>
       <pubDate>Sun, 29 Nov 2026 13:00:00 +0900</pubDate>
       <description>TBS CROSS DIG with Bloombergの記事は、足もとの株価下落を受け、日銀が12月の金融政策決定会合では追加利上げを見送り、2027年1月へ先送りするとの見方を示した。記事の筆者は、金融環境が引き締まるなかで株価下落に拍車をかける恐れのある政策変更を急ぐ理由に乏しいと指摘しつつ、金融政策の正常化を進める方針は維持されるとの見方も示している。当面の注目点として、11月30日に名古</description>
-    </item>
-    <item>
-      <title>米ユナイテッド・フィデリティ銀行が破綻　2年余りで最大規模、ファースト・シチズンズが引き継ぎ</title>
-      <link>https://invest.pug-o.jp/news/united-fidelity-bank-failure-1129.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/united-fidelity-bank-failure-1129.html</guid>
-      <pubDate>Sun, 29 Nov 2026 13:00:00 +0900</pubDate>
-      <description>米規制当局は2026年11月27日、インディアナ州を拠点とするユナイテッド・フィデリティ・バンクを閉鎖した。米国の銀行破綻としては、2024年4月のリパブリック・ファースト・バンク以来、2年余りで最大規模となる。米通貨監督庁（OCC）は同行について「安全性または健全性を欠く状態」にあり、債務を履行できない可能性が高いと説明し、連邦預金保険公社（FDIC）に管理を移管した。ファースト・シチズンズ・バ</description>
-    </item>
-    <item>
-      <title>金は3,670ドル台へ反発、銀は7%高の44ドル台　貴金属そろって上昇</title>
-      <link>https://invest.pug-o.jp/news/gold-silver-rebound-1128.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/gold-silver-rebound-1128.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <description>27日の貴金属市場では金と銀がそろって大きく反発した。金は前日比で2.5%前後上昇し、1オンス＝3,670ドル台まで戻した。銀は7%前後上昇し、44ドル台をつけた。テクノロジー株の持ち直しで、損失補填のための金売りが一服したとの見方が報じられている。</description>
     </item>
   </channel>
 </rss>
