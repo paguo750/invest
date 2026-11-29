@@ -717,6 +717,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-black-friday-rally-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-saturday-close-59373-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-1647-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -998,6 +1013,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ビットコイン現物ETF.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>
