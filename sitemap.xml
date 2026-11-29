@@ -732,6 +732,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/rimawarikun-senior-tech-mansion-7th-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-december-events-jobs-fomc-cpi-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -788,6 +798,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ETF.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/FOMC.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>
@@ -972,6 +987,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/シニアテックマンション.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/ジャパンリアルエステイト投資法人.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -1147,6 +1167,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/利回りくん.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/原油.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -1298,6 +1323,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米長期金利.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/米雇用統計.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>

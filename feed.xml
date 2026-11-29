@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:16:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:13:00 +0900</lastBuildDate>
     <item>
       <title>三井不動産、イベント制作のイーキューブを12月に買収へ　スタジアム・アリーナ事業に制作機能を取り込む</title>
       <link>https://invest.pug-o.jp/news/mitsui-fudosan-ecube-acquisition-1129.html</link>
@@ -40,6 +40,20 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/commosus-minamiazabu-fund173-1129.html</guid>
       <pubDate>Sun, 29 Nov 2026 05:00:00 +0900</pubDate>
       <description>融資型クラウドファンディングのCOMMOSUSは「南麻布プロジェクト（COMMOSUSファンド173号）」を募集している。申込期間は11月26日から11月30日15時までで、募集方式は先着式となっている。想定利回りは年7.0%、運用期間は約9カ月、募集金額は3億8,000万円。貸付の対象は港区南麻布の土地建物で、抵当権第1順位の担保が設定され、LTVは72%とされている。想定利回りと元本は保証され</description>
+    </item>
+    <item>
+      <title>12月前半は米雇用統計とFOMC、CPIが集中　雇用統計は12月4日夜、FOMC結果は10日朝に発表</title>
+      <link>https://invest.pug-o.jp/news/us-december-events-jobs-fomc-cpi-1129.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-december-events-jobs-fomc-cpi-1129.html</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 +0900</pubDate>
+      <description>12月前半の米国では、経済指標と金融政策の発表が短い間隔で並ぶ。日本時間12月4日22時30分に11月の米雇用統計が発表され、12月8日から9日にFOMC（米連邦公開市場委員会）が開かれ、結果は日本時間12月10日4時に公表される。同じ12月10日の22時30分には11月の米CPI（消費者物価指数）も発表される。報道によると、市場では12月のFOMCでの0.25％の利上げがほぼ確実視されている。</description>
+    </item>
+    <item>
+      <title>利回りくん、第7期シニアテックマンション「日神デュオステージ桜上水」を11月30日20時から募集　予定利回りは年3.0％</title>
+      <link>https://invest.pug-o.jp/news/rimawarikun-senior-tech-mansion-7th-1129.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/rimawarikun-senior-tech-mansion-7th-1129.html</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 +0900</pubDate>
+      <description>不動産クラウドファンディング「利回りくん」は、新ファンド「第7期シニアテックマンション『日神デュオステージ桜上水』」の募集を2026年11月30日20時から開始する。募集方式は先着順で、予定利回りは年3.0％（税引前）、運用期間は3カ月、募集金額は2,502万円、最低出資額は1万円。対象は東京都杉並区下高井戸にあるマンション「日神デュオステージ桜上水」の1室で、第6期ファンドの再組成ファンドとなる</description>
     </item>
     <item>
       <title>三菱地所物流リート、MJロジパーク岡崎1を53.96億円で取得へ　印西1の売却と入れ替え</title>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-treasury-yields-dollar-1128.html</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
       <description>27日のニューヨーク外国為替市場では、米長期金利の上昇に連れてドル買いが強まった。米10年債利回りは4.88%から4.92%まで上昇し、ドル円は159円60銭まで上昇する場面があった。ユーロはフランスとスペインのインフレ鈍化を受けて売られ、欧州中央銀行（ECB）の追加利上げ観測が後退したと報じられている。</description>
-    </item>
-    <item>
-      <title>ビットコイン、6万1,000ドル台回復後に再び6万ドルを割り込む</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-below-60000-again-1128.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-below-60000-again-1128.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <description>ビットコインは27日、米株式市場の反発とともに一時6万1,000ドル台を回復した後、上げ幅を縮小し、6万ドルを割り込んだ。バイナンスのUSDT市場では5万9,977.92ドルまで下落したと報じられている。27日午前の時点では週間で0.6%高と報じられており、週末の終値がこの水準を維持すれば7週連続の週間下落が止まる流れにある。</description>
-    </item>
-    <item>
-      <title>NY株、短縮取引で3指数そろって上昇して終了　ダウは591ドル高</title>
-      <link>https://invest.pug-o.jp/news/ny-stocks-black-friday-close-1128.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ny-stocks-black-friday-close-1128.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <description>感謝祭明け27日のニューヨーク株式市場は、短縮取引で主要3指数そろって上昇して終えた。ダウ工業株30種平均は前営業日比591.99ドル（1.18%）高の5万774.94ドル、S&amp;P500は114.71ポイント（1.60%）高の7,297.49、ナスダック総合指数は543.70ポイント（2.31%）高の24,129.50だった。週間で大幅に下落していたAI関連銘柄に買い戻しが入ったと報じられている。</description>
     </item>
   </channel>
 </rss>
