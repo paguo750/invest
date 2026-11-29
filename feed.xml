@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:54:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:17:00 +0900</lastBuildDate>
+    <item>
+      <title>ビットコイン、29日朝も5万9,000ドル台で推移　現物ETFは8営業日連続の純流出</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+      <description>ビットコインは29日朝も6万ドルを下回る水準で推移している。29日午前6時35分時点の価格は5万9,175ドルで、前日の朝から584.3ドル下げ、2朝続けて6万ドルの下で朝を迎えた。米国のビットコイン現物ETFからは資金の流出が続いており、27日は3億8,900万ドルの純流出となった。11月23日〜29日の週足は日本時間30日午前9時に確定する。</description>
+    </item>
+    <item>
+      <title>S&amp;P、フランスの格付け見通しを「ネガティブ」に引き下げ　格付けはA+で据え置き</title>
+      <link>https://invest.pug-o.jp/news/sp-france-outlook-negative-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/sp-france-outlook-negative-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+      <description>格付け会社S&amp;Pグローバルは27日、フランスの信用格付けの見通しを「安定的」から「ネガティブ」に引き下げた。経済成長の鈍化と利払い費の増加により財政赤字の削減が難しくなっていることを理由に挙げた。格付け自体は「A+／A-1」に据え置いたが、2026年と2027年の財政赤字は従来予想より拡大するとの見通しも示した。フランスは第2四半期に景気後退入りしたことが同日、国家統計経済研究所（INSEE）の発</description>
+    </item>
     <item>
       <title>三井不動産、イベント制作のイーキューブを12月に買収へ　スタジアム・アリーナ事業に制作機能を取り込む</title>
       <link>https://invest.pug-o.jp/news/mitsui-fudosan-ecube-acquisition-1129.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/gold-silver-rebound-1128.html</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
       <description>27日の貴金属市場では金と銀がそろって大きく反発した。金は前日比で2.5%前後上昇し、1オンス＝3,670ドル台まで戻した。銀は7%前後上昇し、44ドル台をつけた。テクノロジー株の持ち直しで、損失補填のための金売りが一服したとの見方が報じられている。</description>
-    </item>
-    <item>
-      <title>サンケイリアルエステート、PEファンドが対抗提案の検討取りやめと発表</title>
-      <link>https://invest.pug-o.jp/news/sankei-reit-pe-counterproposal-dropped-1128.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/sankei-reit-pe-counterproposal-dropped-1128.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <description>サンケイリアルエステート投資法人は27日、プライベートエクイティ（PE）ファンドから、投資口の非公開化に向けた対抗提案の検討を取りやめるとの意向表明を受けたと発表した。同PEファンドは、旧村上ファンド系のシティインデックスフィフスが実施中の公開買付け（TOB）に対抗する提案の提出を検討していた。シティインデックスフィフスのTOBは買付け価格1口12万5,000円で、期間は11月30日まで延長されて</description>
-    </item>
-    <item>
-      <title>米長期金利が4.92%へ上昇、ドル買い強まる　ユーロは下落</title>
-      <link>https://invest.pug-o.jp/news/us-treasury-yields-dollar-1128.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-treasury-yields-dollar-1128.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <description>27日のニューヨーク外国為替市場では、米長期金利の上昇に連れてドル買いが強まった。米10年債利回りは4.88%から4.92%まで上昇し、ドル円は159円60銭まで上昇する場面があった。ユーロはフランスとスペインのインフレ鈍化を受けて売られ、欧州中央銀行（ECB）の追加利上げ観測が後退したと報じられている。</description>
     </item>
   </channel>
 </rss>
