@@ -438,6 +438,25 @@ a {
   padding: 0;
 }
 
+.related-news, .related-zukan {
+  margin: 26px 0 6px;
+}
+
+.related-news h2, .related-zukan h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.related-news .article-card {
+  margin-bottom: 10px;
+}
+
+.related-zukan ul {
+  margin: 0;
+  padding-left: 1.2em;
+  line-height: 2.0;
+}
+
 .src {
   font-size: 0.88rem;
   color: var(--muted);
