@@ -697,6 +697,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/united-fidelity-bank-failure-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/boj-december-hike-skip-view-ueda-nagoya-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/cre-logistics-fund-sayama-hidaka-sale-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/darwin-funding-fund50-nerima-1129.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -732,7 +752,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/CREロジスティクスファンド.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/CryptoQuant.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/DARWIN funding.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1017,6 +1047,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/ユナイテッド・フィデリティ銀行.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/三井不動産.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -1162,6 +1197,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/植田総裁.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/業務提携.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
@@ -1228,6 +1268,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米国経済.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/米銀行破綻.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>
