@@ -837,6 +837,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-afternoon-open-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/china-pmi-november-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-btc-etf-outflow-8days-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/unito-fund2-shinjuku-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1107,6 +1127,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/サービスアパートメント.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/シニアテックマンション.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1247,6 +1272,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/不動産ファンド.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/不動産・REIT.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1262,7 +1292,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/中国PMI.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/中国株.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/中国経済.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
