@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:15:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:34:00 +0900</lastBuildDate>
+    <item>
+      <title>WTI原油は11月に約21％下落、6月以来の月間安　中東産油国の輸出継続が背景</title>
+      <link>https://invest.pug-o.jp/news/wti-november-drop-21pct.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/wti-november-drop-21pct.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+      <description>原油先物は11月30日の取引で続落し、米WTI先物は前日比0.68ドル安の1バレル82.40ドルで11月の取引を終えた。11月の月間下落率は21％弱に達し、6月以来の月間安となった。北海ブレント先物も月間で19％弱下げた。ホルムズ海峡でのタンカー攻撃などがあったものの、中東の産油国が原油輸出を続けたことが背景にある。</description>
+    </item>
+    <item>
+      <title>米株は続伸、ナスダックは1.45％高　ダウは5営業日続伸で5万0823ドル</title>
+      <link>https://invest.pug-o.jp/news/us-stocks-nov30-close.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-nov30-close.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+      <description>11月30日の米国株式市場は続伸した。ダウ工業株30種平均は前週末比48.79ドル高の5万0823.73ドルで、5営業日続伸となった。ハイテク株主体のナスダック総合指数は349.71ポイント高の2万4479.21、S&amp;P500種指数は47.24ポイント高の7344.73で取引を終えた。人工知能（AI）関連株への買い戻しが続き、アルファベットは7.35％高となった。</description>
+    </item>
     <item>
       <title>ストラテジー、ビットコイン1,195枚を追加購入　保有量は85万2,500枚に</title>
       <link>https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
       <description>ビットコインは11月29日、安値5万8,237ドルまで下げたあと6万1,000ドルまで戻し、6万13ドルで取引を終えた。終値で6万ドルを上回るのは3日ぶり。11月23日〜29日の週足は始値を約2.1％下回る陰線で確定し、10月5日の週から8週連続の陰線となった。11月の月足は30日午後の時点で月初から約22％低い水準で、このまま終わると月間の下落率は2022年6月以来の大きさになる。米国のビットコ</description>
-    </item>
-    <item>
-      <title>東京ガーデンテラス紀尾井町の不動産STO、12月1日から募集開始　募集総額341億円で国内公募最大の見通し</title>
-      <link>https://invest.pug-o.jp/news/kioicho-sto-341-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/kioicho-sto-341-1201.html</guid>
-      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
-      <description>千代田区の大型複合施設、東京ガーデンテラス紀尾井町のオフィス部分と商業施設部分の売却を受け、12月1日から8日にかけてデジタル証券化（不動産STO）商品の募集が行われる。募集総額は341億円で、国内の公募不動産STOとして過去最大となる見通し。売却総額は3,000億円超とみられる。</description>
-    </item>
-    <item>
-      <title>東証REIT指数は1,626.25、約2年ぶりの安値　MSCIの日本ビルファンド除外が売りを呼ぶ</title>
-      <link>https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
-      <description>不動産投資信託（REIT）の総合的な値動きを示す東証REIT指数が30日、前週末比1.3％安の1,626.25となり、2024年12月以来、約2年ぶりの安値をつけた。米指数算出大手MSCIが30日、全世界株指数から最大手の日本ビルファンド投資法人を除外したことが売りを呼んだ。上場している全58銘柄のうち9割が下落した。新築分譲マンションの価格下落などを背景に住宅関連も売られている。</description>
     </item>
   </channel>
 </rss>

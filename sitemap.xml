@@ -1462,6 +1462,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-nov30-close.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/wti-november-drop-21pct.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -1698,6 +1708,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/WLFI.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/WTI.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
