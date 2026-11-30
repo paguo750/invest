@@ -822,6 +822,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-morning-close-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/crypto-market-overview-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/sbi-kitao-crypto-tax-etf-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1018,6 +1033,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/SBI.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/SBIホールディングス.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1338,6 +1358,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/暗号資産.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/暗号資産税制.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
