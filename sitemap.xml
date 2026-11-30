@@ -882,6 +882,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-close-60070-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jishinushi-reit-asset-swap-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/ideco-limit-expansion-1201.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/darwin-funding-50-1201.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1392,6 +1412,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/年金制度.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/底地.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1517,6 +1542,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/私募REIT.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/税制改正.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1618,6 +1648,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/銀.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/開発型ファンド.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>

@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:17:00 +0900</lastBuildDate>
     <item>
       <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
       <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
@@ -77,6 +77,34 @@
       <description>格付け会社S&amp;Pグローバルは27日、フランスの信用格付けの見通しを「安定的」から「ネガティブ」に引き下げた。経済成長の鈍化と利払い費の増加により財政赤字の削減が難しくなっていることを理由に挙げた。格付け自体は「A+／A-1」に据え置いたが、2026年と2027年の財政赤字は従来予想より拡大するとの見通しも示した。フランスは第2四半期に景気後退入りしたことが同日、国家統計経済研究所（INSEE）の発</description>
     </item>
     <item>
+      <title>DARWIN funding、開発型50号ファンドの募集を12月1日に開始　練馬区の新築レジデンスが対象</title>
+      <link>https://invest.pug-o.jp/news/darwin-funding-50-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/darwin-funding-50-1201.html</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
+      <description>ダーウィンアセットパートナーズは、不動産投資型クラウドファンディング「DARWIN funding」で開発型50号ファンドの出資者募集を12月1日9時から始める。対象は練馬区エリアの新築レジデンスの建築で、募集金額は4億7,970万円、想定利回りは年利8.0％（税引前）、想定運用期間は12カ月としている。募集は抽選式で、12月20日17時まで受け付ける。</description>
+    </item>
+    <item>
+      <title>iDeCo、12月1日から拡充　企業年金なしの会社員は掛金上限が月6万2,000円に</title>
+      <link>https://invest.pug-o.jp/news/ideco-limit-expansion-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ideco-limit-expansion-1201.html</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
+      <description>厚生労働省は、個人型確定拠出年金「iDeCo」について、12月1日から制度を拡充する。企業年金に加入していない会社員の掛金上限は月2万3,000円から月6万2,000円に引き上げられる。加入できる年齢の上限も広がり、一定の要件を満たせば70歳になるまで掛金を拠出できるようになる。</description>
+    </item>
+    <item>
+      <title>地主リート、総額176億円の資産入れ替え　ホームセンター底地を売却しホスピスなど8物件を取得</title>
+      <link>https://invest.pug-o.jp/news/jishinushi-reit-asset-swap-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jishinushi-reit-asset-swap-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
+      <description>底地特化型の私募REIT、地主プライベートリート投資法人が総額約176億円の資産入れ替えを行った。2026年6月に東京都八王子市のホームセンターの底地を約90億円で売却した一方、同6〜7月にホスピスや老人ホームなどの底地8物件を計86億円で取得した。売却後も同水準の賃料収入や含み益を維持しているとしている。</description>
+    </item>
+    <item>
+      <title>日経平均は終値6万70円　3日続伸、半月ぶりの6万円台回復</title>
+      <link>https://invest.pug-o.jp/news/nikkei-close-60070-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-60070-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
+      <description>30日の東京株式市場で日経平均株価は前週末比1,359円64銭（2.32％）高の6万70円75銭で取引を終えた。終値で6万円台を回復するのは13日以来、半月ぶりとなる。前週末の米ハイテク株高を受け、半導体関連株を中心に買いが広がった。TOPIXも63.46ポイント高の3,878.66と3営業日続伸した。</description>
+    </item>
+    <item>
       <title>ビットコインが6万ドル台を回復　日曜の安値から反発、AI株高が追い風</title>
       <link>https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/unito-fund2-shinjuku-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 13:00:00 +0900</pubDate>
       <description>Unito（ユニット）は、香港の不動産投資企業Trivium Asset Managementと組成した不動産ファンド「ジャパン・リビング・グロース・ファンド」の2号ファンドを通じ、8月末に東京都新宿区でサービスアパートメント3物件を取得した。11月末までに3物件全78室の運営を開始する。1号ファンドと2号ファンドを合わせた資産は評価額ベースで100億円規模を見込む。</description>
-    </item>
-    <item>
-      <title>米ビットコイン現物ETFは8営業日連続の純流出　11月の流出額は約57.8億ドルで月間最大</title>
-      <link>https://invest.pug-o.jp/news/us-btc-etf-outflow-8days-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-btc-etf-outflow-8days-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0900</pubDate>
-      <description>米国のビットコイン現物ETFは、感謝祭翌日の短縮取引となった米国時間11月27日に3億8,900万ドルの純流出を記録し、8営業日連続の純流出となった。11月の流出額は累計で約57億8,000万ドルとなり、月間として過去最大となった。ビットコインは30日午前6時ごろ（日本時間）に約5万9,927ドルと、過去24時間で1.11％上昇した。</description>
-    </item>
-    <item>
-      <title>中国11月の製造業PMIは49.4　前月から0.1ポイント上昇、2カ月連続で50割れ</title>
-      <link>https://invest.pug-o.jp/news/china-pmi-november-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/china-pmi-november-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0900</pubDate>
-      <description>中国国家統計局は30日、11月の製造業購買担当者景気指数（PMI）が49.4だったと発表した。10月の49.3から0.1ポイント上昇したが、景気の拡大・縮小を判断する節目の50を2カ月連続で下回った。国内需要の弱さと生産コストの高止まりが製造業の重しとなったとロイターは伝えた。非製造業PMIは49.7で前月と変わらず、総合PMIは50.0に上昇した。</description>
-    </item>
-    <item>
-      <title>日経平均は後場寄り付きで59,644円59銭　前週末比933円48銭高、上げ幅を広げる</title>
-      <link>https://invest.pug-o.jp/news/nikkei-afternoon-open-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-open-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0900</pubDate>
-      <description>30日午後の東京株式市場で、日経平均株価は前営業日比933円48銭高の59,644円59銭で後場の取引を開始した。前場終値（59,465円29銭）から上げ幅を広げた。前場は前週末の米ハイテク株高を受けて半導体関連を中心に買いが先行し、一時1,100円を超える上げ幅となった。TOPIXも56.11ポイント高の3,871.31で後場を開始した。</description>
-    </item>
-    <item>
-      <title>SBI北尾会長、仮想通貨の分離課税と現物ETFの前倒しを提言　「2028年では遅い」</title>
-      <link>https://invest.pug-o.jp/news/sbi-kitao-crypto-tax-etf-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/sbi-kitao-crypto-tax-etf-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
-      <description>SBIホールディングスの北尾吉孝会長兼社長は11月24日、自身のフェイスブックへの投稿で、仮想通貨に対する20％の申告分離課税の適用と、仮想通貨の現物ETFの国内解禁を前倒しするよう国に求めた。日本では2026年7月に仮想通貨を金融商品取引法の対象とする改正法が成立し、申告分離課税の導入も決まったが、適用は早くても2028年1月になるとされている。北尾氏は欧米やアジアで制度整備が進むなか、日本の対</description>
     </item>
   </channel>
 </rss>
