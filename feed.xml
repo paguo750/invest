@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:52:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:12:00 +0900</lastBuildDate>
     <item>
       <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
       <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
@@ -77,6 +77,27 @@
       <description>格付け会社S&amp;Pグローバルは27日、フランスの信用格付けの見通しを「安定的」から「ネガティブ」に引き下げた。経済成長の鈍化と利払い費の増加により財政赤字の削減が難しくなっていることを理由に挙げた。格付け自体は「A+／A-1」に据え置いたが、2026年と2027年の財政赤字は従来予想より拡大するとの見通しも示した。フランスは第2四半期に景気後退入りしたことが同日、国家統計経済研究所（INSEE）の発</description>
     </item>
     <item>
+      <title>ビットコインが6万ドル台を回復　日曜の安値から反発、AI株高が追い風</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
+      <description>ビットコインは30日、アジア時間の取引で6万ドル台を回復した。日曜には一時5万8,300ドル前後まで下げていたが、買いが入り6万400ドル前後まで戻した。米ハイテク株やAI関連株の反発が、アジア市場全体の地合いを支えた。イーサリアムやソラナなど主要な暗号資産も上昇した。</description>
+    </item>
+    <item>
+      <title>植田日銀総裁、午後の会見で「次回含め」発言は特別な意味ではないと説明　AI需要は「非常に好調」</title>
+      <link>https://invest.pug-o.jp/news/ueda-presser-clarification-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-presser-clarification-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
+      <description>日本銀行の植田和男総裁は30日午後の名古屋での記者会見で、同日午前の講演で利上げ判断について「次回を含め」毎回の金融政策決定会合で判断すると述べたことについて、「特別なことを意味して使ったということではない」と説明した。毎回の会合でさまざまなデータや情報を見て判断していくことを改めて述べた、とした。会見ではAIの需要について「非常に好調だ」との認識も示した。</description>
+    </item>
+    <item>
+      <title>日経平均が一時6万円台を回復　2週間ぶり、上げ幅は一時1,300円超</title>
+      <link>https://invest.pug-o.jp/news/nikkei-60000-recovery-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-60000-recovery-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
+      <description>週明け30日の東京株式市場で、日経平均株価は上げ幅を広げ、午後には一時6万円台を回復した。16日以来、2週間ぶりの6万円台となる。上げ幅は一時1,300円を超えた。米ハイテク株高を受けた買い戻しが、AI・半導体関連銘柄を中心に続いている。</description>
+    </item>
+    <item>
       <title>三菱UFJ信託銀行など3者、日本プロロジスリートの株式5.03％を保有と報告</title>
       <link>https://invest.pug-o.jp/news/prologis-reit-large-holding-1130.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/prologis-reit-large-holding-1130.html</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/sbi-kitao-crypto-tax-etf-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
       <description>SBIホールディングスの北尾吉孝会長兼社長は11月24日、自身のフェイスブックへの投稿で、仮想通貨に対する20％の申告分離課税の適用と、仮想通貨の現物ETFの国内解禁を前倒しするよう国に求めた。日本では2026年7月に仮想通貨を金融商品取引法の対象とする改正法が成立し、申告分離課税の導入も決まったが、適用は早くても2028年1月になるとされている。北尾氏は欧米やアジアで制度整備が進むなか、日本の対</description>
-    </item>
-    <item>
-      <title>暗号資産市場は30日9時時点で時価総額325.33兆円　ビットコインは956万8,797円で1.10％高</title>
-      <link>https://invest.pug-o.jp/news/crypto-market-overview-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/crypto-market-overview-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
-      <description>11月30日9時時点の暗号資産市場は、時価総額が325.33兆円、24時間売買代金は6.48兆円となった。主要暗号資産では、ビットコインが956万8,797円で前日比1.10％高、イーサリアムが26万4,003円で0.52％高となった。一方、エックスアールピーは149.780円で0.21％安だった。ビットコインは前日に5万8,237ドルまで下落した後、6万1,000ドルまで反発するなど、値動きの大</description>
-    </item>
-    <item>
-      <title>日経平均は午前終値5万9,465円29銭　前週末比754円18銭高、半導体関連がけん引</title>
-      <link>https://invest.pug-o.jp/news/nikkei-morning-close-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
-      <description>週明け30日午前の東京株式市場は、日経平均株価が続伸して前場を終えた。午前終値は前週末終値比754円18銭高の5万9,465円29銭で、一時1,100円を超える上げ幅となり、5万9,000円台を回復した。前週末の米ハイテク株高が追い風となり、半導体関連銘柄を中心に買い注文が先行した。東証株価指数（TOPIX）は50.62ポイント高の3,865.82だった。</description>
-    </item>
-    <item>
-      <title>クラウドファンディング、先週は19件・約28.8億円の募集開始　CAMELが9.9億円で最多</title>
-      <link>https://invest.pug-o.jp/news/crowdfunding-weekly-1129-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/crowdfunding-weekly-1129-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 +0900</pubDate>
-      <description>融資型・不動産投資型クラウドファンディングの業界動向をまとめるソーシャルレンディングウォッチの11月29日号によると、先週1週間に募集が開始されたファンドは19件、募集総額は約28億7,800万円だった。サービス別ではCAMELが2件・9億9,000万円で最も多く、TORCHESが1件・5億1,678万円、COMMOSUSが1件・3億8,000万円と続いた。クラウドバンクは5件・2億4,200万円</description>
     </item>
   </channel>
 </rss>
