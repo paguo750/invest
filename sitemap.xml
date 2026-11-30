@@ -597,6 +597,56 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/zukan/jr-west.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ana-holdings.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/yamato-holdings.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/aeon.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ryohin-keikaku.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/nitori-holdings.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/softbank.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/rakuten-group.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ajinomoto.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/kirin-holdings.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/learn/fudosan-shokenka.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
@@ -618,6 +668,31 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/crypto-kiso.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/reit-bunpai-kin.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/kinri-reit-kakaku.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/haitou-zeikin.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/kawase-yoin.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/index-shurui.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
