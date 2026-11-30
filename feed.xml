@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:17:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:14:00 +0900</lastBuildDate>
     <item>
       <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
       <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
@@ -77,6 +77,34 @@
       <description>格付け会社S&amp;Pグローバルは27日、フランスの信用格付けの見通しを「安定的」から「ネガティブ」に引き下げた。経済成長の鈍化と利払い費の増加により財政赤字の削減が難しくなっていることを理由に挙げた。格付け自体は「A+／A-1」に据え置いたが、2026年と2027年の財政赤字は従来予想より拡大するとの見通しも示した。フランスは第2四半期に景気後退入りしたことが同日、国家統計経済研究所（INSEE）の発</description>
     </item>
     <item>
+      <title>クラウドファンディング、先週は19件・約28.8億円の募集開始　CAMELが9.9億円で最多</title>
+      <link>https://invest.pug-o.jp/news/crowdfunding-weekly-1129-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/crowdfunding-weekly-1129-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0900</pubDate>
+      <description>融資型・不動産投資型クラウドファンディングの業界動向をまとめるソーシャルレンディングウォッチの11月29日号によると、先週1週間に募集が開始されたファンドは19件、募集総額は約28億7,800万円だった。サービス別ではCAMELが2件・9億9,000万円で最も多く、TORCHESが1件・5億1,678万円、COMMOSUSが1件・3億8,000万円と続いた。クラウドバンクは5件・2億4,200万円</description>
+    </item>
+    <item>
+      <title>日経平均は午前11時時点で59,449円　前日比738円高、上げ幅を縮小</title>
+      <link>https://invest.pug-o.jp/news/nikkei-11am-59449-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-11am-59449-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0900</pubDate>
+      <description>30日の東京株式市場で、日経平均株価は午前11時時点で59,449円62銭（前日比738円51銭高）となった。午前10時時点の59,704円78銭からは上げ幅を縮小している。上げ幅は一時1,100円を超え、5万9,000円を回復する場面があった。TOPIXは3,861.61で、前日比46.41高となっている。</description>
+    </item>
+    <item>
+      <title>ドル円は159円台半ばで推移　午前10時30分時点で159円43銭</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-1030-15943-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-1030-15943-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0900</pubDate>
+      <description>30日の東京外国為替市場で、ドル円は159円台半ばで推移している。午前10時30分時点では1ドル＝159円43〜44銭で、前日比10銭の円高・ドル安となった。10時時点では159円53銭で、ニューヨーク市場の終値159円56銭と比べて3銭程度のドル安水準だった。午前中は一時159円66銭まで上昇した後、伸び悩んでいる。</description>
+    </item>
+    <item>
+      <title>積水ハウス・リート、米シアトルの賃貸住宅を追加取得　取得予定価格は約47億円</title>
+      <link>https://invest.pug-o.jp/news/sekisui-reit-seattle-additional-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/sekisui-reit-seattle-additional-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0900</pubDate>
+      <description>積水ハウス・リート投資法人は27日、米国ワシントン州シアトルにある賃貸住宅「ザ アイビー オン ボーレン」を追加取得すると発表した。取得予定価格は3,000万米ドル（約47億2,600万円）で、取得予定日は12月8日。取得は出資先の海外SPC2社への追加出資を通じて行われる。想定鑑定NOI利回りは4.9％、想定配当利回りは3.9％としている。</description>
+    </item>
+    <item>
       <title>日経平均は午前10時時点で59,704円　前日比993円高、上げ幅が1,000円に迫る</title>
       <link>https://invest.pug-o.jp/news/nikkei-10am-59704-1130.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-10am-59704-1130.html</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-weekend-around-60k-1129.html</guid>
       <pubDate>Sun, 29 Nov 2026 05:00:00 +0900</pubDate>
       <description>ビットコインは週末の取引で6万ドル前後で推移している。金曜は一時6万2,100ドルまで上昇した後、米国市場の寄り付き後に売り圧力が強まり、5万9,000ドルを割り込む場面があった。CoinGlassの集計では、協定世界時午後3時までの1時間で2億2,800万ドル相当の強制決済が発生した。イーサは1,664ドル前後、XRPは0.95ドル前後、ソラナは71.66ドル前後で推移している。</description>
-    </item>
-    <item>
-      <title>COMMOSUS、南麻布の不動産再販プロジェクトを募集中　想定利回りは年7.0%、11月30日まで</title>
-      <link>https://invest.pug-o.jp/news/commosus-minamiazabu-fund173-1129.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/commosus-minamiazabu-fund173-1129.html</guid>
-      <pubDate>Sun, 29 Nov 2026 05:00:00 +0900</pubDate>
-      <description>融資型クラウドファンディングのCOMMOSUSは「南麻布プロジェクト（COMMOSUSファンド173号）」を募集している。申込期間は11月26日から11月30日15時までで、募集方式は先着式となっている。想定利回りは年7.0%、運用期間は約9カ月、募集金額は3億8,000万円。貸付の対象は港区南麻布の土地建物で、抵当権第1順位の担保が設定され、LTVは72%とされている。想定利回りと元本は保証され</description>
-    </item>
-    <item>
-      <title>12月前半は米雇用統計とFOMC、CPIが集中　雇用統計は12月4日夜、FOMC結果は10日朝に発表</title>
-      <link>https://invest.pug-o.jp/news/us-december-events-jobs-fomc-cpi-1129.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-december-events-jobs-fomc-cpi-1129.html</guid>
-      <pubDate>Sun, 29 Nov 2026 21:00:00 +0900</pubDate>
-      <description>12月前半の米国では、経済指標と金融政策の発表が短い間隔で並ぶ。日本時間12月4日22時30分に11月の米雇用統計が発表され、12月8日から9日にFOMC（米連邦公開市場委員会）が開かれ、結果は日本時間12月10日4時に公表される。同じ12月10日の22時30分には11月の米CPI（消費者物価指数）も発表される。報道によると、市場では12月のFOMCでの0.25％の利上げがほぼ確実視されている。</description>
-    </item>
-    <item>
-      <title>利回りくん、第7期シニアテックマンション「日神デュオステージ桜上水」を11月30日20時から募集　予定利回りは年3.0％</title>
-      <link>https://invest.pug-o.jp/news/rimawarikun-senior-tech-mansion-7th-1129.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/rimawarikun-senior-tech-mansion-7th-1129.html</guid>
-      <pubDate>Sun, 29 Nov 2026 21:00:00 +0900</pubDate>
-      <description>不動産クラウドファンディング「利回りくん」は、新ファンド「第7期シニアテックマンション『日神デュオステージ桜上水』」の募集を2026年11月30日20時から開始する。募集方式は先着順で、予定利回りは年3.0％（税引前）、運用期間は3カ月、募集金額は2,502万円、最低出資額は1万円。対象は東京都杉並区下高井戸にあるマンション「日神デュオステージ桜上水」の1室で、第6期ファンドの再組成ファンドとなる</description>
-    </item>
-    <item>
-      <title>三菱地所物流リート、MJロジパーク岡崎1を53.96億円で取得へ　印西1の売却と入れ替え</title>
-      <link>https://invest.pug-o.jp/news/mitsubishi-logistics-reit-okazaki-1129.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/mitsubishi-logistics-reit-okazaki-1129.html</guid>
-      <pubDate>Sun, 29 Nov 2026 01:00:00 +0900</pubDate>
-      <description>三菱地所物流リート投資法人は、物流施設「MJロジパーク岡崎1」を取得する。取得額は53.96億円。物件は東名高速道路の岡崎インターチェンジ近くに位置する2023年竣工の4階建て物流施設で、テナントは物流会社の丸栄ニューウェーブ1社。10月に売却を発表したMJロジパーク印西1との入れ替えに位置付けられる。</description>
     </item>
   </channel>
 </rss>
