@@ -490,12 +490,34 @@ a {
   background: var(--bg-soft);
 }
 
-.tag-browse-list .tag-extra {
+/* 方式Aトグル（<details>）：JS不要で開閉でき、JS無効でも内容に辿れる */
+.more-list {
+  margin: 10px 0 6px;
+}
+
+.more-list > summary {
+  display: inline-block;
+  border: 1px solid var(--navy);
+  background: var(--bg-soft);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 4px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.more-list > summary::-webkit-details-marker {
   display: none;
 }
 
-.tag-browse-list.open .tag-extra {
-  display: list-item;
+.more-list > summary:hover,
+.more-list > summary:focus {
+  background: var(--line);
+}
+
+.more-list[open ] > summary {
+  margin-bottom: 10px;
 }
 
 .tag-more-btn {
