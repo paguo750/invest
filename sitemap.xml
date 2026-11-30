@@ -777,6 +777,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-open-59365-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/maeda-boj-december-hike-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/iip-october-down-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1297,6 +1312,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/東京市場.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/東京株式市場.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1407,6 +1427,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/経済産業省.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/貸出金利.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1438,6 +1463,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/金融庁.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/鉱工業生産.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
