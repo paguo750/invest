@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>サイト内検索｜投資のしっぽ</title>
-<meta name="description" content="投資のしっぽのニュース記事と銘柄図鑑を、キーワードで検索できるページです。見出し・タグ・要約・概要を対象に、スペース区切りのAND検索ができます。">
+<meta name="description" content="投資のしっぽのニュース記事と銘柄図鑑、しくみ解説を、キーワードで検索できるページです。見出し・タグ・要約・概要を対象に、スペース区切りのAND検索ができます。">
 <link rel="canonical" href="https://invest.pug-o.jp/search.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="投資のしっぽ">
 <meta property="og:title" content="サイト内検索｜投資のしっぽ">
-<meta property="og:description" content="投資のしっぽのニュース記事と銘柄図鑑を、キーワードで検索できるページです。見出し・タグ・要約・概要を対象に、スペース区切りのAND検索ができます。">
+<meta property="og:description" content="投資のしっぽのニュース記事と銘柄図鑑、しくみ解説を、キーワードで検索できるページです。見出し・タグ・要約・概要を対象に、スペース区切りのAND検索ができます。">
 <meta property="og:url" content="https://invest.pug-o.jp/search.html">
 <meta property="og:image" content="https://invest.pug-o.jp/images/ogp-news.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp-news.png">
 <link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
 <link rel="stylesheet" href="/style.css">
-<!-- favicon は暫定：資格サイト (tools.pug-o.jp) のアイコンを流用中。投資サイト専用アイコンは未決定 -->
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
@@ -40,6 +40,7 @@
       <a href="/">トップ</a>
       <a href="/news/">ニュース</a>
       <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
       <a href="/tools/">資産管理ツール</a>
       <a href="/about/">このサイトについて</a>
       <a href="/search.html">検索</a>
@@ -50,7 +51,7 @@
 <div class="wrap">
 <section class="hub-head">
 <h1>サイト内検索</h1>
-<p class="lead">ニュース記事と銘柄図鑑を、キーワードでまとめて検索できます。テーマ名（不動産・REIT、金利・経済指標、仮想通貨、株式・指数など）や銘柄名で探せます。</p>
+<p class="lead">ニュース記事と銘柄図鑑、しくみ解説を、キーワードでまとめて検索できます。テーマ名（不動産・REIT、金利・経済指標、仮想通貨、株式・指数など）や銘柄名で探せます。</p>
 </section>
 <section class="search-box">
 <form id="search-form" class="search-form" action="/search.html" method="get">
@@ -99,7 +100,7 @@
     list.innerHTML = '';
     var ts = terms(q);
     if (!ts.length) {
-      count.textContent = data ? 'ニュース記事と銘柄図鑑、あわせて' + data.length + '件から検索できます。' : '';
+      count.textContent = data ? 'ニュース記事・銘柄図鑑・しくみ解説、あわせて' + data.length + '件から検索できます。' : '';
       return;
     }
     if (!data) { count.textContent = '読み込み中です…'; return; }
@@ -127,7 +128,7 @@
       hl.textContent = e.t;
       var meta = document.createElement('span');
       meta.className = 'article-meta';
-      meta.textContent = (e.k === 'zukan' ? '銘柄図鑑' : 'ニュース') + '　' + e.dl;
+      meta.textContent = (e.k === 'zukan' ? '銘柄図鑑' : (e.k === 'learn' ? 'しくみ解説' : 'ニュース')) + '　' + e.dl;
       body.appendChild(hl);
       body.appendChild(meta);
       if (e.s) {

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不動産証券化のしくみ｜大きな建物が小さな証券になるまで｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="不動産証券化とは何かを、SPV（特別目的事業体）を介してお金と権利が流れる仕組みから解説。賃料収入が分配されるまでの流れ、信託受益権や投資法人などの器の違い、実物不動産との比較を図解と数値例で整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/fudosan-shokenka.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="不動産証券化のしくみ｜大きな建物が小さな証券になるまで｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="不動産証券化とは何かを、SPV（特別目的事業体）を介してお金と権利が流れる仕組みから解説。賃料収入が分配されるまでの流れ、信託受益権や投資法人などの器の違い、実物不動産との比較を図解と数値例で整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/fudosan-shokenka.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/search.html">検索</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 不動産証券化のしくみ｜大きな建物が小さな証券になるまで</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：不動産・REIT</p>
+<h1 class="post-title">不動産証券化のしくみ｜大きな建物が小さな証券になるまで</h1>
+<section class="post-summary">
+<p>オフィスビル1棟の価格は、個人の資金では手が届かない規模になることが少なくありません。不動産証券化は、その建物が生む賃料などの収益を受け取る権利を証券の形に加工し、多くの人で分け合えるようにする仕組みです。ここでは「建物そのもの」ではなく「収益を受け取る権利」がどう作られ、どう流れるのかを追います。</p>
+</section>
+<section>
+<h2>不動産証券化とは「収益を受け取る権利」を証券にすること</h2>
+<p>不動産証券化とは、賃貸不動産が生み出す賃料や売却益などの収益を裏付けとして証券を発行し、その収益を投資家に分配する仕組みの総称です。ポイントは、投資家が建物を直接所有するのではなく、建物から生まれるお金の流れ（キャッシュフロー）に対する権利を持つ形に変わることです。</p>
+<p>この変換のために使われるのがSPV（特別目的事業体）と呼ばれる「器」です。もとの所有者（オリジネーター）は不動産をSPVに移し、SPVはその不動産を裏付けに証券を発行して資金を集めます。不動産と金融市場をSPVがつなぐことで、大きな建物の収益を小さな単位の証券として流通させることができます。</p>
+<p>証券化された不動産は、もとの所有者の経営状態と切り離して扱う工夫（倒産隔離）がなされるのが一般的です。これは、収益の源泉である不動産そのものの状態に注目して証券を評価できるようにするための仕組みで、証券化の設計で重視される要素の一つです。</p>
+<p>証券化には、大きく分けて三つの働きがあると整理できます。第一に、もとの所有者にとっての資金調達の手段になること。第二に、不動産を保有するリスクを、証券を通じて複数の投資家に分散させること。第三に、そのままでは売買しにくい不動産に、証券という流通しやすい形を与えることです。投資家側から見ると、これまで大きな資金が必要だった不動産の収益に、小口の証券を通じて関わる道が開かれることになります。</p>
+<p>なお、証券化の対象は賃貸不動産に限りませんが、分配の計算が成り立つのは、賃料のように継続的に生まれる収益があるからです。収益を生まない資産では、この仕組み自体が成り立ちにくい点も、証券化を理解するうえでの基本になります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>実物の不動産を持つ場合と、証券化された商品を持つ場合の違い</caption>
+<thead><tr><th>比べる点</th><th>実物不動産を直接保有</th><th>証券化された商品を保有</th></tr></thead>
+<tbody>
+<tr><td>持っているもの</td><td>土地・建物そのもの</td><td>収益を受け取る権利を表す証券</td></tr>
+<tr><td>必要な資金の規模</td><td>物件価格の全額が基本</td><td>証券の単位ごとに小口化される</td></tr>
+<tr><td>管理の担い手</td><td>所有者自身（または委託先）</td><td>SPVや運用の専門家が担う</td></tr>
+<tr><td>売買のしやすさ</td><td>買い手を探し手続きに時間がかかる</td><td>上場商品は市場で売買できる（非上場のものもある）</td></tr>
+<tr><td>収益の源泉</td><td>賃料・売却益</td><td>賃料・売却益（同じ源泉を証券経由で受け取る）</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>お金と権利の流れを5つの段階で追う</h2>
+<p>証券化の流れは、「不動産を器に移す」「証券を発行する」「賃料が器に入る」「費用を差し引く」「残りを分配する」という順番で整理できます。お金は投資家から器へ、器から投資家へと往復し、権利は不動産から証券へと姿を変えて流れます。</p>
+<p>ここで見落としやすいのは、SPVが資金を集める方法は証券の発行だけではないという点です。SPVは金融機関からの借入や社債の発行を組み合わせることも多く、その場合、賃料収入はまず利息の支払いに充てられ、残りが証券の投資家への分配に向かいます。借入の割合が大きいほど、利息負担が分配の計算に与える影響も大きくなります。</p>
+<div class="flow-diagram">
+<div class="flow-step">1）不動産を移す：もとの所有者が、賃貸不動産（または信託受益権の形にした不動産）をSPVに譲渡します。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">2）証券を発行する：SPVは不動産を裏付けに証券を発行し、投資家がこれを購入して資金がSPVに入ります。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">3）賃料が入る：入居者やテナントが支払う賃料は、SPVに集まります。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">4）費用を払う：SPVは管理費・修繕費・借入金の利息などを賃料収入から支払います。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">5）残りを分配する：費用を差し引いた残りの収益が、証券を持つ投資家へ分配されます。</div>
+</div>
+<div class="example-box">
+<h3>賃料収入から分配までの計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、SPVが保有する物件の年間賃料収入を6億円、年間の管理費・修繕費などの費用を1億5,000万円、借入金の利息を5,000万円とします。</p>
+<p>分配の原資は、6億円 − 1億5,000万円 − 5,000万円 ＝ 4億円です。発行された証券が合計100万口であれば、1口当たりの分配は4億円 ÷ 100万口 ＝ 400円となります。賃料収入が減ったり費用が増えたりすれば、この計算の結果もその分だけ変わります。</p>
+</div>
+</section>
+<section>
+<h2>器（SPV）の形はいくつかある</h2>
+<p>SPVには複数の形態があり、代表的なものに投資法人、特定目的会社（TMK）、信託の仕組みを使った信託受益権などがあります。いずれも「不動産の収益を証券の形で投資家に届ける」という役割は共通していますが、根拠となる法律や運営の形が異なります。</p>
+<p>上場しているJ-REITは投資法人の形態をとります。一方、私募ファンドなどでは信託受益権や特定目的会社が使われることもあります。商品を見るときは、名前だけでなく、どの器を使い、誰が運用を担っているのかを確認することが、仕組みの理解につながります。</p>
+<p>器の周りには、役割の異なる関係者がいます。不動産の取得や運用の方針を担う資産運用会社（アセットマネージャー）、建物の管理やテナント対応を担う管理会社、資産の保管や事務を担う信託銀行などです。証券化とは、建物1棟にまつわるこれらの仕事を分担する体制ごと、証券の裏付けに組み込む仕組みだともいえます。分配金は、こうした関係者への報酬や費用を差し引いた後に残る金額から支払われます。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>証券化で使われる主な器の整理</caption>
+<thead><tr><th>器の形態</th><th>概要</th><th>使われる場面の例</th></tr></thead>
+<tbody>
+<tr><td>投資法人</td><td>投資家から資金を集めて不動産に投資する法人。証券は取引所に上場されることがある</td><td>J-REIT</td></tr>
+<tr><td>特定目的会社（TMK）</td><td>資産の流動化を目的に設立される法人で、特定資産を裏付けに証券や借入で資金を調達する</td><td>私募の証券化案件など</td></tr>
+<tr><td>信託受益権</td><td>不動産を信託銀行などに信託し、その収益を受け取る権利（受益権）を証券化の対象にする</td><td>実物不動産を信託化して扱う案件全般</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>証券化は不動産の収益を分け合う仕組みですが、収益の源泉が賃貸不動産であることに変わりはありません。空室や賃料の変動、災害や修繕費の増加は、そのまま分配の計算に影響します。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>証券を持っていても、建物の一部を直接所有しているわけではありません。持っているのは収益を受け取る権利です。</li>
+<li>分配の原資は賃料などの収益から費用と利息を差し引いた残りであり、金額が固定されているわけではありません。</li>
+<li>上場している証券化商品は市場価格で取引されるため、分配とは別に、証券そのものの価格変動があります。</li>
+<li>SPVの形態（投資法人・特定目的会社・信託受益権など）によって根拠法や運営体制が異なります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.ares-campus.ares.or.jp/certification/realestate/" target="_blank" rel="noopener">一般社団法人不動産証券化協会（ARES）認定マスターサイト「不動産証券化とは」</a></li>
+<li><a href="https://www.jpx.co.jp/equities/products/reits/outline/index.html" target="_blank" rel="noopener">日本取引所グループ（JPX）「概要（REIT）」</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/reit-nbf.html"><span class="card-body"><span class="article-headline">日本ビルファンド投資法人（8951）</span><span class="article-meta">REIT　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/reit-jre.html"><span class="card-body"><span class="article-headline">ジャパンリアルエステイト投資法人（8952）</span><span class="article-meta">REIT　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/creal.html"><span class="card-body"><span class="article-headline">CREAL（クリアル）</span><span class="article-meta">不動産クラウドファンディング　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/cozuchi.html"><span class="card-body"><span class="article-headline">COZUCHI（コヅチ）</span><span class="article-meta">不動産クラウドファンディング　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/reit-nyumon.html"><span class="card-body"><span class="article-headline">REIT入門｜お金が集まって分配されるまで</span><span class="article-meta">しくみ解説｜テーマ：不動産・REIT</span></span></a>
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
