@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:57:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:15:00 +0900</lastBuildDate>
     <item>
       <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
       <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
@@ -63,6 +63,48 @@
       <description>ビットコインは11月を大幅な下落で終えようとしている。11月28日遅くの価格は5万9,309ドルで、月初の7万7,520.89ドルから23.49％の下落となった。11月4日に8万668.65ドルまで上昇した後、21日には5万5,711.45ドルまで下げ、月内の高値から安値までの下落率は30.94％に達した。市場心理を示すCrypto Fear &amp; Greed Indexは28日に10となり、極度の</description>
     </item>
     <item>
+      <title>エヌビディアのGTCがワシントンで開幕　基調講演はバック副社長が担当</title>
+      <link>https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 23:00:00 +0900</pubDate>
+      <description>エヌビディアの開発者会議「GTC Washington, D.C.」が米東部時間11月30日に開幕した。会期は12月3日までで、初日は開発者向けのワークショップが行われた。12月1日の基調講演は、ハイパースケールと高性能コンピューティングを統括するイアン・バック副社長が務める。ファンCEOは議会での公聴会出席と日程が重なり、公開の基調講演には登壇しない見通しだと報じられている。</description>
+    </item>
+    <item>
+      <title>ドイツの11月インフレ率は2.7％に鈍化　予想と一致、ユーロ圏の発表は12月1日</title>
+      <link>https://invest.pug-o.jp/news/germany-cpi-november-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/germany-cpi-november-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 23:00:00 +0900</pubDate>
+      <description>ドイツ連邦統計庁が30日発表した11月の消費者物価指数（CPI）速報値は、EU基準（HICP）で前年比2.7％上昇した。伸びは10月の2.8％から小幅に鈍化し、ロイターがまとめたアナリスト予想と一致した。前月比では0.6％低下した。食品とエネルギーを除いたコアインフレ率は前年比2.2％上昇し、エネルギー価格は同9.6％上昇した。</description>
+    </item>
+    <item>
+      <title>ドル円は20時時点で159円71銭台　東京市場では159円38銭まで下げたあと切り返す</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-evening-15971-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-evening-15971-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+      <description>30日の東京外国為替市場でドル円は、午前中に159円38銭まで下げたあと、午後の日経平均株価の大幅高を受けた円売りと米長期金利高に伴うドル買いで159円74銭まで上昇した。20時時点では1ドル＝159円71銭〜72銭。17時時点では159円62銭〜63銭だった。ユーロ円は20時時点で1ユーロ＝174円14銭〜16銭。</description>
+    </item>
+    <item>
+      <title>ビットコインの週足は8週連続の陰線　11月の月間下落率は2022年6月以来の大きさに</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+      <description>ビットコインは11月29日、安値5万8,237ドルまで下げたあと6万1,000ドルまで戻し、6万13ドルで取引を終えた。終値で6万ドルを上回るのは3日ぶり。11月23日〜29日の週足は始値を約2.1％下回る陰線で確定し、10月5日の週から8週連続の陰線となった。11月の月足は30日午後の時点で月初から約22％低い水準で、このまま終わると月間の下落率は2022年6月以来の大きさになる。米国のビットコ</description>
+    </item>
+    <item>
+      <title>東京ガーデンテラス紀尾井町の不動産STO、12月1日から募集開始　募集総額341億円で国内公募最大の見通し</title>
+      <link>https://invest.pug-o.jp/news/kioicho-sto-341-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/kioicho-sto-341-1201.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+      <description>千代田区の大型複合施設、東京ガーデンテラス紀尾井町のオフィス部分と商業施設部分の売却を受け、12月1日から8日にかけてデジタル証券化（不動産STO）商品の募集が行われる。募集総額は341億円で、国内の公募不動産STOとして過去最大となる見通し。売却総額は3,000億円超とみられる。</description>
+    </item>
+    <item>
+      <title>東証REIT指数は1,626.25、約2年ぶりの安値　MSCIの日本ビルファンド除外が売りを呼ぶ</title>
+      <link>https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+      <description>不動産投資信託（REIT）の総合的な値動きを示す東証REIT指数が30日、前週末比1.3％安の1,626.25となり、2024年12月以来、約2年ぶりの安値をつけた。米指数算出大手MSCIが30日、全世界株指数から最大手の日本ビルファンド投資法人を除外したことが売りを呼んだ。上場している全58銘柄のうち9割が下落した。新築分譲マンションの価格下落などを背景に住宅関連も売られている。</description>
+    </item>
+    <item>
       <title>ビットコイン、29日朝も5万9,000ドル台で推移　現物ETFは8営業日連続の純流出</title>
       <link>https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</guid>
@@ -103,48 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-60070-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
       <description>30日の東京株式市場で日経平均株価は前週末比1,359円64銭（2.32％）高の6万70円75銭で取引を終えた。終値で6万円台を回復するのは13日以来、半月ぶりとなる。前週末の米ハイテク株高を受け、半導体関連株を中心に買いが広がった。TOPIXも63.46ポイント高の3,878.66と3営業日続伸した。</description>
-    </item>
-    <item>
-      <title>ビットコインが6万ドル台を回復　日曜の安値から反発、AI株高が追い風</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-60000-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
-      <description>ビットコインは30日、アジア時間の取引で6万ドル台を回復した。日曜には一時5万8,300ドル前後まで下げていたが、買いが入り6万400ドル前後まで戻した。米ハイテク株やAI関連株の反発が、アジア市場全体の地合いを支えた。イーサリアムやソラナなど主要な暗号資産も上昇した。</description>
-    </item>
-    <item>
-      <title>植田日銀総裁、午後の会見で「次回含め」発言は特別な意味ではないと説明　AI需要は「非常に好調」</title>
-      <link>https://invest.pug-o.jp/news/ueda-presser-clarification-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-presser-clarification-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
-      <description>日本銀行の植田和男総裁は30日午後の名古屋での記者会見で、同日午前の講演で利上げ判断について「次回を含め」毎回の金融政策決定会合で判断すると述べたことについて、「特別なことを意味して使ったということではない」と説明した。毎回の会合でさまざまなデータや情報を見て判断していくことを改めて述べた、とした。会見ではAIの需要について「非常に好調だ」との認識も示した。</description>
-    </item>
-    <item>
-      <title>日経平均が一時6万円台を回復　2週間ぶり、上げ幅は一時1,300円超</title>
-      <link>https://invest.pug-o.jp/news/nikkei-60000-recovery-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-60000-recovery-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 +0900</pubDate>
-      <description>週明け30日の東京株式市場で、日経平均株価は上げ幅を広げ、午後には一時6万円台を回復した。16日以来、2週間ぶりの6万円台となる。上げ幅は一時1,300円を超えた。米ハイテク株高を受けた買い戻しが、AI・半導体関連銘柄を中心に続いている。</description>
-    </item>
-    <item>
-      <title>三菱UFJ信託銀行など3者、日本プロロジスリートの株式5.03％を保有と報告</title>
-      <link>https://invest.pug-o.jp/news/prologis-reit-large-holding-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/prologis-reit-large-holding-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 14:00:00 +0900</pubDate>
-      <description>三菱UFJ信託銀行、三菱UFJアセットマネジメント、三菱UFJモルガン・スタンレー証券の3者は、東証REITの日本プロロジスリート投資法人（証券コード3283）について、株式の保有比率が5.03％となり、新たに5％を超えたとする大量保有報告書を2026年11月30日付で財務局に提出した。報告義務発生日は2026年11月23日。</description>
-    </item>
-    <item>
-      <title>日経平均は14時時点で59,790円　前日比1,079円高、上げ幅が1,000円を超える</title>
-      <link>https://invest.pug-o.jp/news/nikkei-14pm-59790-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-14pm-59790-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 14:00:00 +0900</pubDate>
-      <description>30日午後の東京株式市場で、日経平均株価は14時時点で59,790円17銭となり、前週末比1,079円06銭高となった。TOPIXは3,881.44で、前週末比66.24ポイント高。前場の取引では一時59,859円34銭まで上昇する場面があった。</description>
-    </item>
-    <item>
-      <title>Unito、2号ファンドで新宿のサービスアパートメント3物件を取得　11月末に全78室が稼働</title>
-      <link>https://invest.pug-o.jp/news/unito-fund2-shinjuku-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/unito-fund2-shinjuku-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0900</pubDate>
-      <description>Unito（ユニット）は、香港の不動産投資企業Trivium Asset Managementと組成した不動産ファンド「ジャパン・リビング・グロース・ファンド」の2号ファンドを通じ、8月末に東京都新宿区でサービスアパートメント3物件を取得した。11月末までに3物件全78室の運営を開始する。1号ファンドと2号ファンドを合わせた資産は評価額ベースで100億円規模を見込む。</description>
     </item>
   </channel>
 </rss>

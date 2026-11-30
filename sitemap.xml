@@ -1297,12 +1297,47 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/kioicho-sto-341-1201.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-evening-15971-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/germany-cpi-november-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/6万ドル.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/AI.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1383,6 +1418,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/GDP.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/GTC.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1542,6 +1582,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/エヌビディア.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/オフィス.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1603,6 +1648,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/デジタル決済.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ドイツ.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1703,6 +1753,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/上海総合指数.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/不動産STO.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1832,6 +1887,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/日本ビルファンド投資法人.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/日本プロロジスリート.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
@@ -1863,6 +1923,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/東京CPI.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/東京ガーデンテラス紀尾井町.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
