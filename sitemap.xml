@@ -1447,6 +1447,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/housing-loan-variable-rate-dec-1201.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nvidia-export-control-compliance-1201.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -1762,6 +1777,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/ストラテジー.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/ソラナ.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -1933,6 +1953,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/仮想通貨.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/住宅ローン.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>

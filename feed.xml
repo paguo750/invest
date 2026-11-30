@@ -5,7 +5,28 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:15:00 +0900</lastBuildDate>
+    <item>
+      <title>ストラテジー、ビットコイン1,195枚を追加購入　保有量は85万2,500枚に</title>
+      <link>https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <description>米ストラテジーは11月30日に米証券取引委員会（SEC）へ提出した書類で、11月23日から29日にビットコイン1,195枚を7,150万ドルで購入したと開示した。平均取得価格は1枚当たり5万9,842ドルで、購入数量は9月以来の週間で最大となった。同社の保有量は85万2,500枚に達した。</description>
+    </item>
+    <item>
+      <title>エヌビディア、輸出管理と国家安全保障のコンプライアンスを強化　GPUの所在確認ツールを米国外のクラウド事業者に義務付け</title>
+      <link>https://invest.pug-o.jp/news/nvidia-export-control-compliance-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-export-control-compliance-1201.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <description>米半導体大手エヌビディアは11月30日、国家安全保障と輸出管理に関するコンプライアンス体制の強化を発表した。最高コンプライアンス責任者を新設するほか、米国外のAIクラウド事業者にGPUの所在を確認するツールの利用を求める。発表は、フアン最高経営責任者（CEO）が今週、米議会で証言するのを前にしたもの。</description>
+    </item>
+    <item>
+      <title>住宅ローンの変動金利、三菱UFJと三井住友が引き上げ　基準金利は年3.625％に</title>
+      <link>https://invest.pug-o.jp/news/housing-loan-variable-rate-dec-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/housing-loan-variable-rate-dec-1201.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <description>大手銀行5行は11月30日、12月に適用する住宅ローン金利を発表した。契約者の約8割が利用する変動型では、三菱UFJ銀行と三井住友銀行が基準金利を0.25％引き上げ、年3.625％とした。9月の日銀利上げを受けた対応で、引き上げは3カ月ぶりになる。10年固定型は、みずほ銀行を除く4行が引き下げた。</description>
+    </item>
     <item>
       <title>日経225先物12月限は6万0230円で終了　前日比1400円高</title>
       <link>https://invest.pug-o.jp/news/nikkei225-futures-60230-1130.html</link>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-2year-low-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
       <description>不動産投資信託（REIT）の総合的な値動きを示す東証REIT指数が30日、前週末比1.3％安の1,626.25となり、2024年12月以来、約2年ぶりの安値をつけた。米指数算出大手MSCIが30日、全世界株指数から最大手の日本ビルファンド投資法人を除外したことが売りを呼んだ。上場している全58銘柄のうち9割が下落した。新築分譲マンションの価格下落などを背景に住宅関連も売られている。</description>
-    </item>
-    <item>
-      <title>ビットコイン、29日朝も5万9,000ドル台で推移　現物ETFは8営業日連続の純流出</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-sunday-morning-below-60k-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
-      <description>ビットコインは29日朝も6万ドルを下回る水準で推移している。29日午前6時35分時点の価格は5万9,175ドルで、前日の朝から584.3ドル下げ、2朝続けて6万ドルの下で朝を迎えた。米国のビットコイン現物ETFからは資金の流出が続いており、27日は3億8,900万ドルの純流出となった。11月23日〜29日の週足は日本時間30日午前9時に確定する。</description>
-    </item>
-    <item>
-      <title>S&amp;P、フランスの格付け見通しを「ネガティブ」に引き下げ　格付けはA+で据え置き</title>
-      <link>https://invest.pug-o.jp/news/sp-france-outlook-negative-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/sp-france-outlook-negative-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
-      <description>格付け会社S&amp;Pグローバルは27日、フランスの信用格付けの見通しを「安定的」から「ネガティブ」に引き下げた。経済成長の鈍化と利払い費の増加により財政赤字の削減が難しくなっていることを理由に挙げた。格付け自体は「A+／A-1」に据え置いたが、2026年と2027年の財政赤字は従来予想より拡大するとの見通しも示した。フランスは第2四半期に景気後退入りしたことが同日、国家統計経済研究所（INSEE）の発</description>
-    </item>
-    <item>
-      <title>DARWIN funding、開発型50号ファンドの募集を12月1日に開始　練馬区の新築レジデンスが対象</title>
-      <link>https://invest.pug-o.jp/news/darwin-funding-50-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/darwin-funding-50-1201.html</guid>
-      <pubDate>Mon, 30 Nov 2026 18:00:00 +0900</pubDate>
-      <description>ダーウィンアセットパートナーズは、不動産投資型クラウドファンディング「DARWIN funding」で開発型50号ファンドの出資者募集を12月1日9時から始める。対象は練馬区エリアの新築レジデンスの建築で、募集金額は4億7,970万円、想定利回りは年利8.0％（税引前）、想定運用期間は12カ月としている。募集は抽選式で、12月20日17時まで受け付ける。</description>
     </item>
   </channel>
 </rss>
