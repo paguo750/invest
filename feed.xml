@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:13:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,27 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>おうちの再生ファンドVIFA29号、12月3日から募集開始　想定利回り6.0％・毎月配当</title>
+      <link>https://invest.pug-o.jp/news/vifa-29-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/vifa-29-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
+      <description>東京都江戸川区篠崎町の戸建て賃貸物件を対象とする、家賃収入を原資とするインカムゲイン型のファンド「おうちの再生ファンドVIFA29号」の募集が、12月3日12時から始まる。想定利回りは年6.0％（税込）で、配当は毎月行われる。1口1万円から出資でき、同物件を対象とした過去のファンドはいずれも完売し、償還・配当まで完了している、と発表では説明されている。</description>
+    </item>
+    <item>
+      <title>国内REIT型投信、1年運用成績はすべてマイナス　10月末までの1年間</title>
+      <link>https://invest.pug-o.jp/news/reit-funds-1y-all-negative-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/reit-funds-1y-all-negative-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
+      <description>日本経済新聞が2026年10月末までの1年間で調べたところ、国内REIT型投信の運用成績はすべてマイナスだった。純資産額が500億円を超える投信は1本もない。長期金利の上昇が一服する中でも東証REIT指数の反発は弱く、日銀の利上げが続くとの見方から長期金利が再び上昇する懸念が残っている、と記事は伝えている。</description>
+    </item>
+    <item>
+      <title>日経平均は13時時点で6万0490円、419円高　TOPIXは3907ポイント</title>
+      <link>https://invest.pug-o.jp/news/nikkei-1300-60490-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1300-60490-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
+      <description>13時時点の東京株式市場では、日経平均株価が前日比419円99銭高の6万0490円74銭となった。後場の寄り付き直後から前場終値と比べて上げ幅を広げ、TOPIXも28.39ポイント高の3907.05だった。外国為替市場ではドル円が1ドル＝159円70銭近辺で推移している。</description>
+    </item>
+    <item>
       <title>ジャストフィット軽井沢、12月1日正午から募集開始　想定年利6.1％で運用期間182日</title>
       <link>https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</guid>
       <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
       <description>植田和男総裁は11月30日、名古屋市での金融経済懇談会の講演で、追加利上げについて「次回会合を含め、毎回の決定会合において経済・物価・金融情勢をしっかりと分析し、適切に政策を判断していく」と述べた。現在の政策金利は1.25％程度で、12月に0.25％引き上げられれば1.5％程度になる。日銀は10月の会合で、基調的な物価上昇率が目標の2％に到達したとの見方を示していた。</description>
-    </item>
-    <item>
-      <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
-      <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/iip-october-down-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <description>経済産業省が30日に発表した10月の鉱工業生産指数速報（2020年=100、季節調整済み）は前月比1.6%低下の102.2となり、2カ月ぶりに下がった。発表は30日午前8時50分に行われた。速報値は今後、確報で修正されることがある。</description>
-    </item>
-    <item>
-      <title>元日銀理事の前田氏、市場波乱なければ12月利上げの公算大との見方　最終金利は2〜2.25%が望ましい</title>
-      <link>https://invest.pug-o.jp/news/maeda-boj-december-hike-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/maeda-boj-december-hike-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <description>前田栄治・元日銀理事はロイターとのインタビューで、金融市場に過度な変動がなければ日銀は12月に追加利上げする公算が大きいとの見方を示した。基調的な物価上昇率は日銀の見立てを上回っている可能性があるとし、政策金利の最終到達点は中立金利を上回る2〜2.25%程度が望ましいと述べた。インタビューは27日に行われた。現在の政策金利は1.25%程度で、9月の会合で引き上げられた。</description>
-    </item>
-    <item>
-      <title>日経平均は続伸して始まり、一時5万9,000円台を回復　寄り付きは59,365円</title>
-      <link>https://invest.pug-o.jp/news/nikkei-open-59365-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-59365-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <description>週明け30日の東京株式市場で日経平均株価は続伸して始まった。前週末27日の終値58,711.11円から一時600円を超えて上昇し、5万9,000円台を回復した。寄り付きは59,365.90円で、前週末終値比654.79円高（+1.12%）だった。前週末27日は米株高の流れを受け、半導体・AI関連株を中心に買い戻され、1,211.95円高の58,711.11円で取引を終えていた。</description>
     </item>
   </channel>
 </rss>
