@@ -5,7 +5,35 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:14:00 +0900</lastBuildDate>
+    <item>
+      <title>米ビットコイン現物ETF、11月の純流出は62億ドルで過去最大　9営業日連続の流出</title>
+      <link>https://invest.pug-o.jp/news/us-btc-etf-november-outflow-62b-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-btc-etf-november-outflow-62b-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <description>米国のビットコイン現物ETFは11月、62億ドルの純流出となり、2024年1月の取引開始以来、月間最大の流出額となった。12月1日の流出は4億2,350万ドルで、純流出は9営業日連続となった。ビットコインは11月に約23％下落し、2022年6月以来の大幅な月間下落となったが、12月1日には6万ドル台を回復している。</description>
+    </item>
+    <item>
+      <title>TORCHES、データセンター用地ファンドNo.75を12月2日12時から募集　想定利回り年22.0％</title>
+      <link>https://invest.pug-o.jp/news/torches-75-datacenter-murakami-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/torches-75-datacenter-murakami-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <description>不動産クラウドファンディングのTORCHESは、12月2日12時から「No.75 新潟県村上市 データセンター用地ファンド」の募集を始める。対象は新潟県村上市本町のデータセンター事業用地1,061.68平方メートルで、想定年利回りは22.0％（税引前）、運用期間は約12カ月、募集金額は24億5,538万円となっている。募集方式は先着式で、募集期間は12月14日15時まで。TORCHESはデータセン</description>
+    </item>
+    <item>
+      <title>米10月の求人件数は773.9万件、約2年半ぶりの高水準　予想を上回る</title>
+      <link>https://invest.pug-o.jp/news/us-jolts-october-7739m-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-jolts-october-7739m-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <description>米労働省が1日に発表した10月の雇用動態調査（JOLTS）によると、月末時点の求人件数は773万9,000件となり、前月から21万4,000件増加した。2024年5月以来、約2年半ぶりの高水準で、ロイターがまとめたエコノミスト予想の745万件を上回った。一方で採用は536万5,000件へ減少し、解雇・離職は156万7,000件へ減少した。</description>
+    </item>
+    <item>
+      <title>ドル円は160円台に上昇、2時時点で160円46銭　7月下旬以来の円安水準</title>
+      <link>https://invest.pug-o.jp/news/usdjpy-above-160-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-above-160-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <description>1日のニューヨーク外国為替市場で、ドル円は160円台に上昇した。米労働省が発表した10月の求人件数と、米供給管理協会（ISM）の11月製造業景況指数がいずれも予想を上回ったことを受けて、ドル買いの動きが広がった。2日2時現在のドル円は160円46〜48銭で、7月下旬以来の円安水準となっている。</description>
+    </item>
     <item>
       <title>コインベースCEO、ビットコインは底打ちの可能性に言及　2030年に40万ドルとの見方も</title>
       <link>https://invest.pug-o.jp/news/coinbase-ceo-bitcoin-bottom-400k-2030.html</link>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/lseed-40-dec1.html</guid>
       <pubDate>Tue, 01 Dec 2026 22:00:00 +0900</pubDate>
       <description>ランドネットが運営する不動産クラウドファンディング『LSEED』の第40号ファンドは、12月5日12時から一般募集を始める。募集金額は6,243万円で、年予定利回りは4.5％、運用予定期間は1年となっている。一般募集に先立ち、12月4日12時からは優先募集が行われ、前回ファンドに出資できなかった投資家に優先応募権が付与される。</description>
-    </item>
-    <item>
-      <title>ビットコインは6万ドル台を回復、午後に6万0418ドル　安値5万7809ドルから上昇</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-above-60000-evening-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-60000-evening-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
-      <description>ビットコインは1日、6万ドル台を回復した。12月1日の取引では約6万0418ドルで推移し、日中のレンジは5万7809ドル55セントから6万0538ドル12セントだった。1日未明には5万7873ドルまで下落していたが、MSCIからのストラテジー除外の発効後に反発し、午後にかけて6万ドル台を回復した。11月の月間では約23.2％の下落となっていた。</description>
-    </item>
-    <item>
-      <title>STELLAVIAがリブランディング、新サービス「宿主優待」を開始　初回ファンドは京都の旅館</title>
-      <link>https://invest.pug-o.jp/news/stellavia-yadonushi-yutai-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/stellavia-yadonushi-yutai-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
-      <description>ホテルを投資対象とする不動産クラウドファンディング「STELLAVIA（ステラヴィア）」を運営するStella Assetは、12月1日にブランドを刷新し、新サービス「宿主優待」を開始した。「宿主優待」では、宿主ファンドへの投資で運用によるリターンに加え、ホテルの宿泊に使える「宿主マイル」が貯まる。初回ファンドは京都・嵯峨野の談山旅館「暮雨・朝雪」で、募集は12月14日から始まる。</description>
-    </item>
-    <item>
-      <title>東証REIT指数は1634.76、2年ぶり安値から反発　11月末は1626.25</title>
-      <link>https://invest.pug-o.jp/news/tse-reit-index-1634-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-1634-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
-      <description>東証REIT指数は1日、前日比8.51ポイント高の1634.76で取引を終えた。11月30日には前週末比1.3％安の1626.25となり、2024年12月以来、約2年ぶりの安値をつけていた。11月30日の取引終了時点で、MSCIのオール・カントリー・ワールド・インデックスから日本ビルファンド投資法人が除外され、日本のREITの組み入れ数はゼロとなった。</description>
-    </item>
-    <item>
-      <title>日銀の債券市場サーベイ、機能度DIはマイナス8　3四半期連続で改善</title>
-      <link>https://invest.pug-o.jp/news/boj-bond-market-survey-nov2026.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/boj-bond-market-survey-nov2026.html</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
-      <description>日銀が1日に発表した「債券市場サーベイ」の11月調査で、債券市場の機能度に対する市場参加者の見方を示す機能度判断DIはマイナス8となった。8月の前回調査（マイナス12）を上回り、3四半期連続の改善となった。調査期間は11月2〜9日で、日銀の国債売買オペ先や大手機関投資家など77社が対象だった。</description>
     </item>
   </channel>
 </rss>
