@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:16:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,48 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>ビットコインは6万ドル台を回復、午後に6万0418ドル　安値5万7809ドルから上昇</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-above-60000-evening-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-60000-evening-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>ビットコインは1日、6万ドル台を回復した。12月1日の取引では約6万0418ドルで推移し、日中のレンジは5万7809ドル55セントから6万0538ドル12セントだった。1日未明には5万7873ドルまで下落していたが、MSCIからのストラテジー除外の発効後に反発し、午後にかけて6万ドル台を回復した。11月の月間では約23.2％の下落となっていた。</description>
+    </item>
+    <item>
+      <title>STELLAVIAがリブランディング、新サービス「宿主優待」を開始　初回ファンドは京都の旅館</title>
+      <link>https://invest.pug-o.jp/news/stellavia-yadonushi-yutai-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/stellavia-yadonushi-yutai-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>ホテルを投資対象とする不動産クラウドファンディング「STELLAVIA（ステラヴィア）」を運営するStella Assetは、12月1日にブランドを刷新し、新サービス「宿主優待」を開始した。「宿主優待」では、宿主ファンドへの投資で運用によるリターンに加え、ホテルの宿泊に使える「宿主マイル」が貯まる。初回ファンドは京都・嵯峨野の談山旅館「暮雨・朝雪」で、募集は12月14日から始まる。</description>
+    </item>
+    <item>
+      <title>東証REIT指数は1634.76、2年ぶり安値から反発　11月末は1626.25</title>
+      <link>https://invest.pug-o.jp/news/tse-reit-index-1634-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-1634-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>東証REIT指数は1日、前日比8.51ポイント高の1634.76で取引を終えた。11月30日には前週末比1.3％安の1626.25となり、2024年12月以来、約2年ぶりの安値をつけていた。11月30日の取引終了時点で、MSCIのオール・カントリー・ワールド・インデックスから日本ビルファンド投資法人が除外され、日本のREITの組み入れ数はゼロとなった。</description>
+    </item>
+    <item>
+      <title>日銀の債券市場サーベイ、機能度DIはマイナス8　3四半期連続で改善</title>
+      <link>https://invest.pug-o.jp/news/boj-bond-market-survey-nov2026.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/boj-bond-market-survey-nov2026.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>日銀が1日に発表した「債券市場サーベイ」の11月調査で、債券市場の機能度に対する市場参加者の見方を示す機能度判断DIはマイナス8となった。8月の前回調査（マイナス12）を上回り、3四半期連続の改善となった。調査期間は11月2〜9日で、日銀の国債売買オペ先や大手機関投資家など77社が対象だった。</description>
+    </item>
+    <item>
+      <title>ドル円は17時時点で159円80銭、3日続落　日中は159円97銭まで上昇</title>
+      <link>https://invest.pug-o.jp/news/usdjpy-159-80-evening-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-159-80-evening-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>1日の東京外国為替市場で、円相場は17時時点で1ドル＝159円80〜81銭となり、前日の同時点に比べて18銭の円安・ドル高となった。円相場は3日続落した。米連邦準備理事会（FRB）の追加利上げ観測を背景にドル買いが入り、日中は一時159円97銭近辺まで上昇し、160円に接近した場面があった。</description>
+    </item>
+    <item>
+      <title>日経平均は285円高の6万0355円で終了、4営業日続伸　TOPIXは3905ポイント</title>
+      <link>https://invest.pug-o.jp/news/nikkei-close-60355-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-60355-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0900</pubDate>
+      <description>1日の東京株式市場で、日経平均株価は前日比285円10銭高の6万0355円85銭で取引を終えた。4営業日続伸となり、6万円台を維持した。米国の主要株価指数の上昇を受け、人工知能（AI）や半導体関連銘柄に買い注文が広がった。東証株価指数（TOPIX）は26.35ポイント高の3905.01だった。</description>
+    </item>
+    <item>
       <title>ビットコイン、MSCI除外の発効後に反発　5万7873ドルから5万9800ドル台へ</title>
       <link>https://invest.pug-o.jp/news/bitcoin-msci-removal-rebound-dec1.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-msci-removal-rebound-dec1.html</guid>
@@ -103,48 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1400-60371-dec1.html</guid>
       <pubDate>Tue, 01 Dec 2026 15:00:00 +0900</pubDate>
       <description>1日14時時点の日経平均株価は6万0371円81銭で、前日比301円06銭高となった。TOPIXは3901.06ポイントで、前日比22.40ポイント高。13時時点（6万0490円74銭）からはやや水準を下げたものの、6万円台を維持している。</description>
-    </item>
-    <item>
-      <title>DARWIN funding開発型50号、12月1日9時から募集開始　想定利回り8.0％・練馬区の新築レジデンス</title>
-      <link>https://invest.pug-o.jp/news/darwin-funding-50-nerima-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/darwin-funding-50-nerima-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0900</pubDate>
-      <description>12月1日9時、練馬区の新築レジデンスを対象とする開発型ファンド「DARWIN funding 開発型50号」の出資者募集が始まった。募集金額は4億7970万円、想定利回りは年8.0％（税引前）、想定運用期間は12ヶ月で、募集方式は抽選式となっている。対象物件はRC造地上4階建て・地下1階付きの共同住宅の新築工事で、運用期間は2027年1月1日から同年12月31日までとされている。</description>
-    </item>
-    <item>
-      <title>機関投資家の不動産投資先、私募リートが年金・一般機関投資家とも最多　ARES調査</title>
-      <link>https://invest.pug-o.jp/news/ares-institutional-real-estate-survey-2026.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ares-institutional-real-estate-survey-2026.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0900</pubDate>
-      <description>不動産証券化協会（ARES）が11月26日に公表した第26回「機関投資家の不動産投資に関するアンケート調査」では、すでに投資している対象として国内私募リートを挙げた割合が、年金基金で61％、生命保険会社や銀行などの一般機関投資家で60％となり、ともに最多だった。今回初めて調査対象に加わった大学法人・学校法人でも、私募リートが64％で最も多かった。一方、不動産に投資している割合は年金が75％、一般機</description>
-    </item>
-    <item>
-      <title>おうちの再生ファンドVIFA29号、12月3日から募集開始　想定利回り6.0％・毎月配当</title>
-      <link>https://invest.pug-o.jp/news/vifa-29-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/vifa-29-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
-      <description>東京都江戸川区篠崎町の戸建て賃貸物件を対象とする、家賃収入を原資とするインカムゲイン型のファンド「おうちの再生ファンドVIFA29号」の募集が、12月3日12時から始まる。想定利回りは年6.0％（税込）で、配当は毎月行われる。1口1万円から出資でき、同物件を対象とした過去のファンドはいずれも完売し、償還・配当まで完了している、と発表では説明されている。</description>
-    </item>
-    <item>
-      <title>国内REIT型投信、1年運用成績はすべてマイナス　10月末までの1年間</title>
-      <link>https://invest.pug-o.jp/news/reit-funds-1y-all-negative-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/reit-funds-1y-all-negative-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
-      <description>日本経済新聞が2026年10月末までの1年間で調べたところ、国内REIT型投信の運用成績はすべてマイナスだった。純資産額が500億円を超える投信は1本もない。長期金利の上昇が一服する中でも東証REIT指数の反発は弱く、日銀の利上げが続くとの見方から長期金利が再び上昇する懸念が残っている、と記事は伝えている。</description>
-    </item>
-    <item>
-      <title>日経平均は13時時点で6万0490円、419円高　TOPIXは3907ポイント</title>
-      <link>https://invest.pug-o.jp/news/nikkei-1300-60490-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1300-60490-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 +0900</pubDate>
-      <description>13時時点の東京株式市場では、日経平均株価が前日比419円99銭高の6万0490円74銭となった。後場の寄り付き直後から前場終値と比べて上げ幅を広げ、TOPIXも28.39ポイント高の3907.05だった。外国為替市場ではドル円が1ドル＝159円70銭近辺で推移している。</description>
-    </item>
-    <item>
-      <title>ジャストフィット軽井沢、12月1日正午から募集開始　想定年利6.1％で運用期間182日</title>
-      <link>https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
-      <description>シマダアセットパートナーズが運営する不動産クラウドファンディング「ジャストフィット」で、新ファンド「ジャストフィット軽井沢」の募集が12月1日12時に始まった。対象は長野県軽井沢町にある一棟賃貸アパート「サンセット軽井沢」だ。想定年利は6.1％（税引前）、運用期間は182日、募集金額は6,000万円で、最低出資額は1万円、劣後出資比率は25％となっている。</description>
     </item>
   </channel>
 </rss>
