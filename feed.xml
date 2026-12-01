@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:12:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,20 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>ドル円は10時時点で159円台半ば　日銀の12月利上げ観測が円買いを呼ぶ</title>
+      <link>https://invest.pug-o.jp/news/usdjpy-159-mid-morning-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-159-mid-morning-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0900</pubDate>
+      <description>日銀の12月利上げ観測の高まりを背景に、1日午前の東京外国為替市場では円買い・ドル売りが入った。10時時点の円相場は1ドル＝159円57〜58銭で、前日17時時点と比べて5銭の円高・ドル安だった。一方で、米国の追加利上げ観測は根強く、円の上値は限られている。ドルは20カ月ぶりの高値圏で推移している。</description>
+    </item>
+    <item>
+      <title>日経平均は前場、6万0078円で小幅高　TOPIXは3884ポイント</title>
+      <link>https://invest.pug-o.jp/news/nikkei-morning-close-60078-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-60078-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0900</pubDate>
+      <description>1日の東京株式市場で、日経平均株価は前場を前日比7円86銭高の6万0078円61銭で終えた。TOPIXも5.38ポイント高の3884.04だった。寄り付きは6万0193円と前日比122円高で始まったあと、10時ごろには一時200円ほど安い5万9800円台後半まで下げる場面があった。AI・半導体関連への買いが指数を下支えした。</description>
+    </item>
+    <item>
       <title>ビットコイン、11月は約23％下落　2022年6月以来の大幅な月間下落</title>
       <link>https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/msci-review-rebalance-today-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
       <description>米MSCIの2026年11月の定期見直しによる銘柄入れ替えが、30日の取引終了時に実施される。日本株は新規採用がなく、ANAホールディングス、大東建託、阪急阪神ホールディングス、日本ビルファンド投資法人、日産自動車の5銘柄が主要な指数から外れる。MSCIは日本時間11月12日早朝に結果を発表した。5銘柄のうち大東建託、阪急阪神ホールディングス、日本ビルファンド投資法人、日産自動車の4銘柄は同じ日に</description>
-    </item>
-    <item>
-      <title>植田日銀総裁、きょう名古屋で講演へ　1年前の同じ場では12月利上げを予告</title>
-      <link>https://invest.pug-o.jp/news/ueda-nagoya-speech-today-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-nagoya-speech-today-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-      <description>日銀の植田和男総裁は30日、名古屋市で開く金融経済懇談会で講演する。講演は10時5分からで、同日に記者会見も予定されている。1年前の2025年12月1日、植田総裁は同じ懇談会で12月の利上げの是非について適切に判断したいと述べた。その後、市場の12月利上げの織り込みは約2割から8割超に跳ね上がり、日銀は12月に利上げに踏み切った。日本経済新聞は28日、今回の講演について日銀幹部が「いまの市場の織り</description>
-    </item>
-    <item>
-      <title>DRAMは2027年にさらに逼迫へ　マイクロンが需給見通しを示し、買い手の調達は希望量の半分に</title>
-      <link>https://invest.pug-o.jp/news/dram-supply-tightening-2027-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/dram-supply-tightening-2027-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
-      <description>米メモリ大手マイクロン・テクノロジーの経営陣は、2027年と2028年のメモリ需給が2026年よりさらに逼迫するとの見通しを示した。日本経済新聞の11月29日朝刊によると、DRAMは2027年にさらに逼迫し、買い手が希望する量の半分しか調達できない状況になっている。AI向けデータセンターの需要が拡大する一方、新工場の稼働は2027年半ば以降で、供給の立ち上がりには時間がかかるとしている。</description>
     </item>
   </channel>
 </rss>
