@@ -1722,6 +1722,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-dec1-close-dow-50935-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-10y-yield-above-5pct-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-below-60000-morning-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/13時.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -1828,6 +1843,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/FRB.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/FRB利上げ.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2153,6 +2173,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ドル円.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ナスダック.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2643,6 +2668,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/積水ハウス・リート.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/米10年債利回り.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
