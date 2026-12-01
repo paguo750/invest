@@ -5,7 +5,28 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:49:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:16:00 +0900</lastBuildDate>
+    <item>
+      <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
+      <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <description>前日に6万円台を回復した日経平均株価は、1日の取引を小幅高で始めた。寄り付きは60,193.13円で、前日終値と比べ122.38円高かった。一方、大阪取引所の日経平均先物12月物は反落して始まり、寄り付きは前日の清算値と比べ270円安い5万9960円だった。</description>
+    </item>
+    <item>
+      <title>7～9月期の経常利益は12.0％増、設備投資は5.4％増　法人企業統計</title>
+      <link>https://invest.pug-o.jp/news/corporate-stats-jul-sep-ordinary-profit-12pct.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/corporate-stats-jul-sep-ordinary-profit-12pct.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <description>7～9月期の全産業（金融業・保険業を除く）の経常利益は前年同期比12.0％増の30兆8362億円となり、増益は8四半期連続となった。ソフトウエアを含む設備投資は同5.4％増の14兆5482億円で、7四半期連続のプラスだった。財務省が1日に発表した法人企業統計調査によるものだ。</description>
+    </item>
+    <item>
+      <title>10月の有効求人倍率は1.19倍、完全失業率は2.4％　求人数は前月比0.4％減</title>
+      <link>https://invest.pug-o.jp/news/oct-job-openings-ratio-1-19-unemployment-2-4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/oct-job-openings-ratio-1-19-unemployment-2-4.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <description>厚生労働省と総務省が1日に発表した10月の雇用関連指標では、有効求人倍率（季節調整値）が1.19倍、完全失業率（同）が2.4％となり、ともに前月から横ばいだった。10月の有効求人数は前月比0.4％減、有効求職者数は0.5％減で、求人・求職とも小幅に減少した。就業者数は前月から11万人増の6879万人、完全失業者数は3万人増の170万人だった。</description>
+    </item>
     <item>
       <title>WTI原油は11月に約21％下落、6月以来の月間安　中東産油国の輸出継続が背景</title>
       <link>https://invest.pug-o.jp/news/wti-november-drop-21pct.html</link>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 23:00:00 +0900</pubDate>
       <description>エヌビディアの開発者会議「GTC Washington, D.C.」が米東部時間11月30日に開幕した。会期は12月3日までで、初日は開発者向けのワークショップが行われた。12月1日の基調講演は、ハイパースケールと高性能コンピューティングを統括するイアン・バック副社長が務める。ファンCEOは議会での公聴会出席と日程が重なり、公開の基調講演には登壇しない見通しだと報じられている。</description>
-    </item>
-    <item>
-      <title>ドイツの11月インフレ率は2.7％に鈍化　予想と一致、ユーロ圏の発表は12月1日</title>
-      <link>https://invest.pug-o.jp/news/germany-cpi-november-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/germany-cpi-november-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 23:00:00 +0900</pubDate>
-      <description>ドイツ連邦統計庁が30日発表した11月の消費者物価指数（CPI）速報値は、EU基準（HICP）で前年比2.7％上昇した。伸びは10月の2.8％から小幅に鈍化し、ロイターがまとめたアナリスト予想と一致した。前月比では0.6％低下した。食品とエネルギーを除いたコアインフレ率は前年比2.2％上昇し、エネルギー価格は同9.6％上昇した。</description>
-    </item>
-    <item>
-      <title>ドル円は20時時点で159円71銭台　東京市場では159円38銭まで下げたあと切り返す</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-evening-15971-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-evening-15971-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
-      <description>30日の東京外国為替市場でドル円は、午前中に159円38銭まで下げたあと、午後の日経平均株価の大幅高を受けた円売りと米長期金利高に伴うドル買いで159円74銭まで上昇した。20時時点では1ドル＝159円71銭〜72銭。17時時点では159円62銭〜63銭だった。ユーロ円は20時時点で1ユーロ＝174円14銭〜16銭。</description>
-    </item>
-    <item>
-      <title>ビットコインの週足は8週連続の陰線　11月の月間下落率は2022年6月以来の大きさに</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-weekly-8th-red-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
-      <description>ビットコインは11月29日、安値5万8,237ドルまで下げたあと6万1,000ドルまで戻し、6万13ドルで取引を終えた。終値で6万ドルを上回るのは3日ぶり。11月23日〜29日の週足は始値を約2.1％下回る陰線で確定し、10月5日の週から8週連続の陰線となった。11月の月足は30日午後の時点で月初から約22％低い水準で、このまま終わると月間の下落率は2022年6月以来の大きさになる。米国のビットコ</description>
     </item>
   </channel>
 </rss>
