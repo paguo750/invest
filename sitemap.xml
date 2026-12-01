@@ -1662,6 +1662,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/lseed-40-dec1.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/miralita-receivables-fund-5th-dec1.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/13時.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -2117,12 +2127,22 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/ミラリタ.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/ユナイテッド・アーバン投資法人.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ユナイテッド・フィデリティ銀行.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ランドネット.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2172,6 +2192,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/不動産売買代金.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/不動産投資.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -2217,6 +2242,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/債権買取ファンド.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/先物.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -2238,6 +2268,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/利上げ.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/利回り4.5％.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
