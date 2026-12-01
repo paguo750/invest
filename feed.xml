@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:13:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:12:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,20 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>DARWIN funding開発型50号、12月1日9時から募集開始　想定利回り8.0％・練馬区の新築レジデンス</title>
+      <link>https://invest.pug-o.jp/news/darwin-funding-50-nerima-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/darwin-funding-50-nerima-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0900</pubDate>
+      <description>12月1日9時、練馬区の新築レジデンスを対象とする開発型ファンド「DARWIN funding 開発型50号」の出資者募集が始まった。募集金額は4億7970万円、想定利回りは年8.0％（税引前）、想定運用期間は12ヶ月で、募集方式は抽選式となっている。対象物件はRC造地上4階建て・地下1階付きの共同住宅の新築工事で、運用期間は2027年1月1日から同年12月31日までとされている。</description>
+    </item>
+    <item>
+      <title>機関投資家の不動産投資先、私募リートが年金・一般機関投資家とも最多　ARES調査</title>
+      <link>https://invest.pug-o.jp/news/ares-institutional-real-estate-survey-2026.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ares-institutional-real-estate-survey-2026.html</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0900</pubDate>
+      <description>不動産証券化協会（ARES）が11月26日に公表した第26回「機関投資家の不動産投資に関するアンケート調査」では、すでに投資している対象として国内私募リートを挙げた割合が、年金基金で61％、生命保険会社や銀行などの一般機関投資家で60％となり、ともに最多だった。今回初めて調査対象に加わった大学法人・学校法人でも、私募リートが64％で最も多かった。一方、不動産に投資している割合は年金が75％、一般機</description>
+    </item>
+    <item>
       <title>おうちの再生ファンドVIFA29号、12月3日から募集開始　想定利回り6.0％・毎月配当</title>
       <link>https://invest.pug-o.jp/news/vifa-29-dec1.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/vifa-29-dec1.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-60078-dec1.html</guid>
       <pubDate>Tue, 01 Dec 2026 11:00:00 +0900</pubDate>
       <description>1日の東京株式市場で、日経平均株価は前場を前日比7円86銭高の6万0078円61銭で終えた。TOPIXも5.38ポイント高の3884.04だった。寄り付きは6万0193円と前日比122円高で始まったあと、10時ごろには一時200円ほど安い5万9800円台後半まで下げる場面があった。AI・半導体関連への買いが指数を下支えした。</description>
-    </item>
-    <item>
-      <title>ビットコイン、11月は約23％下落　2022年6月以来の大幅な月間下落</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
-      <description>12月1日9時時点でビットコインは約948万9870円となり、前日比0.78％の下落となった。11月の月間では約23％下落し、2022年6月以来の大幅な下げとなった。米株式市場ではナスダック総合指数が11月30日に1.45％高となった一方、ビットコインは軟調な推移が続いている。暗号資産市場全体の時価総額は12月1日9時時点で327.39兆円だった。</description>
-    </item>
-    <item>
-      <title>日銀・植田総裁、12月利上げに含み　次回会合は12月17〜18日</title>
-      <link>https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
-      <description>植田和男総裁は11月30日、名古屋市での金融経済懇談会の講演で、追加利上げについて「次回会合を含め、毎回の決定会合において経済・物価・金融情勢をしっかりと分析し、適切に政策を判断していく」と述べた。現在の政策金利は1.25％程度で、12月に0.25％引き上げられれば1.5％程度になる。日銀は10月の会合で、基調的な物価上昇率が目標の2％に到達したとの見方を示していた。</description>
     </item>
   </channel>
 </rss>
