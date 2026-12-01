@@ -1562,6 +1562,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/21シェアーズ.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -1923,6 +1933,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ビットコイン価格.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>

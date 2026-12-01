@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:16:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:14:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,20 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>ビットコイン、11月は約23％下落　2022年6月以来の大幅な月間下落</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-down-23pct.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
+      <description>12月1日9時時点でビットコインは約948万9870円となり、前日比0.78％の下落となった。11月の月間では約23％下落し、2022年6月以来の大幅な下げとなった。米株式市場ではナスダック総合指数が11月30日に1.45％高となった一方、ビットコインは軟調な推移が続いている。暗号資産市場全体の時価総額は12月1日9時時点で327.39兆円だった。</description>
+    </item>
+    <item>
+      <title>日銀・植田総裁、12月利上げに含み　次回会合は12月17〜18日</title>
+      <link>https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ueda-dec-rate-hike-hint-1201.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
+      <description>植田和男総裁は11月30日、名古屋市での金融経済懇談会の講演で、追加利上げについて「次回会合を含め、毎回の決定会合において経済・物価・金融情勢をしっかりと分析し、適切に政策を判断していく」と述べた。現在の政策金利は1.25％程度で、12月に0.25％引き上げられれば1.5％程度になる。日銀は10月の会合で、基調的な物価上昇率が目標の2％に到達したとの見方を示していた。</description>
+    </item>
+    <item>
       <title>10月の鉱工業生産は前月比1.6%低下　2カ月ぶりのマイナス</title>
       <link>https://invest.pug-o.jp/news/iip-october-down-1130.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/iip-october-down-1130.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/dram-supply-tightening-2027-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
       <description>米メモリ大手マイクロン・テクノロジーの経営陣は、2027年と2028年のメモリ需給が2026年よりさらに逼迫するとの見通しを示した。日本経済新聞の11月29日朝刊によると、DRAMは2027年にさらに逼迫し、買い手が希望する量の半分しか調達できない状況になっている。AI向けデータセンターの需要が拡大する一方、新工場の稼働は2027年半ば以降で、供給の立ち上がりには時間がかかるとしている。</description>
-    </item>
-    <item>
-      <title>ビットコイン、11月は約23.5％安で終了へ　2022年6月以来の大幅な月間下落</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-november-recap-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-recap-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
-      <description>ビットコインは11月を大幅な下落で終えようとしている。11月28日遅くの価格は5万9,309ドルで、月初の7万7,520.89ドルから23.49％の下落となった。11月4日に8万668.65ドルまで上昇した後、21日には5万5,711.45ドルまで下げ、月内の高値から安値までの下落率は30.94％に達した。市場心理を示すCrypto Fear &amp; Greed Indexは28日に10となり、極度の</description>
-    </item>
-    <item>
-      <title>エヌビディアのGTCがワシントンで開幕　基調講演はバック副社長が担当</title>
-      <link>https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-gtc-dc-opens-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 23:00:00 +0900</pubDate>
-      <description>エヌビディアの開発者会議「GTC Washington, D.C.」が米東部時間11月30日に開幕した。会期は12月3日までで、初日は開発者向けのワークショップが行われた。12月1日の基調講演は、ハイパースケールと高性能コンピューティングを統括するイアン・バック副社長が務める。ファンCEOは議会での公聴会出席と日程が重なり、公開の基調講演には登壇しない見通しだと報じられている。</description>
     </item>
   </channel>
 </rss>
