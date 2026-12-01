@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:14:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
@@ -84,6 +84,20 @@
       <description>米シカゴ購買部協会景気指数（11月）は57.4となり、市場予想の55.1を上回った。前月の55.3から2.1ポイントの上昇で、好不況の分岐点とされる50を上回る水準が続いている。発表は日本時間11月30日23時45分だった。</description>
     </item>
     <item>
+      <title>ジャストフィット軽井沢、12月1日正午から募集開始　想定年利6.1％で運用期間182日</title>
+      <link>https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/justfit-karuizawa-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>シマダアセットパートナーズが運営する不動産クラウドファンディング「ジャストフィット」で、新ファンド「ジャストフィット軽井沢」の募集が12月1日12時に始まった。対象は長野県軽井沢町にある一棟賃貸アパート「サンセット軽井沢」だ。想定年利は6.1％（税引前）、運用期間は182日、募集金額は6,000万円で、最低出資額は1万円、劣後出資比率は25％となっている。</description>
+    </item>
+    <item>
+      <title>日経平均は前場終値で6万0454円、383円高　TOPIXは3894ポイント</title>
+      <link>https://invest.pug-o.jp/news/nikkei-morning-close-60454-dec1.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-60454-dec1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0900</pubDate>
+      <description>前場の取引を終えた1日の東京株式市場では、日経平均株価が前日比383円66銭高の6万0454円41銭となった。寄り付きは前日比24円81銭安の6万0045円94銭と小幅に反落して始まったが、その後は買いが優勢となり、引けにかけて上げ幅を広げた。TOPIXは15.92ポイント高の3894.58だった。</description>
+    </item>
+    <item>
       <title>ドル円は10時時点で159円台半ば　日銀の12月利上げ観測が円買いを呼ぶ</title>
       <link>https://invest.pug-o.jp/news/usdjpy-159-mid-morning-dec1.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-159-mid-morning-dec1.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-59365-1130.html</guid>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <description>週明け30日の東京株式市場で日経平均株価は続伸して始まった。前週末27日の終値58,711.11円から一時600円を超えて上昇し、5万9,000円台を回復した。寄り付きは59,365.90円で、前週末終値比654.79円高（+1.12%）だった。前週末27日は米株高の流れを受け、半導体・AI関連株を中心に買い戻され、1,211.95円高の58,711.11円で取引を終えていた。</description>
-    </item>
-    <item>
-      <title>ビットコイン、日曜は5万8,237ドルまで下落後に6万1,000ドルまで反発　足元は5万9,200ドル台</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-sunday-swing-58237-61000-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-sunday-swing-58237-61000-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-      <description>ビットコインは29日（日）、午後に5万8,237ドルまで下落した後、夜にかけて買い戻されて6万ドル台を回復し、30日未明には一時6万1,000ドルまで上昇した。その後は再び下落し、30日朝は5万9,200ドル台で推移している。29日の日中は5万8,800〜5万8,900ドルの支持線を割り込み、11月25日以来の安値水準となった。週足の区切りは日本時間9時で、週の始値6万1,271ドルを下回って引け</description>
-    </item>
-    <item>
-      <title>MSCI定期見直し、きょう大引けで入れ替え　日本株は新規採用ゼロ・5銘柄が除外</title>
-      <link>https://invest.pug-o.jp/news/msci-review-rebalance-today-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/msci-review-rebalance-today-1130.html</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-      <description>米MSCIの2026年11月の定期見直しによる銘柄入れ替えが、30日の取引終了時に実施される。日本株は新規採用がなく、ANAホールディングス、大東建託、阪急阪神ホールディングス、日本ビルファンド投資法人、日産自動車の5銘柄が主要な指数から外れる。MSCIは日本時間11月12日早朝に結果を発表した。5銘柄のうち大東建託、阪急阪神ホールディングス、日本ビルファンド投資法人、日産自動車の4銘柄は同じ日に</description>
     </item>
   </channel>
 </rss>
