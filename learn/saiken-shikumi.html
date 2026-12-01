@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="債券とは何かを、国や企業などの発行体にお金を貸す仕組みから解説。額面・利率・償還日などの条件、利率と利回りの違いを単利利回りの計算式と数値例で整理し、市場金利が変化すると債券価格が逆方向に動く仕組みを説明します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/saiken-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="債券とは何かを、国や企業などの発行体にお金を貸す仕組みから解説。額面・利率・償還日などの条件、利率と利回りの違いを単利利回りの計算式と数値例で整理し、市場金利が変化すると債券価格が逆方向に動く仕組みを説明します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/saiken-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：金利・経済指標</p>
+<p class="post-meta">最終更新日：2026年12月1日</p>
+<h1 class="post-title">債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由</h1>
+<section class="post-summary">
+<p>債券は、国や地方公共団体、企業などが投資家から資金を借り入れるために発行する有価証券で、いわば借用証書を証券の形にしたものです。利子と償還の条件は発行時に定められますが、発行後の価格は市場で変動し、それに伴って利回りも変わります。ここでは、債券の条件の読み方と、利率・利回り・価格の三つの関係を計算例で整理します。</p>
+</section>
+<section>
+<h2>債券は「お金を貸す」条件を証券にしたもの</h2>
+<p>債券を買うことは、発行体にお金を貸すことに当たります。発行体は、定められた日（利払日）に利子を支払い、満期（償還日）に額面金額を払い戻すことを約束して債券を発行します。国が発行するものは国債、地方公共団体が発行するものは地方債、企業が発行するものは社債と呼ばれます。財務省の説明でも、国債は国が発行し、利子及び元本の支払（償還）を行う債券で、割引の方式で発行されるものを除き、利子は半年に1回支払われ、元本は満期時に償還されます。</p>
+<p>発行時に定められる条件には、額面金額（償還時に払い戻される金額）、利率（額面に対する年当たりの利子の割合）、利払日、償還日などがあります。固定利率の債券では利率は償還まで変わりません。一方、発行後の債券は市場で売買でき、その価格は額面と一致するとは限らないため、実際に得られる収益の割合（利回り）は利率とは別の数字になります。</p>
+<div class="flow-diagram">
+<div class="flow-step">1）発行：発行体が、額面・利率・利払日・償還日などの条件を定めて債券を発行し、投資家が購入代金を払います。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">2）利払い：発行体は利払日に、額面に利率を掛けた利子を支払います（国債では半年に1回が基本です）。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">3）市場での売買：償還前でも、債券は市場価格で売買できます。価格はその時点の市場金利などを受けて変動します。</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">4）償還：償還日に、発行体が額面金額を払い戻して債券は消滅します。</div>
+</div>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>発行体による債券の呼び名</caption>
+<thead><tr><th>発行体</th><th>債券の呼び名</th><th>利払いと償還の約束をする主体</th></tr></thead>
+<tbody>
+<tr><td>国</td><td>国債</td><td>国</td></tr>
+<tr><td>地方公共団体</td><td>地方債</td><td>その地方公共団体</td></tr>
+<tr><td>企業</td><td>社債</td><td>その企業</td></tr>
+<tr><td>国際機関など</td><td>国際機関債など</td><td>その機関</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>利率と利回りは別の数字</h2>
+<p>利率（表面利率）は、額面金額に対して支払われる利子の割合で、発行時に定められ、固定利率の債券では償還まで変わりません。これに対して利回りは、購入した価格に対して、利子と償還差損益を合わせた収益が年当たり何％になるかを示す割合です。購入価格が額面と異なれば、利率と利回りは一致しません。</p>
+<p>日本の債券市場では、利回りの表示に単利利回りが使われることが一般的です。単利利回りは「（年利子＋（額面−購入価格）÷残存年数）÷購入価格」で計算され、償還までの差損益を1年当たりに均して利子に加える考え方です。財務省の説明でも、国債を購入し償還まで保有した場合の利回り（最終利回り）は、購入価格、表面利率、償還までの期間から算出されるとされています。</p>
+<div class="example-box">
+<h3>単利利回りの計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、額面100円、利率2％（年利子2円）、残存期間2年の債券を98円で購入したとします。償還差益は 100円 − 98円 ＝ 2円 で、1年当たりでは 2円 ÷ 2年 ＝ 1円 です。</p>
+<p>単利利回りは （2円 ＋ 1円）÷ 98円 ＝ 約3.06％ です。利率は2％のままですが、額面より安い価格で買った分だけ利回りは利率を上回ります。逆に102円で購入した場合は （2円 − 1円）÷ 102円 ＝ 約0.98％ となり、利回りは利率を下回ります。</p>
+</div>
+</section>
+<section>
+<h2>価格と利回りが逆に動く仕組み</h2>
+<p>すでに発行された債券の利率と利子の額は固定されているため、市場金利が変化したとき、調整されるのは債券の価格の側です。たとえば市場で新たに発行される債券の利率が以前より高くなると、利率の低い既存の債券は、利回りが見合う水準になるまで価格が下がって取引されます。逆に市場の利率が低くなると、利率の高い既存の債券の価格は上がります。このため、債券価格と利回り（市場金利）は逆の方向に動く関係にあります。</p>
+<p>価格の変動幅は、償還までの期間（残存期間）の長さによっても異なります。受け取る利子と額面が遠い将来に多い債券ほど、金利の変化を価格に反映する度合いが大きくなります。一般に、同じ利率の債券どうしでは、残存期間の長いものほど、金利が同じ幅だけ変化したときの価格の変動幅が大きくなります。</p>
+<p>なお、償還前に売却する場合は、その時点の市場価格で換金するため、購入価格を下回る価格で売却すれば損失が生じます。償還まで保有すれば額面が払い戻される約束ですが、これは発行体が利子と元本の支払いを履行することが前提であり、発行体の信用状態が支払いに影響する点は、債券の条件とは別に押さえる必要があります。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>利率は額面に対する利子の割合で、発行時に定まります。利回りは購入価格を基準に、利子と償還差損益を合わせた年当たりの割合です。</li>
+<li>額面より安く買えば利回りは利率より高く、高く買えば利回りは利率より低くなります。</li>
+<li>既発債の利子は固定されているため、市場金利が変化すると価格の側が調整され、価格と利回りは逆に動きます。</li>
+<li>残存期間が長い債券ほど、金利変化に対する価格の変動幅が大きくなる傾向があります。</li>
+<li>国債の利子は半年に1回支払われ、元本は満期時に償還されます（財務省の説明による、割引方式のものを除く）。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.mof.go.jp/jgbs/individual/how_to/index.htm" target="_blank" rel="noopener">財務省「ご存知ですか？国債」</a></li>
+<li><a href="https://www.mof.go.jp/faq/jgbs/04aa.htm" target="_blank" rel="noopener">財務省「国債とはどのような金融商品なのですか」</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/kawase-yoin.html"><span class="card-body"><span class="article-headline">為替レートが動く要因</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
