@@ -1987,6 +1987,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/ny-stocks-dec2-mixed-dow-7day-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/katayama-bessent-fx-talks-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-etf-outflow-10days-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-10y-yield-5076-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-dec2-close-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10年債利回り.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2128,6 +2153,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ETF流出.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/ETF資金流出.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2283,6 +2313,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/REIT型投信.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/REIT指数.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
@@ -3032,6 +3067,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/片山財務相.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/物価.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -3098,6 +3138,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米国不動産.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/米国債.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
