@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:52:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:14:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,34 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>ビットコインは9時時点で959万1236円、前日比1.08％高　暗号資産の時価総額は327.39兆円</title>
+      <link>https://invest.pug-o.jp/news/crypto-market-overview-9am-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/crypto-market-overview-9am-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <description>12月2日9時時点の暗号資産市場では、時価総額が327.39兆円、24時間売買代金が11.07兆円となった。ビットコインは959万1236円で前日比1.08％高、イーサリアムは26万7212円で0.71％高、エックスアールピーは152.170円で1.29％高と、主要3銘柄がそろって前日を上回った。時価総額100億円以上の41銘柄のうち、上昇は28銘柄、下落は13銘柄だった。</description>
+    </item>
+    <item>
+      <title>A funding 10号、12月3日10時から募集開始　横浜・六角橋のプロジェクト、想定分配利回り10％</title>
+      <link>https://invest.pug-o.jp/news/a-funding-no10-rokakubashi-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/a-funding-no10-rokakubashi-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <description>アンビションDXホールディングスは、不動産投資型クラウドファンディングサービス『A funding』の10号案件について、12月3日10時から先着順で募集を受け付けると発表した。対象は神奈川県横浜市神奈川区六角橋2丁目のプロジェクトで、東急東横線「白楽」駅から徒歩12分の立地にある。募集金額は優先出資6,000万円、出資予定総額6,500万円で、想定分配利回りは年利10％、運用期間は2026年12</description>
+    </item>
+    <item>
+      <title>KDX不動産投資法人、ミリオンタウン塚口の底地を56億円で売却へ　2027年2月に</title>
+      <link>https://invest.pug-o.jp/news/kdx-million-town-tsukaguchi-sale-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/kdx-million-town-tsukaguchi-sale-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <description>KDX不動産投資法人は、兵庫県尼崎市にある商業施設「ミリオンタウン塚口」の底地を2027年2月に売却する。売却する底地の面積は8,264平米で、売却額は56億円。借地人と事業用定期借地権設定契約を結んでいるが、長期固定の賃料で収益向上の余地が小さいことから売却を決めた。売却額は直近の簿価と鑑定価格を上回っている。</description>
+    </item>
+    <item>
+      <title>日経平均は午前9時15分に6万1521円83銭、前日比1165円98銭高　TOPIXは3926.20</title>
+      <link>https://invest.pug-o.jp/news/nikkei-0915-61521-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-0915-61521-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <description>2日の東京株式市場では、日経平均株価が午前9時15分時点で6万1521円83銭となり、前日終値と比べて1165円98銭高となった。始値の6万0683円65銭から上げ幅を広げる展開で、前日の米国市場で半導体などAI関連株が上昇した流れが続いた。TOPIXも3926.20と前日比21.19ポイント高だった。</description>
+    </item>
+    <item>
       <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-nov30-close.html</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
       <description>11月30日の米国株式市場は続伸した。ダウ工業株30種平均は前週末比48.79ドル高の5万0823.73ドルで、5営業日続伸となった。ハイテク株主体のナスダック総合指数は349.71ポイント高の2万4479.21、S&amp;P500種指数は47.24ポイント高の7344.73で取引を終えた。人工知能（AI）関連株への買い戻しが続き、アルファベットは7.35％高となった。</description>
-    </item>
-    <item>
-      <title>ストラテジー、ビットコイン1,195枚を追加購入　保有量は85万2,500枚に</title>
-      <link>https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/strategy-buys-1195-btc-1201.html</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
-      <description>米ストラテジーは11月30日に米証券取引委員会（SEC）へ提出した書類で、11月23日から29日にビットコイン1,195枚を7,150万ドルで購入したと開示した。平均取得価格は1枚当たり5万9,842ドルで、購入数量は9月以来の週間で最大となった。同社の保有量は85万2,500枚に達した。</description>
-    </item>
-    <item>
-      <title>エヌビディア、輸出管理と国家安全保障のコンプライアンスを強化　GPUの所在確認ツールを米国外のクラウド事業者に義務付け</title>
-      <link>https://invest.pug-o.jp/news/nvidia-export-control-compliance-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-export-control-compliance-1201.html</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
-      <description>米半導体大手エヌビディアは11月30日、国家安全保障と輸出管理に関するコンプライアンス体制の強化を発表した。最高コンプライアンス責任者を新設するほか、米国外のAIクラウド事業者にGPUの所在を確認するツールの利用を求める。発表は、フアン最高経営責任者（CEO）が今週、米議会で証言するのを前にしたもの。</description>
-    </item>
-    <item>
-      <title>住宅ローンの変動金利、三菱UFJと三井住友が引き上げ　基準金利は年3.625％に</title>
-      <link>https://invest.pug-o.jp/news/housing-loan-variable-rate-dec-1201.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/housing-loan-variable-rate-dec-1201.html</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
-      <description>大手銀行5行は11月30日、12月に適用する住宅ローン金利を発表した。契約者の約8割が利用する変動型では、三菱UFJ銀行と三井住友銀行が基準金利を0.25％引き上げ、年3.625％とした。9月の日銀利上げを受けた対応で、引き上げは3カ月ぶりになる。10年固定型は、みずほ銀行を除く4行が引き下げた。</description>
-    </item>
-    <item>
-      <title>日経225先物12月限は6万0230円で終了　前日比1400円高</title>
-      <link>https://invest.pug-o.jp/news/nikkei225-futures-60230-1130.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei225-futures-60230-1130.html</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 +0900</pubDate>
-      <description>日経225先物（大阪取引所、12月限）は11月30日の取引を前日比1400円高の6万0230円で終えた。寄り付きは5万9530円で、シカゴの日経平均先物を大きく上回る水準での始まりとなった。現物の日経平均株価も同日、6万0070円75銭と6万円台を回復して取引を終えている。</description>
     </item>
   </channel>
 </rss>
