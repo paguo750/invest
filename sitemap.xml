@@ -1822,6 +1822,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-1400-60629-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-1300-160-75-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-november-down-23pct-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/lseed-40-dec5-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-1619-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/11月.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/13時.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -2088,6 +2118,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/PMI.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/REIT.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2527,6 +2562,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/利回り.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/利回り4.5％.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -2543,6 +2583,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/前場終値.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/募集開始.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
