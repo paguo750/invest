@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:15:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:14:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,13 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>消費者態度指数は11月に34.5、前月比0.5ポイント低下で3カ月連続の悪化　内閣府が基調判断を引き下げ</title>
+      <link>https://invest.pug-o.jp/news/consumer-confidence-index-nov-34-5-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/consumer-confidence-index-nov-34-5-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0900</pubDate>
+      <description>内閣府が2日に公表した11月の消費動向調査で、消費者態度指数は34.5となった。前月から0.5ポイントの低下で、悪化は3カ月連続。内閣府は消費者心理の基調判断を「持ち直しのテンポが緩やかになっている」に引き下げ、従来の「持ち直しの動きがみられる」から表現を改めた。指数を構成する4項目の意識調査はすべて前月より悪化した。</description>
+    </item>
+    <item>
       <title>東証REIT指数は13時18分に1619.37、前日比15.39ポイント安　11月末の1626.25を下回る</title>
       <link>https://invest.pug-o.jp/news/tse-reit-index-1619-dec2.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/tse-reit-index-1619-dec2.html</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
       <description>2日正午ごろのビットコインは5万9900ドル台で取引され、6万ドルを下回る水準が続いている。1日には6万1500ドルまで上昇したあと、2日朝に6万ドルを割り込んだ。Finnhubの集計では、12時06分（日本時間）時点の価格は5万9939.83ドルで、前日終値と比べ0.73％安となっている。1カ月の騰落率はマイナス20.44％だった。</description>
-    </item>
-    <item>
-      <title>日経平均は午前終値1001円高の6万1357円52銭、約2週間ぶりに6万1000円台を回復</title>
-      <link>https://invest.pug-o.jp/news/nikkei-morning-close-61357-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-61357-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
-      <description>2日午前の東京株式市場で日経平均株価は続伸し、午前終値は前日比1001円67銭高の6万1357円52銭となった。上げ幅は一時1408円に達し、6万1764円47銭まで上昇した。6万1000円台の回復は約2週間ぶりとなる。前日の米市場で半導体株が買われた流れを引き継ぎ、AI・半導体関連株が相場を押し上げた。TOPIXは31.69ポイント高の3936.70で午前の取引を終えている。</description>
     </item>
   </channel>
 </rss>

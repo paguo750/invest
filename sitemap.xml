@@ -1847,6 +1847,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/consumer-confidence-index-nov-34-5-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/11月.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -2552,6 +2557,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/内閣府.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/分配金利回り.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -2823,6 +2833,16 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/法人企業統計.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/消費動向調査.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/消費者態度指数.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
