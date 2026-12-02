@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分散投資と資産配分のしくみ｜値動きの違う資産を組み合わせると全体はどうなるか｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="分散投資とは何かを、資産・地域・時間の3つの分散と、資産の配分比率を決めるアセットアロケーションの考え方から解説。値動きの異なる資産を組み合わせたとき、全体の値動きが各資産の値動きの加重平均になる計算の仕組みを、資産A・Bに半分ずつ分けた仮の数値例で検算し、配分比率がずれたときに元に戻すリバランスの手続きまでを整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/bunsan-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="分散投資と資産配分のしくみ｜値動きの違う資産を組み合わせると全体はどうなるか｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="分散投資とは何かを、資産・地域・時間の3つの分散と、資産の配分比率を決めるアセットアロケーションの考え方から解説。値動きの異なる資産を組み合わせたとき、全体の値動きが各資産の値動きの加重平均になる計算の仕組みを、資産A・Bに半分ずつ分けた仮の数値例で検算し、配分比率がずれたときに元に戻すリバランスの手続きまでを整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/bunsan-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 分散投資と資産配分のしくみ｜値動きの違う資産を組み合わせると全体はどうなるか</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：投資信託</p>
+<p class="post-meta">最終更新日：2026年12月2日</p>
+<h1 class="post-title">分散投資と資産配分のしくみ｜値動きの違う資産を組み合わせると全体はどうなるか</h1>
+<section class="post-summary">
+<p>分散投資とは、資金を一つの資産に集中させず、値動きの異なる複数の資産に分けて持つ方法です。全体の値動きは、保有する各資産の値動きを配分比率で加重平均したものになるため、一つの資産の大きな変動は、全体では比率の分だけ薄まります。ここでは、資産・地域・時間という分散の切り口、配分比率そのものを決めるアセットアロケーション、そして比率を維持するリバランスの手続きを、計算の仕組みとして整理します。</p>
+</section>
+<section>
+<h2>分散の3つの切り口：資産・地域・時間</h2>
+<p>金融庁の「つみたてNISA早わかりガイドブック」では、分散は「資産の分散」と「地域の分散」に分けて説明されています。資産の分散とは、株式と債券など、値動きの異なる複数の資産に分けることです。地域の分散とは、投資先の国や地域を分け、特定の地域の経済情勢だけに全体が左右されない形にすることです。</p>
+<p>もう一つの切り口が時間の分散です。購入する時期を分けることで、特定の時点の価格だけで全体の購入単価が決まることを避ける形で、定期的に一定金額を買い続けるドルコスト平均法がその代表的な方法です。資産・地域・時間の3つは、それぞれ「何を」「どこで」「いつ」という、分け方の軸の違いです。</p>
+<p>分け先となる資産の種類については、日本取引所グループの用語集で、国内株式・国内債券・海外証券・不動産・現金等価資産などが主な運用対象として挙げられています。投資信託の中には、1つの商品の中で複数の資産や地域に分けて運用するものもあり、分散の形は商品の設計によっても異なります。</p>
+</section>
+<section>
+<h2>全体の値動きは「加重平均」で決まる</h2>
+<p>複数の資産を持つ場合、全体の値動きは、各資産の値動きを「金額の比率」で重みづけした平均（加重平均）になります。たとえば全体の50％を占める資産が30％値上がりし、残り50％の資産が10％値下がりすれば、全体の変化は0.5×（＋30％）＋0.5×（−10％）＝＋10％です。一つの資産の変動は、その資産が全体に占める比率の分だけ、全体の値動きに反映されます。</p>
+<p>このため、値動きの方向がそろわない資産同士を組み合わせると、片方の変動がもう片方で一部打ち消され、全体の変動幅が各資産単独の変動幅より小さくなる場面が生まれます。逆に、値動きがそろう資産同士の組み合わせでは、打ち消しはほとんど起こりません。分散の計算上の性質は、「値動きの異なるものを組み合わせると、全体のブレがならされる」という点にあります。</p>
+<p>金融庁のガイドブックでは、1つの資産だけに投資するよりも、値動きの異なる複数の資産に分散投資を行うことで、価格の変動が小さくなり、リスクの軽減が期待できると説明されています。ただし、これは変動の幅についての話であり、全体の金額が増えることを保証する仕組みではありません。</p>
+</section>
+<section>
+<h2>仮の数値例：2つの資産に半分ずつ分ける</h2>
+<p>この数値例の資産A・Bは架空の設定で、実際の商品の値動きではありません。値動きの組み合わせが変われば、合計の変化率や最終金額も変わります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>資産A・Bに50万円ずつ分けた場合（仮の計算例）</caption>
+<thead><tr><th>時点</th><th>資産A（50万円分）</th><th>資産B（50万円分）</th><th>半分ずつの合計</th><th>Aだけに100万円</th></tr></thead>
+<tbody>
+<tr><td>開始時</td><td>500,000円</td><td>500,000円</td><td>1,000,000円</td><td>1,000,000円</td></tr>
+<tr><td>1年目（A＋30％・B−10％）</td><td>650,000円</td><td>450,000円</td><td>1,100,000円（＋10％）</td><td>1,300,000円（＋30％）</td></tr>
+<tr><td>2年目（A−20％・B＋25％）</td><td>520,000円</td><td>562,500円</td><td>1,082,500円（約−1.6％）</td><td>1,040,000円（−20％）</td></tr>
+</tbody>
+</table>
+</div>
+<div class="example-box">
+<h3>資産A・Bに半分ずつ分けた場合の2年間</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、値動きの異なる資産Aと資産Bに50万円ずつ、計100万円を持ちます。1年目にAが＋30％、Bが−10％動くと、Aは65万円、Bは45万円、合計は110万円で、全体の変化率は＋10％です。2年目にAが−20％、Bが＋25％動くと、Aは52万円、Bは56万2,500円、合計は108万2,500円で、その年の変化率は約−1.6％です。</p>
+<p>比較のため、100万円すべてをAだけに持った場合は130万円→104万円（変化率＋30％、−20％）、Bだけに持った場合は90万円→112万5,000円（変化率−10％、＋25％）となります。半分ずつの合計の変化率（＋10％、約−1.6％）は、A単独・B単独の変化率と比べると、各年のブレが小さくなっています。一方、2年後の金額は、Aだけの104万円、Bだけの112万5,000円、半分ずつの108万2,500円と、分散した合計が最も大きくなるわけではありません。この例が示すのは、分散が「途中の変動幅をならす」計算であることであり、最終金額の大小は各資産の値動きの結果によって変わります。</p>
+</div>
+</section>
+<section>
+<h2>アセットアロケーション：配分比率を先に決める</h2>
+<p>アセットアロケーションとは、運用資産をどの資産にどの比率で配分するかを決めることです。日本取引所グループの用語集では「リスクを抑えつつ安定したリターンを獲得するために、運用資産を配分すること」と説明され、主な運用対象として国内株式・国内債券・海外証券・不動産・現金等価資産が挙げられています。また、配分を決定した後に、運用対象ごとに銘柄の選定を行うのが一般的だとされています。</p>
+<p>つまり、分散投資の設計は「どの資産を、どの比率で持つか」という配分の決定が先にあり、個別の銘柄選びはその後に来る、という順序を持ちます。全体の値動きが配分比率による加重平均で決まる以上、全体の変動の大きさを左右するのは、個別銘柄よりも配分比率のほうだという計算上の関係があります。年金基金のような機関投資家の運用でも、この配分の枠組みが使われています。</p>
+</section>
+<section>
+<h2>リバランス：ずれた比率を元に戻す手続き</h2>
+<p>配分比率は、決めた時点のままでは維持されません。各資産の値動きが異なるため、値上がりした資産の比率は増え、値下がりした資産の比率は減ります。たとえば株式50％・債券50％で始めても、株式が値上がりすれば60％・40％のようにずれていきます。このずれた比率を、当初決めた比率に戻す売買の手続きがリバランスです。</p>
+<p>リバランスでは、比率が増えた資産の一部を売却し、比率が減った資産を買い増します。実施のしかたは運用方針によって異なり、半年や1年など時期を決めて行う方法や、比率のずれが一定の幅を超えたときに行う方法があります。なお、売却には税金や手数料がかかる場合があるため、リバランスの頻度や方法は、それらの費用も含めて運用方針の中で定められます。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>分散投資とは、値動きの異なる複数の資産に分けて持つ方法で、資産・地域・時間の3つの切り口があります。</li>
+<li>全体の値動きは、各資産の値動きを配分比率で加重平均したものになります。一つの資産の変動は、比率の分だけ全体に反映されます。</li>
+<li>資産の配分比率を決めることをアセットアロケーションといい、個別の銘柄選定は配分を決めた後に行うのが一般的です。</li>
+<li>値動きでずれた配分比率を当初の比率に戻す手続きがリバランスで、比率が増えた資産を売り、減った資産を買い増します。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jpx.co.jp/glossary/a/513.html" target="_blank" rel="noopener">日本取引所グループ 用語集「アセットアロケーション」（配分の定義と主な運用対象）</a></li>
+<li><a href="https://www.fsa.go.jp/policy/nisa/20170614-2/14.pdf" target="_blank" rel="noopener">金融庁「つみたてNISA早わかりガイドブック」（Lesson 2：時間の分散、Lesson 3：資産の分散・地域の分散の説明）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/reit-jre.html"><span class="card-body"><span class="article-headline">ジャパンリアルエステイト投資法人（8952）</span><span class="article-meta">REIT　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/index-shurui.html"><span class="card-body"><span class="article-headline">指数（インデックス）とは何か・代表的な指数の違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/etf-shikumi.html"><span class="card-body"><span class="article-headline">ETFのしくみ｜上場している投資信託と、ふつうの投資信託との違い</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>

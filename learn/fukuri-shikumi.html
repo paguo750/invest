@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>複利のしくみ｜利息にも利息がつく計算と、単利との違い｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="複利とは何かを、単利との違いから解説。利息を元本に組み入れて計算する仕組み、単利の「元本×（1＋利率×年数）」と複利の「元本×（1＋利率）^年数」という計算式の違い、年利3％・元本100万円という仮の数値例で10年後・20年後の金額を検算し、元本が約2倍になる年数を概算する「72の法則」や、借入れでも同じ累乗の計算が働く点までを整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/fukuri-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="複利のしくみ｜利息にも利息がつく計算と、単利との違い｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="複利とは何かを、単利との違いから解説。利息を元本に組み入れて計算する仕組み、単利の「元本×（1＋利率×年数）」と複利の「元本×（1＋利率）^年数」という計算式の違い、年利3％・元本100万円という仮の数値例で10年後・20年後の金額を検算し、元本が約2倍になる年数を概算する「72の法則」や、借入れでも同じ累乗の計算が働く点までを整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/fukuri-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 複利のしくみ｜利息にも利息がつく計算と、単利との違い</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：金利・経済指標</p>
+<p class="post-meta">最終更新日：2026年12月2日</p>
+<h1 class="post-title">複利のしくみ｜利息にも利息がつく計算と、単利との違い</h1>
+<section class="post-summary">
+<p>複利とは、元本だけでなく、すでについた利息にも次の利息がつく計算のしかたです。利息を元本に組み入れるかどうかで、長い期間の金額の伸び方は大きく変わります。ここでは単利との違い、計算式、仮の数値例による検算、元本が約2倍になる年数を概算する「72の法則」までを、仕組みの事実として整理します。</p>
+</section>
+<section>
+<h2>複利とは「利息にも利息がつく」計算</h2>
+<p>金融広報中央委員会の用語解説では、複利は「利子にもまた利子がつくこと」と説明されています。たとえば元金100万円を年利2％で1年間預けると、1年後は102万円になります。この増えた2万円も含めた102万円を再び年利2％で1年間預けると、2年後は104万円ではなく104万400円になります。この400円が、利息である2万円についた利息です。</p>
+<p>これに対して、利息を元本に組み入れない計算が単利です。同じ例で、利息の2万円を元本に加えず、100万円だけを再び年利2％で預けた場合、2年後は100万円に1年目の利息2万円と2年目の利息2万円を加えた104万円になります。2年の時点では差は400円ですが、利息を組み入れるかどうかという計算方法の違いが、期間が長くなるほど金額の差として広がっていきます。</p>
+<p>複利の計算が成り立つのは、利息や分配金を受け取らずに元本へ組み入れた場合です。利息を受け取ってしまえば、その分は次の利息の計算の対象にならないため、単利と同じ形になります。「複利で運用する」とは、言い換えれば「増えた分を元本に残し続ける」計算のことです。</p>
+</section>
+<section>
+<h2>計算式：単利は足し算、複利は累乗</h2>
+<p>単利の元利合計は「元本×（1＋利率×年数）」で計算します。利息は毎年「元本×利率」で一定のため、金額は年数に比例して直線的に増えます。一方、複利の元利合計は「元本×（1＋利率）^年数」です。利息の計算対象である元本自体が毎年増えるため、増え方は累乗（指数関数）の形になります。</p>
+<p>計算式の前提にも注意が必要です。上の式は「年1回、利息が元本に組み入れられる」場合の形です。半年ごとに利息が組み入れられる場合は、1回あたりの利率が年利の半分になり、組み入れの回数は年数の2倍になります。組み入れの頻度が高いほど、同じ年利でも元利合計はわずかに大きくなります。商品ごとに利息の計算方法と組み入れの頻度が定められているため、実際の金額はその条件に従って計算されます。</p>
+</section>
+<section>
+<h2>仮の数値例：年利3％で10年・20年</h2>
+<p>単利と複利の差は、利率が高いほど、また期間が長いほど大きくなります。これは、複利では「利息の増えた分」にも利息がつくため、差そのものが年々積み重なっていくからです。逆に、期間が短いうちは両者の差は小さく、上の年利2％の例のように、2年では400円の差にとどまります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>元本100万円・年利3％の元利合計（仮の計算例、円未満切り捨て）</caption>
+<thead><tr><th>期間</th><th>単利</th><th>複利</th><th>差</th></tr></thead>
+<tbody>
+<tr><td>10年後</td><td>1,300,000円</td><td>1,343,916円</td><td>43,916円</td></tr>
+<tr><td>20年後</td><td>1,600,000円</td><td>1,806,111円</td><td>206,111円</td></tr>
+</tbody>
+</table>
+</div>
+<div class="example-box">
+<h3>年利3％・元本100万円で単利と複利を比べる</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、元本100万円、年利3％、利息は年1回元本に組み入れられるとします。単利では利息が毎年3万円ずつで一定のため、10年後の元利合計は130万円、20年後は160万円です。複利では10年後が100万円×1.03^10＝1,343,916円、20年後が100万円×1.03^20＝1,806,111円となり、単利との差は10年で43,916円、20年で206,111円に広がります。</p>
+<p>この例は利率が一定という仮定の計算であり、実際の預金金利や運用の収益率は期間中に変動します。また、利息や運用益には税金がかかり、手数料が差し引かれる商品もあります。数値は「利率が一定なら、計算上こうなる」という仕組みの確認のためのものです。</p>
+</div>
+</section>
+<section>
+<h2>72の法則：約2倍になる年数の概算</h2>
+<p>複利で元本が約2倍になるまでの年数は、「72÷年利（％）」で概算できます。これを72の法則といいます。年利3％なら72÷3＝24年が目安で、実際に1.03^24を計算すると約2.03倍となり、概算とほぼ一致します。年利2％なら約36年、年利6％なら約12年です。</p>
+<p>72の法則は、厳密な計算式ではなく近似の目安です。利率が一定であることを前提にしており、利率が変われば2倍になるまでの年数も変わります。あくまで「この利率が続いたら、桁感として何年くらいか」をつかむための計算として使われます。</p>
+</section>
+<section>
+<h2>複利の計算が働く場面</h2>
+<p>複利の計算は、利息を元本に組み入れるあらゆる場面で働きます。預金では、利息が口座に残れば次の利息の計算対象になります。投資信託では、分配金を受け取らずに再投資する仕組みの場合、増えた分が次の運用の元本に加わります。金融庁の「つみたてNISA早わかりガイドブック」でも、分配金を受け取らずに運用を継続すると、利益がさらに運用されて増幅していく「複利効果」が期待でき、その効果は投資期間が長いほど大きくなると説明されています。</p>
+<p>一方で、借入れでも同じ累乗の計算が働きます。金融広報中央委員会の用語解説では、借金の利息にも利息がつく増え方を「雪だるま」に例えています。複利は増やす側にも借りる側にも共通する計算の仕組みであり、どちらの立場でも、利率と期間が金額を決める要素になります。</p>
+<p>なお、実際の金融商品では、利率が一定でないこと、利息や運用益に税金がかかること、信託報酬などの手数料が差し引かれることから、計算例どおりの金額になるわけではありません。このページの数値例はすべて、仕組みを説明するための仮定の計算です。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>複利は「利息にも利息がつく」計算で、利息を元本に組み入れることが前提です。利息を受け取れば単利と同じ形になります。</li>
+<li>計算式は、単利が「元本×（1＋利率×年数）」、複利が「元本×（1＋利率）^年数」です。年利3％・元本100万円の仮の例では、20年後の差は206,111円になります。</li>
+<li>元本が約2倍になる年数は「72÷年利（％）」で概算できます（72の法則）。年利3％では約24年です。</li>
+<li>複利の計算は預金や再投資の場面だけでなく、借入れの利息でも同じ形で働きます。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.shiruporuto.jp/public/document/container/yogo/h/fukuri.html" target="_blank" rel="noopener">金融広報中央委員会「知るぽると」用語解説「複利」（元金100万円・年利2％の計算例と単利との対比）</a></li>
+<li><a href="https://www.fsa.go.jp/policy/nisa/20170614-2/14.pdf" target="_blank" rel="noopener">金融庁「つみたてNISA早わかりガイドブック」（Lesson 6：分配金を受け取らない運用と複利効果の説明）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/saiken-shikumi.html"><span class="card-body"><span class="article-headline">債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/ideco-nisa.html"><span class="card-body"><span class="article-headline">iDeCoと新NISAのしくみ｜所得控除と非課税、二つの税優遇を比べる</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/dollar-cost-shikumi.html"><span class="card-body"><span class="article-headline">ドルコスト平均法のしくみ｜定額購入で平均購入単価が決まる計算</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>

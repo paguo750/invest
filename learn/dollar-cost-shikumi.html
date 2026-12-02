@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ドルコスト平均法のしくみ｜定額購入で平均購入単価が決まる計算｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="ドルコスト平均法とは何かを、定期的に一定金額で購入する方法の定義から解説。金額が一定のため、価格が高いときは少なく、低いときは多く買う数量の決まり方、平均購入単価が「合計金額÷合計数量」で計算され、価格の単純平均とは一致しない仕組みを、毎月3万円を4か月購入する仮の数値例で検算し、一定数量ずつ買う定量購入との違いや、価格が上がり続ける局面での計算結果までを整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/dollar-cost-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="ドルコスト平均法のしくみ｜定額購入で平均購入単価が決まる計算｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="ドルコスト平均法とは何かを、定期的に一定金額で購入する方法の定義から解説。金額が一定のため、価格が高いときは少なく、低いときは多く買う数量の決まり方、平均購入単価が「合計金額÷合計数量」で計算され、価格の単純平均とは一致しない仕組みを、毎月3万円を4か月購入する仮の数値例で検算し、一定数量ずつ買う定量購入との違いや、価格が上がり続ける局面での計算結果までを整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/dollar-cost-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ ドルコスト平均法のしくみ｜定額購入で平均購入単価が決まる計算</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：投資信託</p>
+<p class="post-meta">最終更新日：2026年12月2日</p>
+<h1 class="post-title">ドルコスト平均法のしくみ｜定額購入で平均購入単価が決まる計算</h1>
+<section class="post-summary">
+<p>ドルコスト平均法とは、値動きのある商品を、定期的に「一定金額ずつ」購入する方法です。金額が一定のため、買い付けられる数量は価格によって変わり、平均購入単価は「支払った合計金額÷買い付けた合計数量」で決まります。ここでは数量の決まり方と平均購入単価の計算を仮の数値例で検算し、一定数量ずつ買う方法との違い、価格が一方向に上がる局面ではどうなるかまで、計算の事実として整理します。</p>
+</section>
+<section>
+<h2>ドルコスト平均法とは「金額を一定にする」買い方</h2>
+<p>金融経済教育推進機構（J-FLEC）の「資産形成ハンドブック」では、同じ投資信託を定期的に一定額で購入していく方法をドル・コスト平均法と呼んでいます。ポイントは、決めるのが「金額」であって「数量」ではないことです。毎月3万円、毎週1万円など、1回あたりの購入金額を先に固定し、その金額で買えるだけの数量を買い付けます。</p>
+<p>これと対になるのが、定期的に一定の数量ずつ購入する定量購入です。定量購入では数量が一定のため、購入金額のほうが価格によって変動します。どちらの方法も「定期的に買い続ける」という点は共通していますが、一定にするのが金額か数量かで、平均購入単価の決まり方が変わります。</p>
+<p>投資信託の場合、購入金額を基準価額で割ることで口数が決まります。そのため、定額購入では基準価額が高いときは口数が少なく、低いときは口数が多くなるという関係が、計算上自動的に生まれます。</p>
+</section>
+<section>
+<h2>数量は価格で自動的に変わる</h2>
+<p>定額購入では、1回ごとの数量は「購入金額÷そのときの価格」で決まります。価格が2倍になれば数量は半分に、価格が半分になれば数量は2倍になります。購入のたびに数量を判断しているのではなく、金額を固定した結果として数量が変動する、という順序です。</p>
+<p>平均購入単価は、各回の価格の平均ではありません。支払った合計金額を、買い付けた合計数量で割って計算します。価格の低い回に数量が多くなるため、平均購入単価は、各回の価格を単純に平均した値（算術平均）とは異なる値になります。この違いが、次の数値例で確認できます。</p>
+<div class="flow-diagram">
+<div class="flow-step">価格が高い回：一定金額で買える数量は少なくなる</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">価格が低い回：同じ金額で買える数量は多くなる</div>
+<div class="flow-arrow" aria-hidden="true">▼</div>
+<div class="flow-step">平均購入単価：支払った合計金額 ÷ 買い付けた合計数量 で計算する</div>
+</div>
+</section>
+<section>
+<h2>仮の数値例：定額購入と定量購入の平均単価</h2>
+<p>この数値例の価格は架空の設定です。価格の動き方が変われば、平均購入単価も変わります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>毎月30,000円の定額購入（仮の計算例）</caption>
+<thead><tr><th>回</th><th>価格（1口）</th><th>購入金額</th><th>買えた数量</th></tr></thead>
+<tbody>
+<tr><td>1回目</td><td>3,000円</td><td>30,000円</td><td>10口</td></tr>
+<tr><td>2回目</td><td>2,000円</td><td>30,000円</td><td>15口</td></tr>
+<tr><td>3回目</td><td>6,000円</td><td>30,000円</td><td>5口</td></tr>
+<tr><td>4回目</td><td>3,000円</td><td>30,000円</td><td>10口</td></tr>
+<tr><td>合計</td><td>―</td><td>120,000円</td><td>40口</td></tr>
+</tbody>
+</table>
+</div>
+<div class="example-box">
+<h3>毎月3万円を4回購入した場合</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、ある商品を毎月30,000円ずつ4回購入します。価格（1口あたり）が3,000円、2,000円、6,000円、3,000円と動いた場合、買える数量はそれぞれ10口、15口、5口、10口で、合計40口、支払った合計金額は120,000円です。平均購入単価は120,000円÷40口＝3,000円となります。</p>
+<p>一方、各回の価格の単純平均は（3,000＋2,000＋6,000＋3,000）÷4＝3,500円です。また、定量購入で毎回10口ずつ買った場合は、費用の合計が140,000円、数量は同じ40口で、平均購入単価は3,500円と、価格の単純平均と一致します。定額購入の平均購入単価（3,000円）が単純平均（3,500円）より低くなるのは、価格の低い回に数量が多く買われるためで、これは平均購入単価が価格の調和平均に一致するという計算の性質によるものです。</p>
+</div>
+</section>
+<section>
+<h2>価格が上がり続ける局面ではどうなるか</h2>
+<p>平均購入単価が価格の単純平均より低くなるのは、価格が上下に動いた場合の計算結果です。価格が一方向に上がり続ける局面では、別の結果になります。たとえば価格が2,000円、3,000円、5,000円、6,000円と上がり続けた場合、毎月30,000円で買える数量は15口、10口、6口、5口の合計36口で、平均購入単価は120,000円÷36口＝約3,333円です。これは、最初の価格2,000円でまとめて購入した場合の単価より高くなります。</p>
+<p>つまり、定額購入の平均購入単価の位置は、その後の価格の推移によって変わります。ドルコスト平均法は「購入単価がどう決まるか」という買い方の仕組みであり、最終的な損益は、売却時点の価格と保有する合計数量によって決まります。金融庁の「つみたてNISA早わかりガイドブック」では、積立投資は「時間の分散」として位置づけられ、定期的に続けることで、価格が高い時期だけに購入が集中することを避けられる方法として説明されています。</p>
+</section>
+<section>
+<h2>積立の制度と定額購入</h2>
+<p>定期的な定額購入は、積立型の制度の買い方として採用されています。NISAのつみたて投資枠やiDeCo（個人型確定拠出年金）では、あらかじめ設定した金額が、決まった日に自動的に買い付けられる仕組みになっており、この買い方がドルコスト平均法にあたります。購入の都度、金額やタイミングを判断するのではなく、設定した条件で機械的に続く点が、制度上の形です。</p>
+<p>なお、実際の買い付けでは、投資信託の基準価額が買付日の翌営業日に決まる場合があることや、商品によって手数料がかかることがあります。このページの数値例は、手数料や税金を考慮しない、仕組みを説明するための仮定の計算です。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>ドルコスト平均法は、定期的に一定金額ずつ購入する方法です。一定にするのは金額であり、数量は価格によって変わります。</li>
+<li>平均購入単価は「合計金額÷合計数量」で計算します。毎月3万円・4回の仮の例では、価格の単純平均3,500円に対し、平均購入単価は3,000円になりました。</li>
+<li>価格が上がり続ける局面では、平均購入単価は最初の価格より高くなります。平均単価の位置は価格の推移によって変わるもので、最終的な損益は売却時点の価格で決まります。</li>
+<li>NISAのつみたて投資枠やiDeCoの積立購入は、この定額購入の形をとっています。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.j-flec.go.jp/wpimages/uploads/%E8%B3%87%E7%94%A3%E5%BD%A2%E6%88%90%E3%83%8F%E3%83%B3%E3%83%89%E3%83%95%E3%82%99%E3%83%83%E3%82%AF.pdf" target="_blank" rel="noopener">金融経済教育推進機構（J-FLEC）「資産形成ハンドブック」（ドル・コスト平均法の説明と平均購入単価の数値例）</a></li>
+<li><a href="https://www.fsa.go.jp/policy/nisa/20170614-2/14.pdf" target="_blank" rel="noopener">金融庁「つみたてNISA早わかりガイドブック」（Lesson 2：時間の分散（積立投資）の説明）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/ideco-nisa.html"><span class="card-body"><span class="article-headline">iDeCoと新NISAのしくみ｜所得控除と非課税、二つの税優遇を比べる</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/etf-shikumi.html"><span class="card-body"><span class="article-headline">ETFのしくみ｜上場している投資信託と、ふつうの投資信託との違い</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/fukuri-shikumi.html"><span class="card-body"><span class="article-headline">複利のしくみ｜利息にも利息がつく計算と、単利との違い</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
