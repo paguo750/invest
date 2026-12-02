@@ -1962,6 +1962,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec2-close-60632-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-161-yen-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/apollo-slok-fed-hike-warning-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec2-60k-range-nov-drop-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/cozuchi-c149-higashinippori-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10年債利回り.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2018,6 +2043,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/AI.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/AI・半導体株.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2682,6 +2712,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/円安.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/分配金利回り.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2923,6 +2958,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/東京株式市場.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/東日暮里.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
