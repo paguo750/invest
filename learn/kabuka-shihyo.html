@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="PER（株価収益率）、PBR（株価純資産倍率）、ROE（自己資本利益率）の計算式を、分子と分母がそれぞれ何を表すかから解説。EPS・BPSの求め方、PBR＝PER×ROEという3指標の恒等式、架空の会社の数値例、赤字や債務超過で指標が算出できない場合の扱いを、公的情報で整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kabuka-shihyo.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="PER（株価収益率）、PBR（株価純資産倍率）、ROE（自己資本利益率）の計算式を、分子と分母がそれぞれ何を表すかから解説。EPS・BPSの求め方、PBR＝PER×ROEという3指標の恒等式、架空の会社の数値例、赤字や債務超過で指標が算出できない場合の扱いを、公的情報で整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kabuka-shihyo.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月2日</p>
+<h1 class="post-title">PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの</h1>
+<section class="post-summary">
+<p>PER、PBR、ROEは、企業の決算数値と株価から計算される代表的な指標です。PERとPBRは「株価」を分子に置き、分母に1株当たりの利益や純資産を置いた割り算です。一方、ROEには株価が登場せず、会社の自己資本と当期純利益だけから計算されます。ここでは3指標について、計算式の分子・分母が何を表しているかという定義に絞って整理します。</p>
+</section>
+<section>
+<h2>株価指標は「何と何を比べた数字か」で読む</h2>
+<p>PER（株価収益率）とPBR（株価純資産倍率）は、どちらも株価を別の金額で割った「倍率」です。分子は共通して株価ですが、分母が異なります。PERの分母は1株当たり当期純利益（EPS）で、PBRの分母は1株当たり純資産（BPS）です。つまり、PERは株価を「利益」と比べた数字、PBRは株価を「純資産」と比べた数字ということになります。</p>
+<p>ROE（自己資本利益率）は、PER・PBRとは成り立ちが違います。計算式に株価は入らず、当期純利益を自己資本で割って百分率（％）で表します。会社の財務数値だけで決まる指標であり、株価が動いてもROEそのものは変わりません。</p>
+<p>なお、PERとPBRの市場全体・業種ごとの集計値は、日本取引所グループ（JPX）が「規模別・業種別PER・PBR」として月次で公表しています。個別銘柄のPER・PBRは、各社の決算数値と日々の株価からその都度計算される値です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>3指標の計算式と分子・分母</caption>
+<thead><tr><th>指標</th><th>計算式</th><th>分子</th><th>分母</th><th>単位</th></tr></thead>
+<tbody>
+<tr><td>PER（株価収益率）</td><td>株価 ÷ EPS</td><td>株価</td><td>1株当たり当期純利益（EPS）</td><td>倍</td></tr>
+<tr><td>PBR（株価純資産倍率）</td><td>株価 ÷ BPS</td><td>株価</td><td>1株当たり純資産（BPS）</td><td>倍</td></tr>
+<tr><td>ROE（自己資本利益率）</td><td>当期純利益 ÷ 自己資本 × 100</td><td>当期純利益</td><td>自己資本</td><td>％</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>PER（株価収益率）＝株価 ÷ EPS</h2>
+<p>PERはPrice Earnings Ratioの略で、日本語では株価収益率といいます。日本取引所グループ（JPX）の用語集では、株価を1株当たり当期純利益で割った値と定義されています。分母のEPS（Earnings Per Share）は、当期純利益を発行済株式数で割ったもので、「1株が1年間に生んだ利益の金額」を表します。</p>
+<p>割り算の意味をそのまま読むと、PERは「株価が、1株当たり利益の何倍にあたるか」を示します。たとえば株価がEPSの12倍であればPERは12倍です。EPSが今後も同じ水準で続くと仮定すれば、株価の金額は12年分の1株当たり利益と等しくなる、という算術的な読み方ができます。あくまで現在の数値を並べた計算上の関係であり、将来の利益を約束するものではありません。</p>
+<p>PERの分母には、すでに確定した決算の利益（実績EPS）を使う場合と、会社予想など将来の利益（予想EPS）を使う場合があり、どちらを使うかで値が変わります。証券会社の画面などに表示されるPERは、一般に会社が公表した予想利益をもとにした予想PERであることが多く、表示の前提を確認する必要があります。</p>
+</section>
+<section>
+<h2>PBR（株価純資産倍率）＝株価 ÷ BPS</h2>
+<p>PBRはPrice Book-value Ratioの略で、日本語では株価純資産倍率といいます。JPXの用語集では、株価を1株当たり純資産で割った値と定義されています。分母のBPS（Book-value Per Share）は、純資産を発行済株式数で割ったもので、「いま会社を清算したと仮定した場合に、1株に割り当てられる会計上の純資産の金額」を表します。</p>
+<p>純資産とは、会社の総資産から負債を差し引いた残りの部分です。株主が出資した資本金や、過去の利益の積み重ねである利益剰余金などが含まれます。PBRが1倍のとき、株価とBPSは金額が等しくなります。これは計算式から導かれる事実関係であり、それ以上の意味は割り算そのものには含まれません。</p>
+<p>PBRの分母であるBPSは決算時点の貸借対照表をもとに計算されるため、決算期が変わるまで数値は固定されます。一方、分子の株価は毎日変動するので、PBRは株価の動きにあわせて日々変化します。</p>
+</section>
+<section>
+<h2>ROE（自己資本利益率）＝当期純利益 ÷ 自己資本</h2>
+<p>ROEはReturn On Equityの略で、日本語では自己資本利益率といいます。当期純利益を自己資本で割り、100を掛けて百分率で表します。自己資本とは、純資産のうち株主資本とその他の包括利益累計額の合計を指し、新株予約権や非支配株主持分は含みません。返済の必要がない、株主に帰属する資金の部分です。</p>
+<p>ROEは「株主が拠出した資金1円あたり、1年間で何円の純利益が生まれたか」という割合を表します。PER・PBRと違って株価を含まないため、ROEは市場での評価ではなく、会社の決算そのものから計算される収益性の指標です。</p>
+<p>ROEは1株単位の数字でも表すことができます。当期純利益と自己資本をどちらも発行済株式数で割ると、ROE ＝ EPS ÷ BPS となります。この形にすると、次節で述べるPER・PBRとの関係が見えてきます。</p>
+</section>
+<section>
+<h2>3指標の関係：PBR ＝ PER × ROE という恒等式</h2>
+<p>PER、PBR、ROEの3つは、計算式のうえで結びついています。PERにROE（小数で表したもの）を掛けると、PER ＝ 株価 ÷ EPS、ROE ＝ EPS ÷ BPS であるため、EPSが約分されて 株価 ÷ BPS、すなわちPBRが残ります。つまり PBR ＝ PER × ROE は、3つの定義式から自動的に導かれる恒等式です。</p>
+<p>この関係から、PBRは「株価と利益の比率（PER）」と「自己資本に対する利益の割合（ROE）」の2要素に分解して読むことができます。PBRの値が決まる仕組みを式の構造から理解するための関係式であり、個々の銘柄の数値の水準を評価するものではありません。</p>
+<div class="example-box">
+<h3>架空の会社Xで3指標を計算する</h3>
+<p>発行済株式数1,000万株、当期純利益50億円、自己資本500億円、株価6,000円という架空の会社Xを例に計算します。まず1株当たりの数値を求めると、EPS ＝ 50億円 ÷ 1,000万株 ＝ 500円、BPS ＝ 500億円 ÷ 1,000万株 ＝ 5,000円です。</p>
+<p>3指標は、PER ＝ 6,000円 ÷ 500円 ＝ 12倍、PBR ＝ 6,000円 ÷ 5,000円 ＝ 1.2倍、ROE ＝ 50億円 ÷ 500億円 × 100 ＝ 10％ となります。ROEを1株単位で計算し直すと 500円 ÷ 5,000円 × 100 ＝ 10％ で、会社全体の金額で計算した場合と一致します。</p>
+<p>恒等式を検算すると、PER × ROE ＝ 12倍 × 0.10 ＝ 1.2倍 となり、PBRの1.2倍と一致します。3指標が式のうえで矛盾なく結びついていることが確認できます。</p>
+</div>
+</section>
+<section>
+<h2>指標が算出できない場合・マイナスになる場合</h2>
+<p>PERは、分母のEPSがマイナス、つまり会社が当期純損失（赤字）の場合には意味のある値を算出できません。形式的に割り算をすると負の倍率が得られますが、「株価が利益の何倍か」という定義の読み方が成り立たなくなるため、情報提供会社や証券会社の画面ではPERを「―」などと表示し、数値を掲げない扱いが一般的です。</p>
+<p>PBRも同様に、分母のBPSがマイナスになる場合、つまり負債が資産を上回る債務超過の状態では、倍率としての意味を持ちません。ROEについては、当期純利益がマイナスならROEもマイナスになりますが、自己資本自体がマイナスの場合は、利益が出ていてもROEがマイナスになるなど、符号と利益の有無が対応しなくなります。</p>
+<p>また、ROEの分母に期首と期末の平均自己資本を使う計算方法もあるなど、指標ごとに細部の計算方法には幅があります。異なる情報源の数値を並べる場合は、計算の前提がそろっているかを確認する必要があります。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>PER ＝ 株価 ÷ EPS（1株当たり当期純利益）。分母は「1株が生んだ利益」で、単位は倍です。</li>
+<li>PBR ＝ 株価 ÷ BPS（1株当たり純資産）。分母は「1株に割り当てられる会計上の純資産」で、単位は倍です。</li>
+<li>ROE ＝ 当期純利益 ÷ 自己資本 × 100。株価を含まない、決算数値だけから計算される指標で、単位は％です。</li>
+<li>PBR ＝ PER × ROE（ROEは小数表示）は、3つの定義式から導かれる恒等式です。</li>
+<li>赤字でEPSがマイナスの場合、PERは算出されず「―」と表示されるのが一般的です。債務超過ではPBRやROEの符号が定義どおりに読めなくなります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://go.sbisec.co.jp/media/report/investment_recipe/investment_recipe_260730.html" target="_blank" rel="noopener">SBI証券「PER・PBR・ROEでわかる3つの物差し」（PER＝株価÷EPS、PBR＝株価÷BPSの定義とJPXの規模別・業種別PER・PBRへの言及）</a></li>
+<li><a href="https://moneycanvas.bk.mufg.jp/know/column/a2I7kMmd95KPGdI/" target="_blank" rel="noopener">三菱UFJ銀行 Money Canvas「株価指標の基本を解説」（日本取引所グループ用語集に基づくPER・PBR・ROEの定義）</a></li>
+<li><a href="https://www.sc.mufg.jp/learn/terms/r/236.html" target="_blank" rel="noopener">三菱UFJモルガン・スタンレー証券 用語解説「ROE（自己資本利益率）とは？」（ROE＝当期純利益÷自己資本×100％の計算式）</a></li>
+<li><a href="https://www.bk.mufg.jp/column/keizai/b0055.html" target="_blank" rel="noopener">三菱UFJ銀行「ROE（自己資本利益率）とは？ROAとの違いや計算式」（自己資本の定義と計算式）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/toyota.html"><span class="card-body"><span class="article-headline">トヨタ自動車（7203）</span><span class="article-meta">株式　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/sony.html"><span class="card-body"><span class="article-headline">ソニーグループ（6758）</span><span class="article-meta">株式　基準日：2026年11月30日</span></span></a>
+<a class="article-card" href="/zukan/mufg.html"><span class="card-body"><span class="article-headline">三菱UFJフィナンシャル・グループ（8306）</span><span class="article-meta">株式　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/index-shurui.html"><span class="card-body"><span class="article-headline">指数（インデックス）とは何か・代表的な指数の違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/ideco-nisa.html"><span class="card-body"><span class="article-headline">iDeCoと新NISAのしくみ｜所得控除と非課税、二つの税優遇を比べる</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
