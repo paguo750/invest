@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:13:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,27 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>エヌビディアCEO、米下院の非公開聴取で半導体の中国転用を認めたと議員が説明　上院公聴会は12月3日</title>
+      <link>https://invest.pug-o.jp/news/nvidia-huang-house-hearing-chip-diversion-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-huang-house-hearing-chip-diversion-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
+      <description>米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は1日、米下院の委員会による非公開の聴取に臨んだ。聴取は約12時間に及び、聴取後、下院外交委員会の民主党筆頭委員であるミークス議員は、フアン氏が一部の半導体の中国への転用を認めたと説明した。聴取の焦点は、エヌビディアの先端AI半導体が中国へ流出した疑いとなっている。</description>
+    </item>
+    <item>
+      <title>長期金利は2.720％に上昇　米金利上昇と円安が重荷、前日比0.065％高</title>
+      <link>https://invest.pug-o.jp/news/jgb-10y-yield-2720-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jgb-10y-yield-2720-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
+      <description>2日の国内債券市場で、長期金利の指標となる新発10年物国債の利回りは前日比0.065％高い2.720％で取引された。米国の景気は底堅いとの見方から米利上げペースの加速が意識され、米長期金利の上昇や円安・ドル高の進行が債券相場の重荷となった。日銀の12月利上げ観測が強まる中で債券売りが優勢となり、金利は11月30日の2.645％前後の水準から切り上がった。</description>
+    </item>
+    <item>
+      <title>東京建物、三井物産系の物流REIT運用会社に出資　MLP株30％を取得</title>
+      <link>https://invest.pug-o.jp/news/tokyo-tatemono-mlp-30pct-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/tokyo-tatemono-mlp-30pct-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
+      <description>東京建物は2日、三井物産系の物流施設特化型REITの資産運用会社である三井物産ロジスティクス・パートナーズ（MLP）の株式30％を取得すると発表した。2027年1月19日付で、三井住友信託銀行から20％、ケネディクスから10％の株式をそれぞれ取得する。取得額は公表されていない。東京建物は日本ロジスティクスファンド投資法人（JLF）とスポンサーサポート契約も結び、自社で開発した物流施設の売却先を確保</description>
+    </item>
+    <item>
       <title>ドル円は17時に160円88銭、4日続落で4カ月ぶりの円安水準　片山財務相が「断固たる措置も」と発言</title>
       <link>https://invest.pug-o.jp/news/usdjpy-1700-160-88-dec2.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-1700-160-88-dec2.html</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-november-down-23pct-dec2.html</guid>
       <pubDate>Wed, 02 Dec 2026 14:00:00 +0900</pubDate>
       <description>ビットコインは2026年11月に23.12％下落し、月末時点で5万9535.66ドル前後となった。11月の下落率は、2022年6月以来の大きさと報じられている。12月2日朝の取引では5万9750ドル前後で推移した。1日には一時6万1500ドルまで上昇する場面もあった。</description>
-    </item>
-    <item>
-      <title>ドル円は13時時点で160円75銭、前日比1円00銭の円安　160円台後半での推移が続く</title>
-      <link>https://invest.pug-o.jp/news/usdjpy-1300-160-75-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-1300-160-75-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0900</pubDate>
-      <description>2日13時現在の東京外国為替市場で、ドル円は1ドル＝160円75銭〜160円76銭で取引された。前日比1円00銭の円安・ドル高だった。ユーロ円は1ユーロ＝174円47銭〜174円49銭で、前日比0円16銭の円安・ユーロ高。1日のニューヨーク市場では、ドル円は一時160円90銭まで下落し、7月31日以来およそ4カ月ぶりの円安水準を付けていた。</description>
-    </item>
-    <item>
-      <title>日経平均は14時時点で6万0629円59銭、前日比273円74銭高　午前終値から上げ幅を縮小</title>
-      <link>https://invest.pug-o.jp/news/nikkei-1400-60629-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1400-60629-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0900</pubDate>
-      <description>2日14時時点の日経平均株価は6万0629円59銭で、前日比273円74銭高となった。午前終値の1001円67銭高（6万1357円52銭）から上げ幅を縮めた。TOPIXは3917.69で、前日比12.68の上昇だった。後場寄り付きは813円75銭高の6万1169円60銭で始まっていた。</description>
-    </item>
-    <item>
-      <title>ビットコインは5万9000ドル台を維持　Anthropicの量子アルゴリズム研究への懸念が和らぐ</title>
-      <link>https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0900</pubDate>
-      <description>ビットコインは2日午前8時40分時点で5万9547ドルで取引され、5万9000ドル台を維持している。きっかけとなったのは、AIモデル「Claude」の開発元Anthropicが、自社のAIモデルが一部の格子ベースの暗号方式を効率的に攻撃する量子アルゴリズムの発見に貢献したと発表したことだった。この発表を受け、暗号資産のセキュリティーへの懸念が広がり、価格が軒並み下落する場面があった。その後、Ant</description>
     </item>
   </channel>
 </rss>
