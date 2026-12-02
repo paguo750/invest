@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FXのしくみ｜レバレッジと証拠金、スワップポイントとロスカット｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="FX（外国為替証拠金取引）とは何かを、証拠金を預けて通貨ペアの値動きを差金決済する仕組みから解説。個人のレバレッジは25倍以下という証拠金規制（取引金額の4％以上）、2通貨間の金利差であるスワップポイント、損失の拡大を止めるロスカットルールを、仮の数値例で整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/fx-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="FXのしくみ｜レバレッジと証拠金、スワップポイントとロスカット｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="FX（外国為替証拠金取引）とは何かを、証拠金を預けて通貨ペアの値動きを差金決済する仕組みから解説。個人のレバレッジは25倍以下という証拠金規制（取引金額の4％以上）、2通貨間の金利差であるスワップポイント、損失の拡大を止めるロスカットルールを、仮の数値例で整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/fx-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ FXのしくみ｜レバレッジと証拠金、スワップポイントとロスカット</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：為替</p>
+<p class="post-meta">最終更新日：2026年12月2日</p>
+<h1 class="post-title">FXのしくみ｜レバレッジと証拠金、スワップポイントとロスカット</h1>
+<section class="post-summary">
+<p>FXは、証拠金を預けて米ドル／円などの通貨ペアを売買し、値動きの差額で決済する取引です。実際に外貨を受け渡す外貨預金とは異なり、少額の証拠金でその何倍もの金額を取引できる点に特徴があります。ここでは、レバレッジの上限を決める証拠金の決まり、スワップポイントの出どころ、ロスカットの働きを整理します。</p>
+</section>
+<section>
+<h2>FXは差金決済の取引</h2>
+<p>FX（外国為替証拠金取引）は、日本円と米ドルなど2つの国の通貨の組み合わせ（通貨ペア）について、将来の為替相場との差額を受け渡す取引です。買った通貨ペアを後で売る、売った通貨ペアを後で買い戻すといった反対売買で決済し、実際に通貨そのものを受け渡すことは通常ありません。</p>
+<p>取引の相手方との関係には二つの形があります。FX業者と相対で取引する「店頭FX」と、取引所に上場されたFXを取引する「取引所FX」です。いずれも金融商品取引法の登録を受けた業者を通じて行われます。</p>
+<p>価格には、買値（ビッド）と売値（アスク）の二つが提示され、その差がスプレッドです。スプレッドは、売買のたびに負担する実質的なコストにあたります。</p>
+</section>
+<section>
+<h2>レバレッジは25倍以下という証拠金の決まり</h2>
+<p>FXでは、取引金額の全額ではなく、その一部を証拠金として預けて取引します。個人が店頭FXを行う場合、通貨ペアの種類を問わず、取引金額に対して4％以上の証拠金を差し入れ、維持することが求められています。4％という割合をレバレッジに換算すると25倍以下となり、これが個人のFXにおけるレバレッジの上限です。法人の場合は、通貨ペアごとに過去の相場変動をもとに算出される額以上の証拠金が必要になります。</p>
+<p>レバレッジは、値動きが証拠金に与える影響を増幅させます。取引金額が証拠金の25倍であれば、為替が4％逆方向に動くと、計算上は証拠金の全額に相当する損失になります。取引所FXについては、金融商品取引所が規則に基づいて証拠金の基準額を算出しています。</p>
+<div class="example-box">
+<h3>証拠金と値動きの計算例</h3>
+<p>数値例：仮の数値例として、米ドル／円が1ドル150円のときに1万通貨を買う場合を考えます。取引金額は150万円で、必要証拠金の下限は、その4％にあたる6万円です。</p>
+<p>その後、1ドル149円へ1円の円高になると、評価損は1万通貨 × 1円 ＝ 1万円です。証拠金6万円に対しては約17％の減少にあたります。反対に1円の円安になれば1万円の評価益ですが、値動きの方向と大きさが、そのまま証拠金の増減に倍率を伴って反映される構造です。</p>
+</div>
+</section>
+<section>
+<h2>スワップポイントは2通貨間の金利差</h2>
+<p>通貨ペアを翌日以降に持ち越すと、2つの通貨の金利差に相当する調整額の受け払いが発生します。これがスワップポイントです。金利の低い通貨を売って金利の高い通貨を買う形の建玉では受け取りになり、逆の形では支払いになります。</p>
+<p>スワップポイントの金額は、各国の短期金利に応じて日々変動します。金利差が縮小すれば受け取る額も小さくなり、金利の関係が逆転すれば、受け取りだった建玉が支払いに転じることもあります。スワップポイントは固定された収入ではなく、金利環境とともに変わる調整額です。</p>
+</section>
+<section>
+<h2>ロスカットは損失の拡大を止めるための決済ルール</h2>
+<p>FX業者には、投資者の損失の拡大を防止するためのロスカットルールを定めることが求められています。為替相場が想定と逆の方向に変動して建玉に評価損が生じ、その額があらかじめ取り決めた水準（証拠金維持率など）に達すると、業者が建玉を強制的に決済して取引を終了させます。</p>
+<p>ただし、相場が短時間に急変した場合は、ロスカットが執行される価格が大きくずれることがあり、預けた証拠金の額を上回る損失が生じることもあります。ロスカットは損失を一定の範囲に収める仕組みですが、損失の上限を保証するものではありません。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>個人の店頭FXでは、取引金額の4％以上の証拠金が必要で、レバレッジは25倍以下に制限されています。</li>
+<li>スワップポイントは2通貨間の金利差の調整額で、日々変動し、受け取りが支払いに転じることもあります。</li>
+<li>ロスカットは評価損が定めた水準に達したときに建玉を強制決済するルールですが、急変時には証拠金を上回る損失が生じることがあります。</li>
+<li>買値と売値の差（スプレッド）が、売買ごとの実質的なコストになります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.fsa.go.jp/ordinary/iwagai/" target="_blank" rel="noopener">金融庁「いわゆる外国為替証拠金取引について」（証拠金4％以上・レバレッジ25倍以下、ロスカットルール、スワップポイントの説明）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/eurjpy.html"><span class="card-body"><span class="article-headline">ユーロ円（ユーロ／円）</span><span class="article-meta">為替　基準日：2026年11月30日</span></span></a>
+<a class="article-card" href="/zukan/gbpjpy.html"><span class="card-body"><span class="article-headline">ポンド円（英ポンド／円）</span><span class="article-meta">為替　基準日：2026年11月30日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kawase-yoin.html"><span class="card-body"><span class="article-headline">為替レートが動く要因</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/sakimono-option.html"><span class="card-body"><span class="article-headline">先物とオプションのしくみ｜限月と証拠金、コールとプットの損益の形</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
