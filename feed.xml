@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:12:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,20 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>ドル円は17時に160円88銭、4日続落で4カ月ぶりの円安水準　片山財務相が「断固たる措置も」と発言</title>
+      <link>https://invest.pug-o.jp/news/usdjpy-1700-160-88-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-1700-160-88-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:00 +0900</pubDate>
+      <description>2日の東京外国為替市場で、円相場は17時時点で1ドル＝160円88〜89銭となった。前日の同時点と比べて1円13銭の円安・ドル高で、下落は4日連続。米長期金利の上昇を受けて日米金利差の拡大が意識され、円売り・ドル買いが広がった。片山財務相は同日、為替の急激な変動に対して「断固たる措置も」との考えを示した。</description>
+    </item>
+    <item>
+      <title>日経平均は終値276円88銭高の6万0632円73銭、5日続伸　61,764円まで上昇後は伸び悩み</title>
+      <link>https://invest.pug-o.jp/news/nikkei-close-60632-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-60632-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:00 +0900</pubDate>
+      <description>2日の東京株式市場で、日経平均株価は前日比276円88銭高の6万0632円73銭で取引を終えた。続伸は5営業日連続となる。米半導体株高の流れを受けて朝方に61,764円47銭まで上昇したが、時間外取引で米株先物が軟化したことなどから後場は上げ幅を縮めた。TOPIXは12.09ポイント高の3917.10だった。</description>
+    </item>
+    <item>
       <title>消費者態度指数は11月に34.5、前月比0.5ポイント低下で3カ月連続の悪化　内閣府が基調判断を引き下げ</title>
       <link>https://invest.pug-o.jp/news/consumer-confidence-index-nov-34-5-dec2.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/consumer-confidence-index-nov-34-5-dec2.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</guid>
       <pubDate>Wed, 02 Dec 2026 13:00:00 +0900</pubDate>
       <description>ビットコインは2日午前8時40分時点で5万9547ドルで取引され、5万9000ドル台を維持している。きっかけとなったのは、AIモデル「Claude」の開発元Anthropicが、自社のAIモデルが一部の格子ベースの暗号方式を効率的に攻撃する量子アルゴリズムの発見に貢献したと発表したことだった。この発表を受け、暗号資産のセキュリティーへの懸念が広がり、価格が軒並み下落する場面があった。その後、Ant</description>
-    </item>
-    <item>
-      <title>日経平均は13時時点で6万0930円91銭、前日比575円高　後場寄りは813円高</title>
-      <link>https://invest.pug-o.jp/news/nikkei-1300-60930-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1300-60930-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0900</pubDate>
-      <description>2日午後1時時点の日経平均株価は6万0930円91銭で、前日と比べ575円06銭高となっている。後場の寄り付きは6万1169円60銭（前日比813円75銭高）で、午前終値の6万1357円52銭からは上げ幅を縮めている。TOPIXは3927.95で、前日比22.94ポイント高となっている。</description>
-    </item>
-    <item>
-      <title>ビットコイン価格は正午に5万9940ドル、6万ドル割れの水準が続く　1日の高値は6万1500ドル</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
-      <description>2日正午ごろのビットコインは5万9900ドル台で取引され、6万ドルを下回る水準が続いている。1日には6万1500ドルまで上昇したあと、2日朝に6万ドルを割り込んだ。Finnhubの集計では、12時06分（日本時間）時点の価格は5万9939.83ドルで、前日終値と比べ0.73％安となっている。1カ月の騰落率はマイナス20.44％だった。</description>
     </item>
   </channel>
 </rss>
