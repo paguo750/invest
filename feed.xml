@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:13:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,20 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>ビットコイン価格は正午に5万9940ドル、6万ドル割れの水準が続く　1日の高値は6万1500ドル</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
+      <description>2日正午ごろのビットコインは5万9900ドル台で取引され、6万ドルを下回る水準が続いている。1日には6万1500ドルまで上昇したあと、2日朝に6万ドルを割り込んだ。Finnhubの集計では、12時06分（日本時間）時点の価格は5万9939.83ドルで、前日終値と比べ0.73％安となっている。1カ月の騰落率はマイナス20.44％だった。</description>
+    </item>
+    <item>
+      <title>日経平均は午前終値1001円高の6万1357円52銭、約2週間ぶりに6万1000円台を回復</title>
+      <link>https://invest.pug-o.jp/news/nikkei-morning-close-61357-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-61357-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
+      <description>2日午前の東京株式市場で日経平均株価は続伸し、午前終値は前日比1001円67銭高の6万1357円52銭となった。上げ幅は一時1408円に達し、6万1764円47銭まで上昇した。6万1000円台の回復は約2週間ぶりとなる。前日の米市場で半導体株が買われた流れを引き継ぎ、AI・半導体関連株が相場を押し上げた。TOPIXは31.69ポイント高の3936.70で午前の取引を終えている。</description>
+    </item>
+    <item>
       <title>ドル円は10時30分に160円80銭、NY市場では一時160円90銭　約4カ月ぶりの円安水準</title>
       <link>https://invest.pug-o.jp/news/usdjpy-1030-160-80-dec2.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-1030-160-80-dec2.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
       <description>前日に6万円台を回復した日経平均株価は、1日の取引を小幅高で始めた。寄り付きは60,193.13円で、前日終値と比べ122.38円高かった。一方、大阪取引所の日経平均先物12月物は反落して始まり、寄り付きは前日の清算値と比べ270円安い5万9960円だった。</description>
-    </item>
-    <item>
-      <title>7～9月期の経常利益は12.0％増、設備投資は5.4％増　法人企業統計</title>
-      <link>https://invest.pug-o.jp/news/corporate-stats-jul-sep-ordinary-profit-12pct.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/corporate-stats-jul-sep-ordinary-profit-12pct.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-      <description>7～9月期の全産業（金融業・保険業を除く）の経常利益は前年同期比12.0％増の30兆8362億円となり、増益は8四半期連続となった。ソフトウエアを含む設備投資は同5.4％増の14兆5482億円で、7四半期連続のプラスだった。財務省が1日に発表した法人企業統計調査によるものだ。</description>
-    </item>
-    <item>
-      <title>10月の有効求人倍率は1.19倍、完全失業率は2.4％　求人数は前月比0.4％減</title>
-      <link>https://invest.pug-o.jp/news/oct-job-openings-ratio-1-19-unemployment-2-4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/oct-job-openings-ratio-1-19-unemployment-2-4.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-      <description>厚生労働省と総務省が1日に発表した10月の雇用関連指標では、有効求人倍率（季節調整値）が1.19倍、完全失業率（同）が2.4％となり、ともに前月から横ばいだった。10月の有効求人数は前月比0.4％減、有効求職者数は0.5％減で、求人・求職とも小幅に減少した。就業者数は前月から11万人増の6879万人、完全失業者数は3万人増の170万人だった。</description>
     </item>
   </channel>
 </rss>
