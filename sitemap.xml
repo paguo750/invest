@@ -1812,6 +1812,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-1300-60930-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/13時.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
@@ -1868,6 +1878,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ASEAN+3.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/Anthropic.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>
@@ -2918,6 +2933,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/運用成績.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/量子コンピュータ.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.5</priority>
   </url>

@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:46:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:13:00 +0900</lastBuildDate>
     <item>
       <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
       <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
@@ -84,6 +84,20 @@
       <description>米供給管理協会（ISM）が12月1日に発表した11月の製造業購買担当者景況指数（PMI）は55.4となり、10月の55.5から0.1ポイント低下した。ロイターがまとめたエコノミスト予想の55.0は上回り、50を上回る拡大圏での推移は11カ月連続となった。新規受注指数は56.9へ上昇し、雇用指数も54.2へ上がった一方、生産指数は54.8へ低下した。</description>
     </item>
     <item>
+      <title>ビットコインは5万9000ドル台を維持　Anthropicの量子アルゴリズム研究への懸念が和らぐ</title>
+      <link>https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/anthropic-quantum-btc-concern-ease-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0900</pubDate>
+      <description>ビットコインは2日午前8時40分時点で5万9547ドルで取引され、5万9000ドル台を維持している。きっかけとなったのは、AIモデル「Claude」の開発元Anthropicが、自社のAIモデルが一部の格子ベースの暗号方式を効率的に攻撃する量子アルゴリズムの発見に貢献したと発表したことだった。この発表を受け、暗号資産のセキュリティーへの懸念が広がり、価格が軒並み下落する場面があった。その後、Ant</description>
+    </item>
+    <item>
+      <title>日経平均は13時時点で6万0930円91銭、前日比575円高　後場寄りは813円高</title>
+      <link>https://invest.pug-o.jp/news/nikkei-1300-60930-dec2.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1300-60930-dec2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2日午後1時時点の日経平均株価は6万0930円91銭で、前日と比べ575円06銭高となっている。後場の寄り付きは6万1169円60銭（前日比813円75銭高）で、午前終値の6万1357円52銭からは上げ幅を縮めている。TOPIXは3927.95で、前日比22.94ポイント高となっている。</description>
+    </item>
+    <item>
       <title>ビットコイン価格は正午に5万9940ドル、6万ドル割れの水準が続く　1日の高値は6万1500ドル</title>
       <link>https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-noon-below-60000-dec2.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/kdx-million-town-tsukaguchi-sale-dec2.html</guid>
       <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
       <description>KDX不動産投資法人は、兵庫県尼崎市にある商業施設「ミリオンタウン塚口」の底地を2027年2月に売却する。売却する底地の面積は8,264平米で、売却額は56億円。借地人と事業用定期借地権設定契約を結んでいるが、長期固定の賃料で収益向上の余地が小さいことから売却を決めた。売却額は直近の簿価と鑑定価格を上回っている。</description>
-    </item>
-    <item>
-      <title>日経平均は午前9時15分に6万1521円83銭、前日比1165円98銭高　TOPIXは3926.20</title>
-      <link>https://invest.pug-o.jp/news/nikkei-0915-61521-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-0915-61521-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
-      <description>2日の東京株式市場では、日経平均株価が午前9時15分時点で6万1521円83銭となり、前日終値と比べて1165円98銭高となった。始値の6万0683円65銭から上げ幅を広げる展開で、前日の米国市場で半導体などAI関連株が上昇した流れが続いた。TOPIXも3926.20と前日比21.19ポイント高だった。</description>
-    </item>
-    <item>
-      <title>日経平均は小幅高で始まる　寄り付きは60,193円、前日比122円高</title>
-      <link>https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-60193-dec1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-      <description>前日に6万円台を回復した日経平均株価は、1日の取引を小幅高で始めた。寄り付きは60,193.13円で、前日終値と比べ122.38円高かった。一方、大阪取引所の日経平均先物12月物は反落して始まり、寄り付きは前日の清算値と比べ270円安い5万9960円だった。</description>
     </item>
   </channel>
 </rss>
