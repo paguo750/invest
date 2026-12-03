@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:47:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:18:00 +0900</lastBuildDate>
     <item>
       <title>バフェット氏死去、96歳　バークシャー・ハサウェイが発表　「投資の神様」</title>
       <link>https://invest.pug-o.jp/news/buffett-passes-away-96-dec3.html</link>
@@ -84,6 +84,20 @@
       <description>2日の東京株式市場で日経平均株価は前日比276円88銭高の6万0632円73銭で取引を終え、5日続伸となった。前日の米国市場で半導体株が上昇した流れを受け、東京市場でもAI・半導体関連株に買いが先行し、上げ幅は一時1408円62銭に達して6万1764円47銭まで上昇した。ただ時間外取引で米株先物が軟化すると見送りムードが広がり、後半は伸び悩んだ。TOPIXも0.31％高の3917.10ポイントで終</description>
     </item>
     <item>
+      <title>相鉄不動産投資顧問、横浜福浦物流センターを対象とする大型不動産私募ファンドを組成　ANAファシリティーズと協業</title>
+      <link>https://invest.pug-o.jp/news/sotetsu-private-fund-fukuura-logistics-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/sotetsu-private-fund-fukuura-logistics-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 +0900</pubDate>
+      <description>相鉄グループの相鉄不動産投資顧問は、ANAファシリティーズとの協業により、横浜市金沢区の横浜福浦物流センターを投資対象とする不動産私募ファンドを2026年11月30日に組成した。相鉄不動産投資顧問がメインアセットマネジャー、ANAファシリティーズがサブアセットマネジャーを務める。鉄道と航空の社会インフラを持つグループ同士が結んだ戦略的パートナーシップに基づく組成となる。</description>
+    </item>
+    <item>
+      <title>ビットコインは年初来最安値を更新、5万ドル台前半まで下落　AIによる暗号解読への懸念が背景</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-dec3-ytd-low-50k-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-dec3-ytd-low-50k-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 +0900</pubDate>
+      <description>ビットコインは3日に大幅に下落し、年初来最安値を更新する形で5万ドル付近まで値を下げた。米国家安全保障局（NSA）など米政府の機関と、アマゾンやグーグルなど大手テクノロジー企業が暗号技術の更新を急ぐよう呼びかけたことをきっかけに、AIの進歩によって暗号資産の安全性が脅かされるとの懸念が広がった。下落局面ではレバレッジをかけたロングポジションの強制清算が連鎖し、清算額は約13.2億ドルに達した。</description>
+    </item>
+    <item>
       <title>ロイター調査、FRBは12月9日に利上げと回答者全員が予想　来年3月末までの追加利上げの見方も</title>
       <link>https://invest.pug-o.jp/news/reuters-poll-fed-dec-hike-q1-2027-dec3.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/reuters-poll-fed-dec-hike-q1-2027-dec3.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-dec3-week-low-57777-dec3.html</guid>
       <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
       <description>ビットコインは3日、1週間ぶりの低水準まで下落した。ニューヨーク時間1時26分時点で1ビットコイン＝5万7777.32ドルと、前日から1342.06ドル（2.27％）下げた。円建ての参考値は929万8682円だった。米国の現物ビットコインETFからは資金流出が10営業日連続で続いており、この間の流出総額は約41.8億ドルに達している。</description>
-    </item>
-    <item>
-      <title>ドル円は14時台に160円90銭付近、底堅く推移　本日高値に接近</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-dec3-14pm-16090-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-dec3-14pm-16090-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
-      <description>3日午後の東京外国為替市場で、ドル円は160円90銭付近と底堅く推移し、本日の高値に接近している。FRBの引き締め観測を背景にドル選好の地合いが続き、ユーロ・ドルは1.0810ドル台に軟化した。ユーロ・円は弱含み、174円を割り込む場面もあった。</description>
-    </item>
-    <item>
-      <title>日経平均は14時現在6万1700円前後、前日比1100円高　AI・半導体株に買い</title>
-      <link>https://invest.pug-o.jp/news/nikkei-dec3-14pm-61700-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-14pm-61700-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
-      <description>グーグルのデータセンター建設計画を手がかりに、3日後場中ごろの東京株式市場で日経平均株価は前日比1100円ほど高い6万1700円前後で推移している。主力のAI・半導体銘柄への買いが優勢で、半導体関連株の比率が高い韓国株の上昇も相場を支えている。14時現在の東証プライムの売買代金は概算で5兆8055億円、売買高は16億6280万株だった。</description>
     </item>
   </channel>
 </rss>
