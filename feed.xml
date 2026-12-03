@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:13:00 +0900</lastBuildDate>
     <item>
       <title>バフェット氏死去、96歳　バークシャー・ハサウェイが発表　「投資の神様」</title>
       <link>https://invest.pug-o.jp/news/buffett-passes-away-96-dec3.html</link>
@@ -98,6 +98,20 @@
       <description>ADPリサーチ・インスティテュートが2日に発表した11月の全米雇用報告によると、民間雇用者数は前月比7万6000人増となった。ロイターがまとめたエコノミスト予想の8万人増をやや下回った。10月分は当初の8万6000人増から6万7000人増に下方改定された。増加をけん引したのは教育・医療サービスで4万人増となり、製造業は5000人減となった。</description>
     </item>
     <item>
+      <title>J-REITの鑑定利回りは横ばい、割引率は微上昇　約3,300物件の1年間の動き</title>
+      <link>https://invest.pug-o.jp/news/j-reit-appraisal-yield-nov2026-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/j-reit-appraisal-yield-nov2026-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0900</pubDate>
+      <description>中央不動産鑑定所がまとめたJ-REIT保有不動産の継続鑑定評価の分析によると、2025年11月から2026年11月の1年間で、還元利回りの平均変動幅は+0.61bpと概ね横ばいだった。割引率の平均変動幅は+1.74bpと、還元利回りの約2.9倍の上昇となった。用途別では住宅系で微上昇、ホテル系で低下傾向がみられた。分析対象は42投資法人の継続保有物件で、還元利回りの集計対象は3,347物件、割引率</description>
+    </item>
+    <item>
+      <title>日経平均は午前終値6万1468円、前日比835円高　TOPIXは3971.33</title>
+      <link>https://invest.pug-o.jp/news/nikkei-dec3-am-close-61468-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-am-close-61468-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0900</pubDate>
+      <description>前日の米株式市場でダウ工業株30種平均が上昇した流れを受け、3日の東京株式市場では買い注文が優勢となった。日経平均株価は午前終値で前日比835円76銭高の6万1468円49銭、TOPIXも同54.23ポイント高の3971.33だった。午前中は一時800円を超える上げ幅となり、このところ売られていた防衛関連株が2日続けて上昇した一方、米半導体大手エヌビディア株の下落を受けて国内のAI・半導体関連株に</description>
+    </item>
+    <item>
       <title>日経平均は上げ幅を拡大、10時30分現在6万1203円　前日比570円高</title>
       <link>https://invest.pug-o.jp/news/nikkei-dec3-1030-61203-dec3.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-1030-61203-dec3.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-dec3-10am-16084-dec3.html</guid>
       <pubDate>Thu, 03 Dec 2026 10:00:00 +0900</pubDate>
       <description>3日の東京外国為替市場で、ドル円相場は午前10時現在、1ドル＝160円84〜85銭で推移している。前日比では0円00銭。午前9時現在は160円61〜62銭で、前日比0円23銭の円安・ドル高だった。3日午前の東京市場では、前日に一時161円台半ばまで上昇した後の反落基調を引き継ぎ、8時台後半には一時160円59銭まで下落した後、160円80銭台へ持ち直した。ユーロ円は10時現在、1ユーロ＝174円2</description>
-    </item>
-    <item>
-      <title>日経平均は続伸で始まる、9時15分現在6万0848円　TOPIXも上昇</title>
-      <link>https://invest.pug-o.jp/news/nikkei-dec3-open-60848-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-open-60848-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 10:00:00 +0900</pubDate>
-      <description>3日の東京株式市場で日経平均株価は続伸して始まった。始値は前日比200円17銭高の6万0832円90銭で、午前9時15分現在は前日比215円99銭高の6万0848円72銭で推移している。TOPIXは同32.07ポイント高の3949.17。前日の米株式市場でダウ工業株30種平均が上昇した流れを受け、株価指数先物への買いが先行した。外国為替市場で円安・ドル高基調が強まっていることも、輸出関連を中心に支</description>
-    </item>
-    <item>
-      <title>日経平均は続伸して始まる　AI・半導体関連株の買いが先行、シカゴ先物は6万1190円</title>
-      <link>https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-continue-rise-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-      <description>2日の東京株式市場は、日経平均株価が続伸して始まった。1日の米国市場で半導体などAI関連株が上昇した流れを受け、東京市場でも買いが先行した。シカゴの日経平均先物は1日、6万1190円で取引を終えている。1日の東京市場では日経平均が285.10円高の6万0355.85円と4営業日続伸しており、6万円台を維持したままのスタートとなった。</description>
     </item>
   </channel>
 </rss>
