@@ -5,7 +5,14 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:46:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:12:00 +0900</lastBuildDate>
+    <item>
+      <title>バフェット氏死去、96歳　バークシャー・ハサウェイが発表　「投資の神様」</title>
+      <link>https://invest.pug-o.jp/news/buffett-passes-away-96-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/buffett-passes-away-96-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <description>米投資会社バークシャー・ハサウェイは12月1日、名誉会長を務めていたウォーレン・バフェット氏が同日、96歳で死去したと発表した。死因は明らかにされていない。バフェット氏は1965年に経営難にあった繊維会社バークシャーの経営権を握り、保険や鉄道、エネルギーなど幅広い事業を抱える時価総額1兆ドル規模の複合企業に育て上げた。2025年末に最高経営責任者（CEO）を退任し、2026年9月には会長職も長男の</description>
+    </item>
     <item>
       <title>東証REIT指数は1618.94、前日比0.97％安　11月末の約2年ぶり安値をさらに下回る</title>
       <link>https://invest.pug-o.jp/news/tse-reit-index-dec2-close-dec3.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-jolts-october-7739m-dec2.html</guid>
       <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
       <description>米労働省が1日に発表した10月の雇用動態調査（JOLTS）によると、月末時点の求人件数は773万9,000件となり、前月から21万4,000件増加した。2024年5月以来、約2年半ぶりの高水準で、ロイターがまとめたエコノミスト予想の745万件を上回った。一方で採用は536万5,000件へ減少し、解雇・離職は156万7,000件へ減少した。</description>
-    </item>
-    <item>
-      <title>ドル円は160円台に上昇、2時時点で160円46銭　7月下旬以来の円安水準</title>
-      <link>https://invest.pug-o.jp/news/usdjpy-above-160-dec2.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-above-160-dec2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
-      <description>1日のニューヨーク外国為替市場で、ドル円は160円台に上昇した。米労働省が発表した10月の求人件数と、米供給管理協会（ISM）の11月製造業景況指数がいずれも予想を上回ったことを受けて、ドル買いの動きが広がった。2日2時現在のドル円は160円46〜48銭で、7月下旬以来の円安水準となっている。</description>
     </item>
   </channel>
 </rss>
