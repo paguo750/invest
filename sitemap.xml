@@ -2807,6 +2807,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec3-13pm-61678-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-dec3-13pm-16079-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2963,6 +2973,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日経平均.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/日経平均株価.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
