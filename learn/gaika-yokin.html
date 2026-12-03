@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外貨預金のしくみ｜利息と為替差益、二つの収益の出どころと為替手数料の計算｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="外貨預金の仕組みを解説。円を外貨に替えて預ける構造、収益が「外貨建ての利息」と「為替差益」の二つからなること、預入時に使うTTSと払戻時に使うTTBの差が往復の為替手数料にあたること、相場が変わらなくても円換算で目減りする計算例、預金保険の対象外である点を整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/gaika-yokin.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="外貨預金のしくみ｜利息と為替差益、二つの収益の出どころと為替手数料の計算｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="外貨預金の仕組みを解説。円を外貨に替えて預ける構造、収益が「外貨建ての利息」と「為替差益」の二つからなること、預入時に使うTTSと払戻時に使うTTBの差が往復の為替手数料にあたること、相場が変わらなくても円換算で目減りする計算例、預金保険の対象外である点を整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/gaika-yokin.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 外貨預金のしくみ｜利息と為替差益、二つの収益の出どころと為替手数料の計算</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：為替</p>
+<p class="post-meta">最終更新日：2026年12月3日</p>
+<h1 class="post-title">外貨預金のしくみ｜利息と為替差益、二つの収益の出どころと為替手数料の計算</h1>
+<section class="post-summary">
+<p>外貨預金は、米ドルやユーロなどの外貨建てで預ける預金です。円預金と見た目は似ていますが、円と外貨の交換を伴うため、収益の出どころは「利息」と「為替レートの変動による差益」の二つになり、交換のたびに為替手数料がかかります。ここでは、預入から払戻までのお金の流れと、数字の計算の仕組みを整理します。</p>
+</section>
+<section>
+<h2>外貨預金は「円を外貨に替えて預ける」預金</h2>
+<p>外貨預金には、普通預金のように期間の定めのないものと、定期預金のように期間を定めるものがあります。円で預け入れる場合、まず銀行が提示する為替レートで円を外貨に交換し、その外貨で預金が作られます。預けた外貨には、外貨建ての金利で利息が付きます。</p>
+<p>払い戻して円に戻すときは、逆に外貨を円に交換します。このとき、預けた時点と引き出す時点の為替レートが異なれば、円に換算した金額は変動します。預金の残高（外貨建て）自体は利息の分だけ増えますが、円換算の受取額はレート次第で変わる点が、円預金との大きな違いです。</p>
+<p>交換に使うレートには、円から外貨に替える際のTTS（対顧客直物電信売相場）と、外貨から円に替える際のTTB（対顧客直物電信買相場）があり、両者の間には銀行の為替手数料にあたる差が設けられています。</p>
+</section>
+<section>
+<h2>収益の出どころは利息と為替差益の二つ</h2>
+<p>外貨預金の収益は二つの要素で構成されます。一つ目は利息で、預けた外貨の金額と外貨建て金利、預けた期間によって決まります。利息は外貨で計算され、円に換算する際には払戻時のレートが適用されます。個人が受け取る利息には、利子所得として20.315％の税金が源泉徴収されます。</p>
+<p>二つ目は為替差益で、預入時よりも払戻時のほうが円安（外貨高）になっていれば差益が生じ、円高になっていれば差損が生じます。為替差益は雑所得として総合課税の対象となり、確定申告が必要になる場合があります。利息の源泉徴収とは課税の仕組みが異なる点が、外貨預金の税務上の特徴です。</p>
+<p>この二つは独立に動きます。金利の高い通貨に預けても、為替が円高に振れれば円換算の受取額は預入額を下回ることがあり、反対に利息が少なくても円安が進めば円換算では増えることがあります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>外貨預金の収益を構成する二つの要素</caption>
+<thead><tr><th>要素</th><th>決まり方</th><th>課税の扱い（個人）</th></tr></thead>
+<tbody>
+<tr><td>利息</td><td>外貨建ての残高 × 外貨建て金利 × 期間</td><td>利子所得として20.315％が源泉徴収される</td></tr>
+<tr><td>為替差益</td><td>預入時と払戻時の為替レートの差 × 外貨の金額</td><td>雑所得として総合課税（確定申告が必要な場合がある）</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>TTSとTTBの差は、相場が動かなくても発生するコスト</h2>
+<p>TTSとTTBの差は、往復の為替手数料に相当します。主要な銀行では、米ドルの場合で片道1円（往復2円）程度に設定される例がありますが、金額は金融機関や通貨、取引方法（インターネット取引など）によって異なります。</p>
+<p>この差があるため、為替相場が預入時とまったく同じでも、円に戻した金額は預入額を下回ります。外貨預金の円換算の損益は、この手数料の差を上回る利息と為替の動きがあった場合に、はじめてプラスになる構造です。</p>
+<div class="example-box">
+<h3>為替手数料と利息の計算例</h3>
+<p>数値例：仮の数値例として、仲値（TTM）が1ドル150円、TTSが151円、TTBが149円（片道の手数料が1円）の場合を考えます。</p>
+<p>151,000円を預け入れると、151,000円 ÷ 151円 ＝ 1,000ドルになります。相場が変わらないまま払い戻すと、1,000ドル × 149円 ＝ 149,000円となり、預入額との差は2,000円です。この2,000円が、往復の為替手数料にあたります。</p>
+<p>仮に年利4％で1年間預けた場合、利息は1,000ドル × 4％ ＝ 40ドルです。払戻時のTTB149円で円換算すると5,960円（税引き前）となり、この例では手数料の差2,000円を利息が上回る計算になります。逆に、預入後に1ドル140円まで円高が進むと、元本の円換算額は約140,000円台まで下がり、利息を加えても預入額に届かない計算になります。</p>
+</div>
+</section>
+<section>
+<h2>円預金との違いは、保護の範囲と元本の意味</h2>
+<p>外貨預金は、預金保険制度の対象外です。銀行が破綻した場合に、預金保険による「元本1,000万円までとその利息」という保護は外貨預金には適用されず、支払いは破綻した金融機関の財産の状況に応じて行われます。</p>
+<p>また、円預金の「元本」は円の金額そのものを指しますが、外貨預金の元本は外貨建ての金額です。外貨建てでは元本が減っていなくても、円に換算した受取額が預入時の円の金額を下回ることがあり、これが外貨預金でいう「元本割れ」の意味です。外貨のまま引き出す場合には、外貨現金の取扱手数料が別途かかることがあります。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>外貨預金の収益は、外貨建ての利息と、為替レートの変動による差益の二つで構成されます。</li>
+<li>預入時はTTS、払戻時はTTBで交換され、その差が往復の為替手数料にあたります。</li>
+<li>為替相場に変動がなくても、TTSとTTBの差の分だけ円換算の受取額は目減りします。</li>
+<li>外貨預金は預金保険の対象外で、円換算では元本割れが生じることがあります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.smbc.co.jp/kojin/gaika/ryuui/ryuui.html" target="_blank" rel="noopener">三井住友銀行「外貨預金の留意点について」（TTS・TTBの差、預金保険の対象外であることの説明）</a></li>
+<li><a href="https://www.bk.mufg.jp/ippan/yokinhoken/index.html?link_id=kojin_site_yohoseido" target="_blank" rel="noopener">三菱UFJ銀行「預金保険制度について」（外貨預金や譲渡性預金は預金保険の対象とならない、という範囲の説明）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/eurjpy.html"><span class="card-body"><span class="article-headline">ユーロ円（ユーロ／円）</span><span class="article-meta">為替　基準日：2026年11月30日</span></span></a>
+<a class="article-card" href="/zukan/gbpjpy.html"><span class="card-body"><span class="article-headline">ポンド円（英ポンド／円）</span><span class="article-meta">為替　基準日：2026年11月30日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kawase-yoin.html"><span class="card-body"><span class="article-headline">為替レートが動く要因</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/fx-shikumi.html"><span class="card-body"><span class="article-headline">FXのしくみ｜レバレッジと証拠金、スワップポイントとロスカット</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/yokin-hoken.html"><span class="card-body"><span class="article-headline">預金保険制度とペイオフのしくみ｜元本1,000万円までの保護と、決済用預金の全額保護</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>

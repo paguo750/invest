@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>インフレ（物価上昇）のしくみ｜消費者物価指数の測り方と、現金の実質価値が変わる計算｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="インフレ（物価上昇）とは何かを、物価を測る消費者物価指数（CPI）の作り方から解説。総務省統計局が582品目の価格を調査して2020年を100とする指数を作る方法、名目金利と実質金利の関係、物価が年2％上がる状態が10年続いた場合に100万円の購買力がどう変わるかを、仮の数値例で整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/infure-butsuka.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="インフレ（物価上昇）のしくみ｜消費者物価指数の測り方と、現金の実質価値が変わる計算｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="インフレ（物価上昇）とは何かを、物価を測る消費者物価指数（CPI）の作り方から解説。総務省統計局が582品目の価格を調査して2020年を100とする指数を作る方法、名目金利と実質金利の関係、物価が年2％上がる状態が10年続いた場合に100万円の購買力がどう変わるかを、仮の数値例で整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/infure-butsuka.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ インフレ（物価上昇）のしくみ｜消費者物価指数の測り方と、現金の実質価値が変わる計算</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：金利・経済指標</p>
+<p class="post-meta">最終更新日：2026年12月3日</p>
+<h1 class="post-title">インフレ（物価上昇）のしくみ｜消費者物価指数の測り方と、現金の実質価値が変わる計算</h1>
+<section class="post-summary">
+<p>インフレとは、モノやサービスの価格が全体として継続的に上がる状態を指します。価格が上がるということは、同じ金額のお金で買えるものが少なくなる、つまりお金の価値（購買力）が下がることと表裏の関係にあります。ここでは、物価の動きを測る物差しである消費者物価指数がどう作られるのか、預金の金利と物価上昇率の差が実質的な価値にどう影響するのかを、仕組みの事実として整理します。</p>
+</section>
+<section>
+<h2>インフレとデフレは「価格全体」の動きを指す言葉</h2>
+<p>インフレ（インフレーション）は、個別の商品の値上がりではなく、消費者が購入するモノやサービスの価格が全体として継続的に上昇する状態を指します。反対に、価格全体が継続的に下落する状態がデフレ（デフレーション）です。ある商品が値上がりしても、別の商品が値下がりしていれば、全体としてはインフレとは限りません。</p>
+<p>物価の動きを見る代表的な指標が、総務省統計局が毎月公表する消費者物価指数（CPI）です。前年同月と比べて指数が何％上がったか（下がったか）を示す「前年同月比」が、ニュースで「物価上昇率」として報じられる数字のもとになっています。</p>
+<p>なお、物価が上昇していても、その上昇率が前より小さくなっている状態はディスインフレと呼ばれます。価格水準そのものが下がるデフレとは別の概念で、「上昇率の鈍化」を指す点が違いです。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>物価の状態を表す言葉の整理</caption>
+<thead><tr><th>言葉</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td>インフレ</td><td>価格全体が継続的に上昇する状態</td></tr>
+<tr><td>デフレ</td><td>価格全体が継続的に下落する状態</td></tr>
+<tr><td>ディスインフレ</td><td>価格は上昇しているが、上昇率が鈍化している状態</td></tr>
+<tr><td>物価上昇率</td><td>消費者物価指数の前年同月比などで表される変化率</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>消費者物価指数は582品目の価格を集めて作られる</h2>
+<p>消費者物価指数は、全国の世帯が購入する財とサービスの価格変動を総合して測る指数です。2020年基準の指数では、家計の消費支出の中で重要度の高い582品目が選ばれ、2020年の平均価格を100として、現在の価格がどの水準にあるかを表します。品目ごとの支出の大きさに応じてウエイト（比重）が付けられ、食料品のように支出額の大きい分野の値動きが、指数全体に大きく反映される仕組みです。</p>
+<p>価格のデータは、小売物価統計調査によって全国の店舗等で実際に販売されている小売価格を調べることで集められます。指数の計算は、基準年（2020年）の消費構造を固定したまま価格の変化だけを追う固定基準方式（ラスパイレス型）が基本で、「同じ買い物かごを買い続けた場合に、費用がどれだけ変わったか」を測る考え方です。</p>
+<p>公表される指数には「総合」のほか、生鮮食品を除いた「コア」、生鮮食品とエネルギーを除いた「コアコア」などの種類があります。生鮮食品やエネルギーは天候や国際市況で価格が大きく振れやすいため、それらを除いた指数が、基調的な物価の動きを見るために併用されます。</p>
+</section>
+<section>
+<h2>名目金利と実質金利の差が、預金の実質的な増減を決める</h2>
+<p>預金の金利は、額面どおりの増加率を示す「名目金利」です。これに対して、物価上昇率を差し引いたものが「実質金利」と呼ばれ、お金の購買力がどれだけ増減したかを示します。近似的には「実質金利 ≒ 名目金利 − 物価上昇率」という関係で表されます。</p>
+<p>たとえば名目金利が年0.1％、物価上昇率が年2％であれば、実質金利はおよそ−1.9％です。預金の残高そのものは増えていても、物価の上がり方のほうが大きいため、同じ残高で買えるモノやサービスの量は目減りする計算になります。逆に、物価上昇率が名目金利を下回る状態では、購買力は増える方向に働きます。</p>
+<p>この関係は預金に限らず、債券の利回りや借入金の金利など、金利と名のつく数字全般に当てはまります。金利の水準そのものだけでなく、同時期の物価上昇率と並べて見ることで、実質的な位置づけが変わります。</p>
+<div class="example-box">
+<h3>物価上昇が続いた場合の購買力の計算例</h3>
+<p>数値例：仮の数値例として、手元の現金100万円について、物価が年2％ずつ10年間上がり続けた場合を考えます。</p>
+<p>10年後の価格水準は 1.02 の10乗 ≒ 1.219倍になります。現在100万円で買えるモノやサービスの量を、10年後に買おうとすると約121.9万円が必要で、現金100万円のままでは購買力は 100万円 ÷ 1.219 ≒ 82万円分に目減りした計算です。</p>
+<p>年0.1％の預金に預けた場合は、10年後の残高は 100万円 × 1.001 の10乗 ≒ 101万円です。額面は1万円増えていますが、物価水準で割り戻した実質的な価値は 101万円 ÷ 1.219 ≒ 82.9万円分となり、名目金利と物価上昇率の差の分だけ実質価値が下がる関係が数字でも確認できます。</p>
+</div>
+</section>
+<section>
+<h2>物価が上がる要因と、指数を見るときの注意点</h2>
+<p>物価上昇の要因は、大きく二つに分けて説明されます。一つは、需要が供給を上回ることで価格が上がるディマンドプル型で、景気の強さや賃金の上昇などが背景になります。もう一つは、原材料費やエネルギー価格、人件費などのコスト上昇が価格に転嫁されるコストプッシュ型で、輸入価格の上昇や為替の円安もこの経路で国内物価に影響します。</p>
+<p>消費者物価指数は、標準的な家計の支出構成をもとにした平均値です。食料品や光熱費の支出割合は世帯によって異なるため、指数の上昇率と、個々の家計が感じる値上がりの実感がずれることがあります。また、指数は価格の変化を測るもので、購入する商品の品質や内容量の変化は、統計上の調整（品質調整）が行われる場合があります。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>インフレとは個別の値上がりではなく、価格全体が継続的に上がる状態を指します。</li>
+<li>消費者物価指数は総務省統計局が作成し、2020年基準では582品目の価格を支出ウエイトで加重平均しています。</li>
+<li>実質金利は「名目金利 − 物価上昇率」で近似され、この差が購買力の増減を決めます。</li>
+<li>指数は平均的な家計の姿であり、支出構成の違いによって実感とは差が出ることがあります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.stat.go.jp/data/cpi/2020/kaisetsu/index.html" target="_blank" rel="noopener">総務省統計局「2020年基準消費者物価指数の解説」（指数の作成方法・582品目・ウエイトの考え方）</a></li>
+<li><a href="https://www.soumu.go.jp/main_content/000696757.pdf" target="_blank" rel="noopener">総務省「消費者物価指数2020年基準改定計画（案）の概要」（基準年と品目改定の内容）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年11月25日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年11月25日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/fukuri-shikumi.html"><span class="card-body"><span class="article-headline">複利のしくみ｜利息にも利息がつく計算と、単利との違い</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/kinri-reit-kakaku.html"><span class="card-body"><span class="article-headline">金利とREIT価格の関係</span><span class="article-meta">しくみ解説｜テーマ：不動産・REIT</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
