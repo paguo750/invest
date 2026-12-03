@@ -2817,6 +2817,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec3-14pm-61700-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-dec3-14pm-16090-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec3-week-low-57777-dec3.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2917,6 +2932,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/ビットコインETF.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン価格.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
@@ -2983,6 +3003,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日銀.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/暗号資産.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>

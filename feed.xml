@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:13:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:13:00 +0900</lastBuildDate>
     <item>
       <title>バフェット氏死去、96歳　バークシャー・ハサウェイが発表　「投資の神様」</title>
       <link>https://invest.pug-o.jp/news/buffett-passes-away-96-dec3.html</link>
@@ -98,6 +98,27 @@
       <description>ADPリサーチ・インスティテュートが2日に発表した11月の全米雇用報告によると、民間雇用者数は前月比7万6000人増となった。ロイターがまとめたエコノミスト予想の8万人増をやや下回った。10月分は当初の8万6000人増から6万7000人増に下方改定された。増加をけん引したのは教育・医療サービスで4万人増となり、製造業は5000人減となった。</description>
     </item>
     <item>
+      <title>ビットコインは1週間ぶり低水準、5万7777ドル　現物ETFからの流出続く</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-dec3-week-low-57777-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-dec3-week-low-57777-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
+      <description>ビットコインは3日、1週間ぶりの低水準まで下落した。ニューヨーク時間1時26分時点で1ビットコイン＝5万7777.32ドルと、前日から1342.06ドル（2.27％）下げた。円建ての参考値は929万8682円だった。米国の現物ビットコインETFからは資金流出が10営業日連続で続いており、この間の流出総額は約41.8億ドルに達している。</description>
+    </item>
+    <item>
+      <title>ドル円は14時台に160円90銭付近、底堅く推移　本日高値に接近</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-dec3-14pm-16090-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-dec3-14pm-16090-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
+      <description>3日午後の東京外国為替市場で、ドル円は160円90銭付近と底堅く推移し、本日の高値に接近している。FRBの引き締め観測を背景にドル選好の地合いが続き、ユーロ・ドルは1.0810ドル台に軟化した。ユーロ・円は弱含み、174円を割り込む場面もあった。</description>
+    </item>
+    <item>
+      <title>日経平均は14時現在6万1700円前後、前日比1100円高　AI・半導体株に買い</title>
+      <link>https://invest.pug-o.jp/news/nikkei-dec3-14pm-61700-dec3.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-14pm-61700-dec3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0900</pubDate>
+      <description>グーグルのデータセンター建設計画を手がかりに、3日後場中ごろの東京株式市場で日経平均株価は前日比1100円ほど高い6万1700円前後で推移している。主力のAI・半導体銘柄への買いが優勢で、半導体関連株の比率が高い韓国株の上昇も相場を支えている。14時現在の東証プライムの売買代金は概算で5兆8055億円、売買高は16億6280万株だった。</description>
+    </item>
+    <item>
       <title>ドル円は13時現在160円79銭、前日比0.05円の円安　ユーロ円は173円95銭</title>
       <link>https://invest.pug-o.jp/news/usd-jpy-dec3-13pm-16079-dec3.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-dec3-13pm-16079-dec3.html</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-afternoon-61700.html</guid>
       <pubDate>Thu, 03 Dec 2026 13:00:00 +0900</pubDate>
       <description>3日後場寄り付きの東京株式市場で、日経平均株価は前日比1080円ほど高い6万1700円前後で推移した。米グーグルが米ジョージア州のデータセンター建設に170億ドルを投じる計画を発表したことを受け、株価指数先物やAI・半導体関連の主力銘柄に買いが入った。売り方の買い戻しも相場を押し上げた。12時45分現在の東証プライムの売買代金は概算で4兆5562億円だった。</description>
-    </item>
-    <item>
-      <title>J-REITの鑑定利回りは横ばい、割引率は微上昇　約3,300物件の1年間の動き</title>
-      <link>https://invest.pug-o.jp/news/j-reit-appraisal-yield-nov2026-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/j-reit-appraisal-yield-nov2026-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0900</pubDate>
-      <description>中央不動産鑑定所がまとめたJ-REIT保有不動産の継続鑑定評価の分析によると、2025年11月から2026年11月の1年間で、還元利回りの平均変動幅は+0.61bpと概ね横ばいだった。割引率の平均変動幅は+1.74bpと、還元利回りの約2.9倍の上昇となった。用途別では住宅系で微上昇、ホテル系で低下傾向がみられた。分析対象は42投資法人の継続保有物件で、還元利回りの集計対象は3,347物件、割引率</description>
-    </item>
-    <item>
-      <title>日経平均は午前終値6万1468円、前日比835円高　TOPIXは3971.33</title>
-      <link>https://invest.pug-o.jp/news/nikkei-dec3-am-close-61468-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-am-close-61468-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0900</pubDate>
-      <description>前日の米株式市場でダウ工業株30種平均が上昇した流れを受け、3日の東京株式市場では買い注文が優勢となった。日経平均株価は午前終値で前日比835円76銭高の6万1468円49銭、TOPIXも同54.23ポイント高の3971.33だった。午前中は一時800円を超える上げ幅となり、このところ売られていた防衛関連株が2日続けて上昇した一方、米半導体大手エヌビディア株の下落を受けて国内のAI・半導体関連株に</description>
-    </item>
-    <item>
-      <title>日経平均は上げ幅を拡大、10時30分現在6万1203円　前日比570円高</title>
-      <link>https://invest.pug-o.jp/news/nikkei-dec3-1030-61203-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec3-1030-61203-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 +0900</pubDate>
-      <description>午前10時30分現在、日経平均株価は6万1203円21銭と、前日比570円48銭高で推移している。TOPIXは同46.99ポイント高の3964.09。寄り付きの6万0832円90銭（前日比200円17銭高）から午前中盤にかけて上げ幅を広げた。前日の米株式市場でダウ工業株30種平均が上昇した流れや、円安・ドル高基調が輸出関連を中心に支援材料になっていると報じられている。</description>
     </item>
   </channel>
 </rss>
