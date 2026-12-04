@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:14:00 +0900</lastBuildDate>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
       <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
@@ -91,6 +91,13 @@
       <description>片山さつき財務相は3日夜、ベッセント米財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致した。会談は日本時間23時ごろから約25分間行われた。片山氏は会談後の取材で、急激で一方的な円安の進行には「果断な措置を取る」と述べた。ドル円は2日の海外市場で一時161円47銭まで上昇し、約4カ月ぶりのドル高・円安水準を付けていた。</description>
     </item>
     <item>
+      <title>日経平均は終値6万767円、前日比842円安　6日続伸が止まる、TOPIXは3945</title>
+      <link>https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0900</pubDate>
+      <description>4日の東京株式市場で日経平均株価は反落し、終値は前日比842円69銭安の6万767円21銭となった。朝方は一時6万2157円84銭まで上昇して6万2000円台を回復したが、後場はオープンAIの売上高が社内目標の達成に遅れているとの報道を受けてAI・半導体関連株に売りが広がり、13時19分には6万205円90銭まで下げた。終値でも3日までの6営業日続伸は止まったが、週間では3％程度の上昇を維持してい</description>
+    </item>
+    <item>
       <title>住友不動産が反落、国内10年債利回りは2.8％台へ　長期金利上昇で不動産株が軟調</title>
       <link>https://invest.pug-o.jp/news/sumitomo-realty-falls-jgb-28pct-dec4.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/sumitomo-realty-falls-jgb-28pct-dec4.html</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-quantum-resistant-devs-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0900</pubDate>
       <description>ビットコインの開発者9人が、日本時間12月4日午前6時15分にXへ連名で投稿し、ビットコインで耐量子署名を使えるようにすることを最優先に取り組む方針を示した。投稿によると、耐量子署名の改善提案の草案はすでにあり、2027年1月末までに、楕円曲線暗号だけに頼らずに安全に取引するための提案をまとめる。3日には米政府機関による暗号技術への警告をきっかけにビットコインが急落しており、4日午前10時ごろは5</description>
-    </item>
-    <item>
-      <title>ドル円は4日午前に161円近辺で推移　10時現在は160円95銭、為替介入への警戒感も</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-tokyo-morning-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-tokyo-morning-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0900</pubDate>
-      <description>4日午前の東京外国為替市場で、円相場は1ドル＝161円近辺で取引された。午前10時現在は前日比12銭円安ドル高の160円95〜96銭となっている。前日3日には161円台まで上昇したあと、片山財務相とベッセント米財務長官の会談が伝わって介入への警戒感が強まり、160円18銭まで円が買い戻される場面があった。ユーロは午前10時現在、1ユーロ＝173円91〜92銭で取引されている。</description>
     </item>
   </channel>
 </rss>
