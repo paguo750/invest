@@ -5,7 +5,14 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:34:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:14:00 +0900</lastBuildDate>
+    <item>
+      <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
+      <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <description>日本時間4日22時30分、米労働省が11月の雇用統計を発表する。非農業部門雇用者数の市場予想は前月比9万人増で、10月の16万5,000人増から伸びが鈍化する見込みとなっている。失業率は4.1％、平均時給は前月比0.3％増、前年比3.0％増と予想されている。発表は12月8〜9日に開かれる米連邦公開市場委員会（FOMC）の直前に行われる。</description>
+    </item>
     <item>
       <title>日本プロロジスリート、短期借入金45億円を12月9日に繰上返済へ　有利子負債は3904億円に</title>
       <link>https://invest.pug-o.jp/news/prologis-reit-45bn-prepayment-dec9-dec4.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-dec2-60k-range-nov-drop-dec3.html</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:00 +0900</pubDate>
       <description>ビットコインは12月2日、5万9750ドルから6万0100ドルの間で推移し、6万ドル前後での値動きが続いた。直近24時間の取引レンジはおおよそ5万9500ドルから6万1400ドルだった。11月は月間で約22％から24％の下落となり、2025年10月に記録した史上最高値からは依然として約52.5％下回っている。市場では、12月2日から3日にかけて方向性が決まる可能性があるとの見方や、12月のFRBの</description>
-    </item>
-    <item>
-      <title>アポロのスローク氏、12月のFRB利上げは「欧州の2011年と同じ過ち」と警告　市場は9割超で利上げを織り込み</title>
-      <link>https://invest.pug-o.jp/news/apollo-slok-fed-hike-warning-dec3.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/apollo-slok-fed-hike-warning-dec3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:00 +0900</pubDate>
-      <description>アポロ・グローバル・マネジメントのチーフエコノミスト、トーステン・スローク氏は顧客向けリポートで、12月9日の米連邦公開市場委員会（FOMC）で米連邦準備制度理事会（FRB）が利上げを見送るよう求めた。0.25ポイントの利上げは、減速しつつある経済に対して金融引き締めに踏み切った2011年の欧州中央銀行（ECB）の過ちを繰り返すことになると主張している。一方、先物市場は12月の0.25ポイント利上</description>
     </item>
   </channel>
 </rss>
