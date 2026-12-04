@@ -2937,6 +2937,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-morning-close-dec4-1130.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-tokyo-morning-dec4.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-quantum-resistant-devs-dec4.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.5</priority>
@@ -3093,6 +3108,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/半導体.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/半導体株.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.5</priority>
   </url>
