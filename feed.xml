@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:15:00 +0900</lastBuildDate>
+    <item>
+      <title>ビットコインは3時現在4万9700ドル台　5万ドルを割り込み安値を更新</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-0310-49700-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-0310-49700-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
+      <description>日本時間5日3時2分時点でビットコインは4万9710ドル前後で推移している。4日23時時点の5万2114ドル前後から2400ドルあまり下落し、5万ドルの大台を割り込んだ。4日の安値は4万9400ドルまで切り下がっている。CoinGlassによると、24時間の下落率は6.56％で、7日間では15.29％の下落となっている。</description>
+    </item>
+    <item>
+      <title>米12月ミシガン大学消費者態度指数は55.7　市場予想を上回り2月以来の高水準に</title>
+      <link>https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
+      <description>ミシガン大学が4日に公表した12月の消費者態度指数（速報値）は55.7だった。11月の確報値51.5から4.2ポイントの上昇で、市場予想の53.2程度を上回った。2月以来の高水準となる。内訳では期待指数が58.8へ大きく上がった一方、現況指数は50.8と予想の53.1を下回った。1年先のインフレ期待は3.5％へ低下している。</description>
+    </item>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
       <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/sumitomo-realty-falls-jgb-28pct-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 14:00:00 +0900</pubDate>
       <description>住友不動産は4日の東京株式市場で反落している。国内10年債利回りの上昇が嫌気された。前日の米国市場では経済指標を受けた景気の底堅さを背景に米10年債利回りが上昇し、東京市場でも長期金利に上昇圧力がかかって国内10年債利回りは2.8％台に上昇している。長期金利の上昇で借り入れコストの負担が意識され、三井不動産、三菱地所、東京建物など不動産株が軟調に推移している。</description>
-    </item>
-    <item>
-      <title>日経平均は14時現在6万288円、前日比1321円安　13時19分に6万205円90銭の安値</title>
-      <link>https://invest.pug-o.jp/news/nikkei-1400-60288-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1400-60288-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 +0900</pubDate>
-      <description>14時現在の日経平均株価は6万288円で、前日比1321円安となっている。午前9時51分に6万2157円84銭の高値をつけたあと、後場に入って下げ足を速め、13時19分には6万205円90銭まで下げた。米ウォール・ストリート・ジャーナル電子版が、オープンAIの10〜12月期の売上高が社内目標の達成に遅れていると報じたことを受け、半導体関連株を中心に売りが広がっている。今夜22時30分には米11月雇</description>
-    </item>
-    <item>
-      <title>ビットコインは13時現在5万1800ドル台　2年ぶり安値を更新、前日からの下落続く</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-1310-51800-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1310-51800-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 +0900</pubDate>
-      <description>ビットコインは4日午後、5万1800ドル台で推移している。ロイターによると、アジア時間の取引で3.5％安の5万1835ドルまで下げ、前日の9％近い急落に続いて2年ぶりの安値を更新した。下落のきっかけは、米国家安全保障局などが暗号技術の強化を求めたことを受けて広がった暗号資産の安全性への不安で、3日には一時5万800ドル台まで下げ、2024年8月以来の安値をつけていた。</description>
     </item>
   </channel>
 </rss>
