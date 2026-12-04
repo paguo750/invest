@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:14:00 +0900</lastBuildDate>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
       <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
@@ -91,6 +91,20 @@
       <description>片山さつき財務相は3日夜、ベッセント米財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致した。会談は日本時間23時ごろから約25分間行われた。片山氏は会談後の取材で、急激で一方的な円安の進行には「果断な措置を取る」と述べた。ドル円は2日の海外市場で一時161円47銭まで上昇し、約4カ月ぶりのドル高・円安水準を付けていた。</description>
     </item>
     <item>
+      <title>ビットコインは13時現在5万1800ドル台　2年ぶり安値を更新、前日からの下落続く</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-1310-51800-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1310-51800-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0900</pubDate>
+      <description>ビットコインは4日午後、5万1800ドル台で推移している。ロイターによると、アジア時間の取引で3.5％安の5万1835ドルまで下げ、前日の9％近い急落に続いて2年ぶりの安値を更新した。下落のきっかけは、米国家安全保障局などが暗号技術の強化を求めたことを受けて広がった暗号資産の安全性への不安で、3日には一時5万800ドル台まで下げ、2024年8月以来の安値をつけていた。</description>
+    </item>
+    <item>
+      <title>日経平均は後場に下げ幅1100円超　オープンAIの売上高報道でリスク回避、6万400円台へ</title>
+      <link>https://invest.pug-o.jp/news/nikkei-afternoon-plunge-openai-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-plunge-openai-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0900</pubDate>
+      <description>4日午後の東京株式市場で日経平均株価は下げ幅を広げ、12時40分現在で前日比1175円92銭安の6万433円98銭まで下落した。米ウォール・ストリート・ジャーナル電子版が、オープンAIの10〜12月期の売上高が社内で設定していた目標の達成に遅れていると報じたことがきっかけで、ランチタイムの日経平均先物に売りが広がった。午前終値は352円45銭安の6万1257円45銭だったが、後場寄り付きから下げ足</description>
+    </item>
+    <item>
       <title>ビットコインは12時現在5万2500ドル前後　朝の反発から値を消し再び下落</title>
       <link>https://invest.pug-o.jp/news/bitcoin-midday-52500-dec4.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-midday-52500-dec4.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/mansion-short-resale-regulation-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 +0900</pubDate>
       <description>投機的なマンション売買への規制強化策について、政府・与党が検討を始めた。検討されているのは、新築マンションを購入後に居住せず、1年以内に売却した場合に、譲渡益への税率を現行より10％程度上乗せする案だ。背景には首都圏の新築マンション平均価格が2026年4〜9月に1億1494万円と初めて1億円を超えたことがある。国土交通省によると、2024年に東京23区で購入1年以内に転売された新築マンションの割合</description>
-    </item>
-    <item>
-      <title>ビットコインは5万3550ドル前後へ反発　50,730ドル台の安値から持ち直し、イーサリアムも1600ドル台を回復</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-rebound-53500-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-rebound-53500-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0900</pubDate>
-      <description>米政府機関などによる暗号技術への警告をきっかけに3日に急落したビットコインは、4日朝にかけて持ち直した。CoinGeckoの価格では約5万3550ドルまで反発し、日中の安値である約5万732ドル台から5％超回復している。イーサリアムも約1637ドルと1600ドル台に戻った。3日の急落では24時間の清算額が20億ドルを超え、暗号資産市場全体の時価総額は一時2兆ドルを割り込んだ。</description>
-    </item>
-    <item>
-      <title>日経平均は4日午前9時15分に6万1695円、前日比86円高　AI・半導体株に買いが先行</title>
-      <link>https://invest.pug-o.jp/news/nikkei-morning-dec4-1015.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-dec4-1015.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0900</pubDate>
-      <description>4日の東京株式市場で日経平均株価は続伸して始まった。午前9時15分現在、前日終値比86円07銭高の6万1695円97銭となっている。3日の米市場で半導体株が上昇した流れを引き継ぎ、アドバンテストやキオクシアなどAI・半導体関連銘柄に買いが先行した。寄り付き後には上げ幅が300円を超える場面もあったが、米雇用統計の発表を今夜に控え、上値には慎重な動きも出ている。</description>
     </item>
   </channel>
 </rss>
