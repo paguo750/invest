@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:15:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:15:00 +0900</lastBuildDate>
+    <item>
+      <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
+      <description>日本時間5日7時5分時点でビットコインは4万8472ドル前後で推移している。4日には4万7500ドルまで下げ、4万8000ドルを割り込むのは2024年2月以来となった。3時時点の4万9710ドル前後からは1200ドルあまりの下落になる。米国の現物ビットコインETFからは12月3日に7億1560万ドルが流出し、5月27日以来の大きさとなった。CoinMarketCapの恐怖・強欲指数は100点満点で</description>
+    </item>
+    <item>
+      <title>NYダウは396ドル安の5万760ドル　エヌビディアが7.8％急落しナスダックは2.4％安</title>
+      <link>https://invest.pug-o.jp/news/us-stocks-dec4-close-plunge-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-dec4-close-plunge-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
+      <description>セマフォーが4日、エヌビディアが四半期報告書の提出を延期すると報じた。エヌビディア株は7.8％急落し、フィラデルフィア半導体株指数は6.4％下げた。米11月雇用統計で非農業部門雇用者数が6000人減となったことも伝わり、ダウ工業株30種平均は前日比396.08ドル安の5万760.79ドル、S&amp;P500種は108.91ポイント安の7297.07、ナスダック総合は586.24ポイント安の2万4186.</description>
+    </item>
     <item>
       <title>ビットコインは3時現在4万9700ドル台　5万ドルを割り込み安値を更新</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0310-49700-dec5.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-evening-50400-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
       <description>ビットコインは4日夕方、5万1000ドルを割り込んで5万400ドル台で推移している。日本時間19時7分時点の価格は5万423ドル前後で、この日の安値は5万100ドルとなっている。量子コンピューターによる暗号の解読への警戒を背景に売りが続いており、ロイターは2年ぶりの安値圏での推移と伝えている。レバレッジ取引の清算額は20億ドルを超えたとの集計もある。</description>
-    </item>
-    <item>
-      <title>日経平均は終値5万9944円、前日比1665円安　7営業日ぶり反落で6万円割れ、TOPIXは3916</title>
-      <link>https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0900</pubDate>
-      <description>4日の東京株式市場で日経平均株価は大幅に反落し、終値は前日比1665円17銭安の5万9944円73銭となった。朝方は一時500円を超えて上昇し、6万2000円台を回復する場面もあったが、米ウォール・ストリート・ジャーナル電子版がオープンAIの売上高が社内目標の達成に遅れていると報じたことをきっかけに、後場はソフトバンクグループを中心にAI・半導体関連株へ売りが広がった。終値で6万円を下回るのは11</description>
-    </item>
-    <item>
-      <title>住友不動産が反落、国内10年債利回りは2.8％台へ　長期金利上昇で不動産株が軟調</title>
-      <link>https://invest.pug-o.jp/news/sumitomo-realty-falls-jgb-28pct-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/sumitomo-realty-falls-jgb-28pct-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 +0900</pubDate>
-      <description>住友不動産は4日の東京株式市場で反落している。国内10年債利回りの上昇が嫌気された。前日の米国市場では経済指標を受けた景気の底堅さを背景に米10年債利回りが上昇し、東京市場でも長期金利に上昇圧力がかかって国内10年債利回りは2.8％台に上昇している。長期金利の上昇で借り入れコストの負担が意識され、三井不動産、三菱地所、東京建物など不動産株が軟調に推移している。</description>
     </item>
   </channel>
 </rss>
