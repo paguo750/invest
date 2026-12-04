@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:14:00 +0900</lastBuildDate>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
       <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
@@ -91,11 +91,25 @@
       <description>片山さつき財務相は3日夜、ベッセント米財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致した。会談は日本時間23時ごろから約25分間行われた。片山氏は会談後の取材で、急激で一方的な円安の進行には「果断な措置を取る」と述べた。ドル円は2日の海外市場で一時161円47銭まで上昇し、約4カ月ぶりのドル高・円安水準を付けていた。</description>
     </item>
     <item>
-      <title>日経平均は終値6万767円、前日比842円安　6日続伸が止まる、TOPIXは3945</title>
+      <title>ドル円は午後に160円71銭まで反落　日経平均の大幅安で円買い、午前は161円13銭まで上昇</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
+      <description>4日の東京外国為替市場でドル円は反落した。午前は強い米経済指標を受けたFRBの引き締め観測からドル買いが進み、一時161円13銭まで上昇した。午後に入ると日経平均株価の大幅安を受けてリスク回避の円買いが強まり、160円71銭まで値を下げた。午後3時時点は160円66〜70銭で取引されている。</description>
+    </item>
+    <item>
+      <title>ビットコインは19時現在5万400ドル台　5万1000ドルを割り込み、2年ぶりの安値圏で推移</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-evening-50400-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-evening-50400-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
+      <description>ビットコインは4日夕方、5万1000ドルを割り込んで5万400ドル台で推移している。日本時間19時7分時点の価格は5万423ドル前後で、この日の安値は5万100ドルとなっている。量子コンピューターによる暗号の解読への警戒を背景に売りが続いており、ロイターは2年ぶりの安値圏での推移と伝えている。レバレッジ取引の清算額は20億ドルを超えたとの集計もある。</description>
+    </item>
+    <item>
+      <title>日経平均は終値5万9944円、前日比1665円安　7営業日ぶり反落で6万円割れ、TOPIXは3916</title>
       <link>https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-dec4-close-60767-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 15:00:00 +0900</pubDate>
-      <description>4日の東京株式市場で日経平均株価は反落し、終値は前日比842円69銭安の6万767円21銭となった。朝方は一時6万2157円84銭まで上昇して6万2000円台を回復したが、後場はオープンAIの売上高が社内目標の達成に遅れているとの報道を受けてAI・半導体関連株に売りが広がり、13時19分には6万205円90銭まで下げた。終値でも3日までの6営業日続伸は止まったが、週間では3％程度の上昇を維持してい</description>
+      <description>4日の東京株式市場で日経平均株価は大幅に反落し、終値は前日比1665円17銭安の5万9944円73銭となった。朝方は一時500円を超えて上昇し、6万2000円台を回復する場面もあったが、米ウォール・ストリート・ジャーナル電子版がオープンAIの売上高が社内目標の達成に遅れていると報じたことをきっかけに、後場はソフトバンクグループを中心にAI・半導体関連株へ売りが広がった。終値で6万円を下回るのは11</description>
     </item>
     <item>
       <title>住友不動産が反落、国内10年債利回りは2.8％台へ　長期金利上昇で不動産株が軟調</title>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-midday-52500-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
       <description>ビットコインは4日正午過ぎに5万2500ドル前後で推移している。朝方は5万3600ドル台まで戻していたが、その後の売りで5万2000ドル台半ばへ押し戻された。3日には一時5万800ドル台まで下げ、2024年8月以来の安値をつけていた。きっかけは米政府機関などによる耐量子暗号への移行要請を受けて広がった暗号資産の安全性への不安で、今夜22時30分には米11月雇用統計の発表も控えている。</description>
-    </item>
-    <item>
-      <title>Avatar Capital Partners、日本の賃貸住宅約1300戸を取得　みずほ銀行が550億円を融資</title>
-      <link>https://invest.pug-o.jp/news/avatar-capital-japan-multifamily-1300-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/avatar-capital-japan-multifamily-1300-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
-      <description>アジアのリビングセクターに特化した投資プラットフォームのAvatar Capital Partnersは、東京と大阪に所在する賃貸住宅24物件、約1300戸からなるポートフォリオを日本の大手不動産デベロッパーから取得したと4日に発表した。みずほ銀行がリードレンダーとして550億円の融資枠を提供し、東急不動産キャピタル・マネジメントがアセットマネジャーを務める。取得した物件は平均築1年程度の新築が中</description>
-    </item>
-    <item>
-      <title>ビットコイン開発者9人、耐量子署名の導入を最優先に　2027年1月末までに提案をまとめる方針</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-quantum-resistant-devs-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-quantum-resistant-devs-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0900</pubDate>
-      <description>ビットコインの開発者9人が、日本時間12月4日午前6時15分にXへ連名で投稿し、ビットコインで耐量子署名を使えるようにすることを最優先に取り組む方針を示した。投稿によると、耐量子署名の改善提案の草案はすでにあり、2027年1月末までに、楕円曲線暗号だけに頼らずに安全に取引するための提案をまとめる。3日には米政府機関による暗号技術への警告をきっかけにビットコインが急落しており、4日午前10時ごろは5</description>
     </item>
   </channel>
 </rss>
