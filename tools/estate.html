@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不動産投資 収支計算｜投資のしっぽ</title>
+<meta name="description" content="物件価格・想定家賃・諸経費率・空室率・ローン条件から、表面利回り・実質利回りとローン返済後のキャッシュフローを試算するシミュレーション。">
+<link rel="canonical" href="https://invest.pug-o.jp/tools/estate.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="不動産投資 収支計算｜投資のしっぽ">
+<meta property="og:description" content="物件価格・想定家賃・諸経費率・空室率・ローン条件から、表面利回り・実質利回りとローン返済後のキャッシュフローを試算するシミュレーション。">
+<meta property="og:url" content="https://invest.pug-o.jp/tools/estate.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<style>
+.tool-box { border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 18px 20px 8px; margin: 20px 0; }
+.tool-box h2 { margin-top: 4px; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px 18px; }
+.tool-field label { display: block; font-size: 0.88rem; font-weight: 700; color: #4a3220; margin-bottom: 4px; }
+.tool-field .unit-note { font-size: 0.78rem; font-weight: 400; color: #77694f; }
+.tool-field input, .tool-field select { width: 100%; box-sizing: border-box; font-size: 1rem; padding: 9px 10px; border: 1px solid #c9b992; border-radius: 6px; background: #ffffff; color: #262019; }
+.tool-btn { display: inline-block; margin: 14px 0 10px; padding: 11px 34px; font-size: 1rem; font-weight: 700; border: none; border-radius: 999px; background: #4a3220; color: #f7efdc; cursor: pointer; }
+.tool-btn:hover { background: #2a1a10; }
+.tool-result { border: 1px solid var(--line); border-radius: 8px; background: #f4ecd9; color: #262019; padding: 16px 20px 10px; margin: 18px 0; }
+.tool-result h2 { margin-top: 2px; }
+.tool-kv { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0; border-bottom: 1px dashed #d9cbae; }
+.tool-kv:last-child { border-bottom: none; }
+.tool-kv .k { color: #5a4632; }
+.tool-kv .v { font-weight: 700; text-align: right; white-space: nowrap; }
+.tool-big { font-size: 1.35rem; }
+table.tool-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 10px 0 16px; }
+table.tool-table th, table.tool-table td { border: 1px solid #d9cbae; padding: 6px 9px; text-align: right; }
+table.tool-table th { background: #ece1cb; color: #2a1a10; text-align: center; }
+table.tool-table td:first-child, table.tool-table th:first-child { text-align: left; }
+.tool-scroll { overflow-x: auto; }
+.tool-note { font-size: 0.85rem; color: #5a4632; }
+.tool-radio { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.tool-radio label { border: 1px solid #c9b992; border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; background: #ffffff; color: #262019; cursor: pointer; }
+.tool-radio input { margin-right: 5px; }
+.alloc-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; margin: 8px 0 4px; border: 1px solid #c9b992; }
+.alloc-bar span { display: block; height: 100%; }
+.alloc-legend { font-size: 0.85rem; margin: 6px 0 12px; }
+.alloc-legend span { display: inline-block; margin-right: 12px; }
+.alloc-dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; }
+.tool-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0; }
+.tool-card { display: block; border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 16px 18px; text-decoration: none; }
+.tool-card:hover { border-color: #a9713f; }
+.tool-card .t { display: block; font-weight: 700; font-size: 1.05rem; color: #2a1a10; margin-bottom: 6px; }
+.tool-card .d { display: block; font-size: 0.88rem; color: #5a4632; line-height: 1.7; }
+@media (prefers-color-scheme: dark) {
+  .tool-box { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-field label { color: #e8d9b8; }
+  .tool-field .unit-note { color: #b8a888; }
+  .tool-field input, .tool-field select { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-btn { background: #a9713f; color: #ffffff; }
+  .tool-result { background: #33291d; color: #f0e7d3; border-color: #5a4632; }
+  .tool-kv { border-bottom-color: #5a4632; }
+  .tool-kv .k { color: #cdb28a; }
+  table.tool-table th, table.tool-table td { border-color: #5a4632; }
+  table.tool-table th { background: #2a1a10; color: #f0e7d3; }
+  .tool-note { color: #cdb28a; }
+  .tool-radio label { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card .t { color: #f7efdc; }
+  .tool-card .d { color: #cdb28a; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<nav class="crumbs"><a href="/">トップ</a> ＞ <a href="/tools/">計算ツール</a> ＞ 不動産投資 収支計算</nav>
+
+<h1>不動産投資 収支計算</h1>
+<p class="lead">物件価格・想定家賃・諸経費率・空室率・ローン条件を入力すると、表面利回り・実質利回りと、ローン返済後のキャッシュフローを試算します。</p>
+
+<div class="tool-box">
+<h2>入力</h2>
+<div class="tool-grid">
+  <div class="tool-field"><label for="es-price">物件価格 <span class="unit-note">（万円）</span></label><input type="number" id="es-price" value="3000" min="0" step="50"></div>
+  <div class="tool-field"><label for="es-rent">想定家賃 <span class="unit-note">（月額・万円）</span></label><input type="number" id="es-rent" value="12" min="0" step="0.5"></div>
+  <div class="tool-field"><label for="es-expense">諸経費率 <span class="unit-note">（家賃収入に対する%）</span></label><input type="number" id="es-expense" value="20" min="0" max="90" step="1"></div>
+  <div class="tool-field"><label for="es-vacancy">空室率 <span class="unit-note">（%）</span></label><input type="number" id="es-vacancy" value="5" min="0" max="90" step="1"></div>
+  <div class="tool-field"><label for="es-loanpct">借入割合 <span class="unit-note">（物件価格に対する%）</span></label><input type="number" id="es-loanpct" value="80" min="0" max="100" step="5"></div>
+  <div class="tool-field"><label for="es-rate">ローン金利 <span class="unit-note">（年率・%）</span></label><input type="number" id="es-rate" value="1.8" min="0" step="0.05"></div>
+  <div class="tool-field"><label for="es-years">返済年数 <span class="unit-note">（年）</span></label><input type="number" id="es-years" value="25" min="1" max="45" step="1"></div>
+</div>
+<button class="tool-btn" type="button" onclick="calcEstate()">試算する</button>
+<div id="es-result"></div>
+</div>
+
+<section>
+<h2>計算の前提（仮定）と指標の目安</h2>
+<ul>
+<li>表面利回り＝満室想定の年間家賃÷物件価格、実質利回り＝（空室率と諸経費を差し引いた年間の手残り）÷物件価格で計算しています。詳しい違いは<a href="/learn/fudosan-rimawari.html">表面利回りと実質利回りの違い</a>で解説しています。</li>
+<li>諸経費率（管理費・修繕費・固定資産税などの合計）は、家賃収入の20〜30%程度を置く計算例が多く見られます。空室率は5〜10%程度を置く例が多く見られますが、立地・築年数・物件の種類によって大きく異なります。</li>
+<li>購入時の諸費用（仲介手数料・登記費用など、一般に物件価格の6〜8%程度とされることが多い金額）は、自己資金の目安として別に必要です。この試算の利回り計算には含んでいません。</li>
+<li>家賃の下落、突発的な修繕費、金利の変動、所得税・住民税は考慮していません。</li>
+</ul>
+</section>
+<section><h2>関連するしくみ解説</h2><ul><li><a href="/learn/fudosan-rimawari.html">表面利回りと実質利回りの違い</a></li><li><a href="/learn/fudosan-kushitsu.html">空室と家賃収入の関係</a></li><li><a href="/learn/fudosan-loan.html">不動産投資ローンのしくみ</a></li><li><a href="/learn/fudosan-risk.html">不動産投資の主なリスク</a></li></ul></section><section><h2>ほかの計算ツール</h2><ul><li><a href="/tools/portfolio.html">資産形成シミュレーター</a></li><li><a href="/tools/loan.html">住宅ローンシミュレーター</a></li><li><a href="/tools/dividend.html">配当金計算</a></li><li><a href="/tools/buy-vs-rent.html">住宅購入・賃貸比較</a></li></ul><p><a href="/tools/">計算ツールの一覧へ</a></p></section>
+<div class="disclaimer">
+<h2>このツールについて</h2>
+<p>このページは、入力した数値をもとに一般的な計算式で試算するシミュレーションです。特定の金融商品・銘柄の推奨や、投資助言を行うものではありません。試算結果は仮定に基づく計算例であり、将来の成果を保証したり予想したりするものではありません。実際の金利・税金・手数料・価格は、金融機関や物件、時期によって異なります。入力した数値はブラウザの中だけで処理され、外部に送信されることはありません。</p>
+</div>
+</div>
+</main>
+<script>
+function num(id) { var v = parseFloat(document.getElementById(id).value); return isNaN(v) ? 0 : v; }
+function yen(v) { return Math.round(v).toLocaleString('ja-JP'); }
+function man(v) { return (Math.round(v * 10) / 10).toLocaleString('ja-JP'); }
+function setHTML(id, html) { document.getElementById(id).innerHTML = html; }
+function kv(k, v, big) { return '<div class="tool-kv"><span class="k">' + k + '</span><span class="v' + (big ? ' tool-big' : '') + '">' + v + '</span></div>'; }
+</script>
+<script>
+function calcEstate() {
+  var price = num('es-price') * 10000, rentM = num('es-rent') * 10000,
+      expPct = num('es-expense'), vacPct = num('es-vacancy'),
+      loanPct = num('es-loanpct'), rate = num('es-rate'), years = Math.max(1, Math.round(num('es-years')));
+  if (price <= 0) { setHTML('es-result', '<div class="tool-result"><p>物件価格を入力してください。</p></div>'); return; }
+  var gross = rentM * 12;
+  var effective = gross * (1 - vacPct / 100);
+  var expense = effective * expPct / 100;
+  var noi = effective - expense;
+  var surf = gross / price * 100, real = noi / price * 100;
+  var L = price * loanPct / 100, own = price - L;
+  var i = rate / 100 / 12, n = years * 12, A = 0;
+  if (L > 0) { A = i <= 0 ? L / n : L * i / (1 - Math.pow(1 + i, -n)); }
+  var annualDebt = A * 12, cfY = noi - annualDebt, cfM = cfY / 12;
+  var html = '<div class="tool-result"><h2>試算結果</h2>'
+    + kv('表面利回り', '約' + (Math.round(surf * 100) / 100) + '%', true)
+    + kv('実質利回り（空室・経費を反映）', '約' + (Math.round(real * 100) / 100) + '%', true)
+    + kv('年間家賃収入（空室率を反映）', '約' + man(effective / 10000) + '万円')
+    + kv('年間諸経費', '約' + man(expense / 10000) + '万円')
+    + kv('年間キャッシュフロー（ローン返済後）', '約' + man(cfY / 10000) + '万円')
+    + kv('月平均キャッシュフロー', '約' + yen(cfM) + '円')
+    + kv('借入額／自己資金（物件価格のみ）', '約' + man(L / 10000) + '万円／約' + man(own / 10000) + '万円');
+  if (own > 0) html += kv('自己資金に対する年間キャッシュフローの割合', '約' + (Math.round(cfY / own * 1000) / 10) + '%');
+  html += '<p class="tool-note">利回りは価格に対する収入の割合を示す計算値で、収益を保証するものではありません。空室・経費・金利の置き方で結果は大きく変わります。</p></div>';
+  setHTML('es-result', html);
+}
+</script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>

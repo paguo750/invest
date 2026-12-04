@@ -30,6 +30,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tools/portfolio.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tools/loan.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tools/estate.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tools/dividend.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tools/buy-vs-rent.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tools/spreadsheet.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/search.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.5</priority>

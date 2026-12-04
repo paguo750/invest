@@ -3,16 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>資産管理ツール｜投資のしっぽ</title>
-<meta name="description" content="資産の全体像を一目で把握するための、Google Sheets版の資産管理スプレッドシートの紹介ページ。ダッシュボード、階層カテゴリ、履歴グラフ、不動産の評価レンジなどの機能を紹介します。現在は準備中です。">
+<title>計算ツール｜投資のしっぽ</title>
+<meta name="description" content="資産形成・住宅ローン・不動産投資・配当金などの試算に使う計算ツール集。一般的な計算式によるシミュレーションで、入力した数値は外部に送信されません。">
 <link rel="canonical" href="https://invest.pug-o.jp/tools/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="投資のしっぽ">
-<meta property="og:title" content="資産管理ツール｜投資のしっぽ">
-<meta property="og:description" content="資産の全体像を一目で把握するための、Google Sheets版の資産管理スプレッドシートの紹介ページ。ダッシュボード、階層カテゴリ、履歴グラフ、不動産の評価レンジなどの機能を紹介します。現在は準備中です。">
+<meta property="og:title" content="計算ツール｜投資のしっぽ">
+<meta property="og:description" content="資産形成・住宅ローン・不動産投資・配当金などの試算に使う計算ツール集。一般的な計算式によるシミュレーションで、入力した数値は外部に送信されません。">
 <meta property="og:url" content="https://invest.pug-o.jp/tools/">
 <meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
 <link rel="stylesheet" href="/style.css">
 <!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
 <link rel="icon" type="image/png" href="/images/favicon.png">
@@ -26,6 +28,59 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
+<style>
+.tool-box { border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 18px 20px 8px; margin: 20px 0; }
+.tool-box h2 { margin-top: 4px; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px 18px; }
+.tool-field label { display: block; font-size: 0.88rem; font-weight: 700; color: #4a3220; margin-bottom: 4px; }
+.tool-field .unit-note { font-size: 0.78rem; font-weight: 400; color: #77694f; }
+.tool-field input, .tool-field select { width: 100%; box-sizing: border-box; font-size: 1rem; padding: 9px 10px; border: 1px solid #c9b992; border-radius: 6px; background: #ffffff; color: #262019; }
+.tool-btn { display: inline-block; margin: 14px 0 10px; padding: 11px 34px; font-size: 1rem; font-weight: 700; border: none; border-radius: 999px; background: #4a3220; color: #f7efdc; cursor: pointer; }
+.tool-btn:hover { background: #2a1a10; }
+.tool-result { border: 1px solid var(--line); border-radius: 8px; background: #f4ecd9; color: #262019; padding: 16px 20px 10px; margin: 18px 0; }
+.tool-result h2 { margin-top: 2px; }
+.tool-kv { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0; border-bottom: 1px dashed #d9cbae; }
+.tool-kv:last-child { border-bottom: none; }
+.tool-kv .k { color: #5a4632; }
+.tool-kv .v { font-weight: 700; text-align: right; white-space: nowrap; }
+.tool-big { font-size: 1.35rem; }
+table.tool-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 10px 0 16px; }
+table.tool-table th, table.tool-table td { border: 1px solid #d9cbae; padding: 6px 9px; text-align: right; }
+table.tool-table th { background: #ece1cb; color: #2a1a10; text-align: center; }
+table.tool-table td:first-child, table.tool-table th:first-child { text-align: left; }
+.tool-scroll { overflow-x: auto; }
+.tool-note { font-size: 0.85rem; color: #5a4632; }
+.tool-radio { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.tool-radio label { border: 1px solid #c9b992; border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; background: #ffffff; color: #262019; cursor: pointer; }
+.tool-radio input { margin-right: 5px; }
+.alloc-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; margin: 8px 0 4px; border: 1px solid #c9b992; }
+.alloc-bar span { display: block; height: 100%; }
+.alloc-legend { font-size: 0.85rem; margin: 6px 0 12px; }
+.alloc-legend span { display: inline-block; margin-right: 12px; }
+.alloc-dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; }
+.tool-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0; }
+.tool-card { display: block; border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 16px 18px; text-decoration: none; }
+.tool-card:hover { border-color: #a9713f; }
+.tool-card .t { display: block; font-weight: 700; font-size: 1.05rem; color: #2a1a10; margin-bottom: 6px; }
+.tool-card .d { display: block; font-size: 0.88rem; color: #5a4632; line-height: 1.7; }
+@media (prefers-color-scheme: dark) {
+  .tool-box { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-field label { color: #e8d9b8; }
+  .tool-field .unit-note { color: #b8a888; }
+  .tool-field input, .tool-field select { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-btn { background: #a9713f; color: #ffffff; }
+  .tool-result { background: #33291d; color: #f0e7d3; border-color: #5a4632; }
+  .tool-kv { border-bottom-color: #5a4632; }
+  .tool-kv .k { color: #cdb28a; }
+  table.tool-table th, table.tool-table td { border-color: #5a4632; }
+  table.tool-table th { background: #2a1a10; color: #f0e7d3; }
+  .tool-note { color: #cdb28a; }
+  .tool-radio label { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card .t { color: #f7efdc; }
+  .tool-card .d { color: #cdb28a; }
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -45,93 +100,51 @@
 </header>
 <main>
 <div class="wrap">
+<nav class="crumbs"><a href="/">トップ</a> ＞ 計算ツール</nav>
 
-<section class="hub-head">
-  <p class="hub-eyebrow">資産管理ツール</p>
-  <h1>資産管理スプレッドシート（Google Sheets版）</h1>
-  <p class="lead">銀行・証券・不動産など、散らかった資産の全体像を「一目で」把握するための資産管理スプレッドシートです。</p>
-  <p><span class="coming-soon">準備中／近日公開</span></p>
-  <p>現在は紹介のみを行っており、販売は開始していません。価格・販売方法・開始時期は未定です。開始する場合は、このページでお知らせします。</p>
+<h1>計算ツール</h1>
+<p class="lead">資産形成・住宅ローン・不動産投資・配当金など、金額の試算に使う計算ツール集です。入力した数値をもとに一般的な計算式で試算するシミュレーションで、特定の商品・銘柄の推奨や投資助言を行うものではありません。入力した数値はブラウザの中だけで処理され、外部に送信されることはありません。</p>
+
+<div class="tool-cards">
+  <a class="tool-card" href="/tools/portfolio.html"><span class="t">資産形成シミュレーター</span><span class="d">目標額・現在の資産・毎月の積立額・期間から、必要な想定リターンと資産クラス単位のモデル配分例、将来資産の推移を試算します。</span></a>
+  <a class="tool-card" href="/tools/loan.html"><span class="t">住宅ローンシミュレーター</span><span class="d">借入額・金利・返済年数・ボーナス返済から、元利均等返済の月々返済額・総返済額・利息総額を試算します。</span></a>
+  <a class="tool-card" href="/tools/estate.html"><span class="t">不動産投資 収支計算</span><span class="d">物件価格・想定家賃・諸経費率・空室率・ローン条件から、表面利回り・実質利回りとキャッシュフローを試算します。</span></a>
+  <a class="tool-card" href="/tools/dividend.html"><span class="t">配当金計算</span><span class="d">投資額と配当利回り、または株価・株数・1株配当から、年間・月平均の配当額（税引前・税引後の目安）を試算します。</span></a>
+  <a class="tool-card" href="/tools/buy-vs-rent.html"><span class="t">住宅購入・賃貸比較</span><span class="d">同じ期間に住む場合の総コストを、購入した場合と賃貸し続けた場合で試算して比べます。</span></a>
+</div>
+
+<section>
+<h2>資産管理スプレッドシートについて</h2>
+<p>資産の残高と配分を定期的に確認するための、Google Sheets版の資産管理スプレッドシートを準備しています。総資産・負債・純資産と資産の内訳を表示するダッシュボード、自由にリネームできる階層カテゴリ、記録した時点ごとの総資産の推移グラフなどの機能を予定しています。販売開始の時期・価格は未定で、決まり次第このページでお知らせします。</p>
 </section>
 
 <section>
-  <h2>このツールの考え方</h2>
-  <p>資産管理で面倒なのは、口座や資産の種類が増えるほど「今、自分は全部でいくら持っているのか」が分からなくなることです。このスプレッドシートは、資産の全体像を1つのダッシュボードに集約し、入力の手間をできるだけ減らすことを目的に作っています。</p>
-  <p>家計簿のように日々の支出を記録する道具ではなく、資産の残高と配分を定期的に確認するための道具です。</p>
+<h2>ツールの使い方</h2>
+<ul>
+<li>各ツールの前提（仮定）は、それぞれのページに明記しています。金利や利回りなどの仮定の置き方で結果は変わります。</li>
+<li>指標の見方が分からないときは、<a href="/learn/">しくみ解説</a>に計算式や考え方をまとめたページがあります。</li>
+<li>試算結果は計算例であり、将来の成果を保証したり予想したりするものではありません。</li>
+</ul>
 </section>
 
-<section>
-  <h2>機能紹介</h2>
-  <div class="field-list">
-    <div class="field-item">
-      <h3>ダッシュボード</h3>
-      <p>総資産・負債・純資産と、資産の内訳が一目で分かる画面を中心に置いています。開いてすぐ全体像がつかめる構成です。</p>
-    </div>
-    <div class="field-item">
-      <h3>階層カテゴリ（自由にリネーム可）</h3>
-      <p>資産の分類は階層構造になっており、カテゴリ名は自分の使い方に合わせて自由に変えられます。現金・預金、株式、投資信託、不動産など、持ち方に合わせた整理ができます。</p>
-    </div>
-    <div class="field-item">
-      <h3>入力は「変わった金額だけ」</h3>
-      <p>毎回すべてを入力し直す必要はありません。前回から金額が変わった項目だけを直す運用を前提にしており、更新の手間を減らしています。</p>
-    </div>
-    <div class="field-item">
-      <h3>履歴グラフ（折れ線）</h3>
-      <p>記録した時点ごとの総資産の推移を、折れ線グラフで確認できます。増減の流れを眺めることで、資産の変化を把握しやすくしています。</p>
-    </div>
-    <div class="field-item">
-      <h3>不動産の評価（3手法のレンジと中央値）</h3>
-      <p>不動産は1つの価格に決め打ちせず、3つの評価手法による価格の幅（レンジ）を出し、その中央値を採用値として資産に組み入れる考え方を採っています。</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>画面イメージ</h2>
-  <div class="screen-placeholder">画面イメージは準備中です（サンプルデータで作成した画面を掲載予定）</div>
-  <p class="muted">掲載する画面は、すべてサンプルデータで作成したものを使用します。実在の個人の資産データを使うことはありません。</p>
-</section>
-
-<section>
-  <h2>使い方の流れ（予定）</h2>
-  <ol class="steps">
-    <li><strong>購入する。</strong>販売開始後、販売プラットフォームから購入します（販売方法は未定）。</li>
-    <li><strong>自分のコピーを作る。</strong>Google Sheets上で、配布されたシートのコピーを自分のGoogleドライブに作成します。</li>
-    <li><strong>カテゴリと金額を入れる。</strong>カテゴリ名を自分の資産に合わせて整え、各資産の金額を入力します。</li>
-    <li><strong>定期的に更新する。</strong>月1回など、決めたタイミングで変わった金額だけを更新し、推移を確認します。</li>
-  </ol>
-</section>
-<div class="ad-slot" aria-hidden="true"></div>
-<section>
-  <h2>動作環境</h2>
-  <ul>
-    <li>Google アカウントと Google Sheets が利用できること（パソコンのブラウザでの利用を想定しています）</li>
-    <li>Excel版の提供は予定していません（Google Sheets版のみです）</li>
-  </ul>
-</section>
-
-<section>
-  <h2>サポート範囲</h2>
-  <p>使い方の案内は、このページと「よくある質問」で完結させる形を予定しています。個別の資産相談・投資相談には応じられません（当サイトは投資助言を行うものではありません）。</p>
-</section>
-
-<section>
-  <h2>よくある質問</h2>
-  <h3>いつから買えますか？</h3>
-  <p>販売開始の時期は未定です。決まり次第、このページでお知らせします。</p>
-  <h3>価格はいくらですか？</h3>
-  <p>価格は未定です。販売開始時にこのページへ掲載します。</p>
-  <h3>入力した資産データが外部に送られることはありますか？</h3>
-  <p>シートはご自身のGoogleドライブ上のコピーとして使う形式です。運営者が利用者のデータを収集することはありません。</p>
-  <h3>特定商取引法に基づく表記はありますか？</h3>
-  <p>販売開始時に、販売プラットフォームの仕組みに沿って設置します。</p>
-</section>
-
+<div class="disclaimer">
+<h2>このツールについて</h2>
+<p>このページは、入力した数値をもとに一般的な計算式で試算するシミュレーションです。特定の金融商品・銘柄の推奨や、投資助言を行うものではありません。試算結果は仮定に基づく計算例であり、将来の成果を保証したり予想したりするものではありません。実際の金利・税金・手数料・価格は、金融機関や物件、時期によって異なります。入力した数値はブラウザの中だけで処理され、外部に送信されることはありません。</p>
+</div>
 </div>
 </main>
+<script>
+function num(id) { var v = parseFloat(document.getElementById(id).value); return isNaN(v) ? 0 : v; }
+function yen(v) { return Math.round(v).toLocaleString('ja-JP'); }
+function man(v) { return (Math.round(v * 10) / 10).toLocaleString('ja-JP'); }
+function setHTML(id, html) { document.getElementById(id).innerHTML = html; }
+function kv(k, v, big) { return '<div class="tool-kv"><span class="k">' + k + '</span><span class="v' + (big ? ' tool-big' : '') + '">' + v + '</span></div>'; }
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
       <a href="/about/">このサイトについて</a>
       <a href="/privacy/">プライバシーポリシー</a>
       <a href="/contact/">お問い合わせ</a>

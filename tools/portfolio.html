@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>資産形成シミュレーター｜投資のしっぽ</title>
+<meta name="description" content="目標額・現在の資産・毎月の積立額・期間から、必要な想定リターンと資産クラス単位の一般的なモデル配分例、将来資産の推移を試算するシミュレーション。">
+<link rel="canonical" href="https://invest.pug-o.jp/tools/portfolio.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="資産形成シミュレーター｜投資のしっぽ">
+<meta property="og:description" content="目標額・現在の資産・毎月の積立額・期間から、必要な想定リターンと資産クラス単位の一般的なモデル配分例、将来資産の推移を試算するシミュレーション。">
+<meta property="og:url" content="https://invest.pug-o.jp/tools/portfolio.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<style>
+.tool-box { border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 18px 20px 8px; margin: 20px 0; }
+.tool-box h2 { margin-top: 4px; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px 18px; }
+.tool-field label { display: block; font-size: 0.88rem; font-weight: 700; color: #4a3220; margin-bottom: 4px; }
+.tool-field .unit-note { font-size: 0.78rem; font-weight: 400; color: #77694f; }
+.tool-field input, .tool-field select { width: 100%; box-sizing: border-box; font-size: 1rem; padding: 9px 10px; border: 1px solid #c9b992; border-radius: 6px; background: #ffffff; color: #262019; }
+.tool-btn { display: inline-block; margin: 14px 0 10px; padding: 11px 34px; font-size: 1rem; font-weight: 700; border: none; border-radius: 999px; background: #4a3220; color: #f7efdc; cursor: pointer; }
+.tool-btn:hover { background: #2a1a10; }
+.tool-result { border: 1px solid var(--line); border-radius: 8px; background: #f4ecd9; color: #262019; padding: 16px 20px 10px; margin: 18px 0; }
+.tool-result h2 { margin-top: 2px; }
+.tool-kv { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0; border-bottom: 1px dashed #d9cbae; }
+.tool-kv:last-child { border-bottom: none; }
+.tool-kv .k { color: #5a4632; }
+.tool-kv .v { font-weight: 700; text-align: right; white-space: nowrap; }
+.tool-big { font-size: 1.35rem; }
+table.tool-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 10px 0 16px; }
+table.tool-table th, table.tool-table td { border: 1px solid #d9cbae; padding: 6px 9px; text-align: right; }
+table.tool-table th { background: #ece1cb; color: #2a1a10; text-align: center; }
+table.tool-table td:first-child, table.tool-table th:first-child { text-align: left; }
+.tool-scroll { overflow-x: auto; }
+.tool-note { font-size: 0.85rem; color: #5a4632; }
+.tool-radio { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.tool-radio label { border: 1px solid #c9b992; border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; background: #ffffff; color: #262019; cursor: pointer; }
+.tool-radio input { margin-right: 5px; }
+.alloc-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; margin: 8px 0 4px; border: 1px solid #c9b992; }
+.alloc-bar span { display: block; height: 100%; }
+.alloc-legend { font-size: 0.85rem; margin: 6px 0 12px; }
+.alloc-legend span { display: inline-block; margin-right: 12px; }
+.alloc-dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; }
+.tool-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0; }
+.tool-card { display: block; border: 1px solid var(--line); border-radius: 8px; background: #fffdf7; color: #262019; padding: 16px 18px; text-decoration: none; }
+.tool-card:hover { border-color: #a9713f; }
+.tool-card .t { display: block; font-weight: 700; font-size: 1.05rem; color: #2a1a10; margin-bottom: 6px; }
+.tool-card .d { display: block; font-size: 0.88rem; color: #5a4632; line-height: 1.7; }
+@media (prefers-color-scheme: dark) {
+  .tool-box { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-field label { color: #e8d9b8; }
+  .tool-field .unit-note { color: #b8a888; }
+  .tool-field input, .tool-field select { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-btn { background: #a9713f; color: #ffffff; }
+  .tool-result { background: #33291d; color: #f0e7d3; border-color: #5a4632; }
+  .tool-kv { border-bottom-color: #5a4632; }
+  .tool-kv .k { color: #cdb28a; }
+  table.tool-table th, table.tool-table td { border-color: #5a4632; }
+  table.tool-table th { background: #2a1a10; color: #f0e7d3; }
+  .tool-note { color: #cdb28a; }
+  .tool-radio label { background: #1d1712; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card { background: #2e2620; color: #f0e7d3; border-color: #5a4632; }
+  .tool-card .t { color: #f7efdc; }
+  .tool-card .d { color: #cdb28a; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp</small></span>
+      <img class="header-paguo" src="/images/paguo-slide.png" alt="" width="48" height="48">
+    </a>
+    <nav class="site-nav">
+      <a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<nav class="crumbs"><a href="/">トップ</a> ＞ <a href="/tools/">計算ツール</a> ＞ 資産形成シミュレーター</nav>
+
+<h1>資産形成シミュレーター</h1>
+<p class="lead">目標額・現在の資産・毎月の積立額・期間を入力すると、目標に届くために必要な想定リターン（年率）と、リスクタイプごとの資産クラス単位の一般的なモデル配分例、将来資産の推移を試算します。配分例は資産クラス単位の一般論としての例示で、特定の商品・銘柄を示すものではありません。</p>
+
+<div class="tool-box">
+<h2>入力</h2>
+<div class="tool-grid">
+  <div class="tool-field"><label for="pf-target">目標額 <span class="unit-note">（万円）</span></label><input type="number" id="pf-target" value="3000" min="0" step="100"></div>
+  <div class="tool-field"><label for="pf-current">現在の資産 <span class="unit-note">（万円）</span></label><input type="number" id="pf-current" value="300" min="0" step="10"></div>
+  <div class="tool-field"><label for="pf-monthly">毎月の積立額 <span class="unit-note">（万円）</span></label><input type="number" id="pf-monthly" value="5" min="0" step="0.5"></div>
+  <div class="tool-field"><label for="pf-years">期間 <span class="unit-note">（年）</span></label><input type="number" id="pf-years" value="20" min="1" max="50" step="1"></div>
+  <div class="tool-field"><label for="pf-risk">リスクタイプ</label>
+  <select id="pf-risk">
+    <option value="stable">安定</option>
+    <option value="semi_stable">やや安定</option>
+    <option value="balance" selected>バランス</option>
+    <option value="semi_active">やや積極</option>
+    <option value="active">積極</option>
+  </select></div>
+</div>
+<button class="tool-btn" type="button" onclick="calcPortfolio()">試算する</button>
+<div id="pf-result"></div>
+</div>
+
+<section>
+<h2>計算の前提（仮定）</h2>
+<ul>
+<li>積立は毎月末に行い、運用益は月次で複利計算するものとして試算しています。</li>
+<li>モデル配分例の「想定リターン」は、計算のために置いた仮定の年率です（安定2.0%／やや安定3.0%／バランス4.0%／やや積極5.0%／積極6.0%）。過去の実績値でも、将来の予想でもありません。</li>
+<li>税金・手数料・インフレ（物価変動）は考慮していません。実際にはこれらによって手取りの成果は変わります。</li>
+<li>一般に、株式の比率が高い配分ほど値動き（リスク）が大きく、債券・現金の比率が高い配分ほど値動きは小さくなる性質があるとされます。想定リターンの大きさと値動きの大きさは、表裏の関係にあります。</li>
+</ul>
+</section>
+<section><h2>関連するしくみ解説</h2><ul><li><a href="/learn/fukuri-shikumi.html">複利のしくみ｜利息にも利息がつく計算と、単利との違い</a></li><li><a href="/learn/bunsan-shikumi.html">分散投資と資産配分のしくみ</a></li><li><a href="/learn/dollar-cost-shikumi.html">ドルコスト平均法のしくみ</a></li></ul></section><section><h2>ほかの計算ツール</h2><ul><li><a href="/tools/loan.html">住宅ローンシミュレーター</a></li><li><a href="/tools/estate.html">不動産投資 収支計算</a></li><li><a href="/tools/dividend.html">配当金計算</a></li><li><a href="/tools/buy-vs-rent.html">住宅購入・賃貸比較</a></li></ul><p><a href="/tools/">計算ツールの一覧へ</a></p></section>
+<div class="disclaimer">
+<h2>このツールについて</h2>
+<p>このページは、入力した数値をもとに一般的な計算式で試算するシミュレーションです。特定の金融商品・銘柄の推奨や、投資助言を行うものではありません。試算結果は仮定に基づく計算例であり、将来の成果を保証したり予想したりするものではありません。実際の金利・税金・手数料・価格は、金融機関や物件、時期によって異なります。入力した数値はブラウザの中だけで処理され、外部に送信されることはありません。</p>
+</div>
+</div>
+</main>
+<script>
+function num(id) { var v = parseFloat(document.getElementById(id).value); return isNaN(v) ? 0 : v; }
+function yen(v) { return Math.round(v).toLocaleString('ja-JP'); }
+function man(v) { return (Math.round(v * 10) / 10).toLocaleString('ja-JP'); }
+function setHTML(id, html) { document.getElementById(id).innerHTML = html; }
+function kv(k, v, big) { return '<div class="tool-kv"><span class="k">' + k + '</span><span class="v' + (big ? ' tool-big' : '') + '">' + v + '</span></div>'; }
+</script>
+<script>
+var PF_MODELS = {
+  stable:      { label: '安定',     ret: 2.0, alloc: [['国内債券', 40], ['先進国債券', 20], ['国内株式', 10], ['先進国株式', 10], ['現金・預金', 20]] },
+  semi_stable: { label: 'やや安定', ret: 3.0, alloc: [['国内株式', 15], ['先進国株式', 15], ['REIT', 5], ['国内債券', 35], ['先進国債券', 15], ['現金・預金', 15]] },
+  balance:     { label: 'バランス', ret: 4.0, alloc: [['国内株式', 25], ['先進国株式', 25], ['新興国株式', 5], ['REIT', 5], ['国内債券', 25], ['先進国債券', 10], ['現金・預金', 5]] },
+  semi_active: { label: 'やや積極', ret: 5.0, alloc: [['国内株式', 30], ['先進国株式', 35], ['新興国株式', 10], ['REIT', 5], ['国内債券', 10], ['先進国債券', 5], ['現金・預金', 5]] },
+  active:      { label: '積極',     ret: 6.0, alloc: [['国内株式', 35], ['先進国株式', 40], ['新興国株式', 15], ['REIT', 5], ['現金・預金', 5]] }
+};
+var PF_COLORS = ['#4a3220', '#a9713f', '#c9a86a', '#77694f', '#8a9a5b', '#5b7a8a', '#b0563a', '#8d8578'];
+function pfFV(P, M, i, n) {
+  if (Math.abs(i) < 1e-12) return P + M * n;
+  var f = Math.pow(1 + i, n);
+  return P * f + M * (f - 1) / i;
+}
+function calcPortfolio() {
+  var target = num('pf-target') * 10000, P = num('pf-current') * 10000,
+      M = num('pf-monthly') * 10000, years = Math.max(1, Math.round(num('pf-years'))),
+      n = years * 12, model = PF_MODELS[document.getElementById('pf-risk').value];
+  // 必要想定リターン（月利を二分探索し年率換算）
+  var needText;
+  if (pfFV(P, M, 0, n) >= target) {
+    needText = '年率0%（積立と現在の資産だけで目標に届く計算です）';
+  } else if (pfFV(P, M, 0.02, n) < target) {
+    needText = '年率約27%の想定でも届かない計算です（目標額・期間・積立額の見直しが要る水準です）';
+  } else {
+    var lo = 0, hi = 0.02;
+    for (var k = 0; k < 60; k++) { var mid = (lo + hi) / 2; if (pfFV(P, M, mid, n) < target) lo = mid; else hi = mid; }
+    needText = '年率 約' + (Math.round(((lo + hi) / 2) * 12 * 1000) / 10).toLocaleString('ja-JP') + '%';
+  }
+  // 選んだモデル配分例での推移
+  var i = model.ret / 100 / 12, rows = '', pts = [], maxV = target;
+  for (var y = 1; y <= years; y++) {
+    var bal = pfFV(P, M, i, y * 12), principal = P + M * y * 12;
+    if (bal > maxV) maxV = bal;
+    rows += '<tr><td>' + y + '年後</td><td>' + man(bal / 10000) + '</td><td>' + man(principal / 10000) + '</td><td>' + man((bal - principal) / 10000) + '</td></tr>';
+    pts.push([y, bal]);
+  }
+  var finalBal = pfFV(P, M, i, n);
+  var W = 640, H = 190, pad = 8, sx = (W - pad * 2) / years, sy = (H - pad * 2) / maxV;
+  var line = pts.map(function (p) { return (pad + p[0] * sx).toFixed(1) + ',' + (H - pad - p[1] * sy).toFixed(1); }).join(' ');
+  var ty = (H - pad - target * sy).toFixed(1);
+  var chart = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="将来資産の推移グラフ">'
+    + '<line x1="' + pad + '" y1="' + ty + '" x2="' + (W - pad) + '" y2="' + ty + '" stroke="#b0563a" stroke-width="1.5" stroke-dasharray="5 4"></line>'
+    + '<polyline points="' + line + '" fill="none" stroke="#4a3220" stroke-width="2.5"></polyline></svg>'
+    + '<p class="tool-note">実線＝試算した資産残高の推移、破線＝目標額。一定の想定リターンで計算した滑らかな伸びであり、実際の値動きは上下しながら推移します。</p>';
+  var bar = '', legend = '';
+  model.alloc.forEach(function (a, idx) {
+    var c = PF_COLORS[idx % PF_COLORS.length];
+    bar += '<span style="width:' + a[1] + '%;background:' + c + '"></span>';
+    legend += '<span><span class="alloc-dot" style="background:' + c + '"></span>' + a[0] + ' ' + a[1] + '%</span>';
+  });
+  var reach = finalBal >= target
+    ? '目標額に届く計算です（超過分 約' + man((finalBal - target) / 10000) + '万円）'
+    : '目標額には約' + man((target - finalBal) / 10000) + '万円届かない計算です';
+  setHTML('pf-result',
+    '<div class="tool-result"><h2>試算結果</h2>'
+    + kv('目標に必要な想定リターン', needText, true)
+    + kv('モデル配分例（' + model.label + '）の想定リターン', '年率 ' + model.ret + '%（仮定）')
+    + kv(years + '年後の資産（モデル配分例の想定で計算）', '約' + man(finalBal / 10000) + '万円')
+    + kv('目標との関係', reach)
+    + '<h3>モデル配分例：' + model.label + '（資産クラス単位の一般的な例）</h3>'
+    + '<div class="alloc-bar">' + bar + '</div><div class="alloc-legend">' + legend + '</div>'
+    + chart
+    + '<div class="tool-scroll"><table class="tool-table"><tr><th>時点</th><th>資産残高（万円）</th><th>元本の累計（万円）</th><th>運用益（万円）</th></tr>' + rows + '</table></div>'
+    + '<p class="tool-note">配分例は資産クラス単位の一般的な例示です。特定の商品・銘柄を示すものではなく、この配分を勧めるものでもありません。</p></div>');
+}
+</script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" width="104" height="104" loading="lazy">
+</footer>
+</body>
+</html>
