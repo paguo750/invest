@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:38:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:20:00 +0900</lastBuildDate>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
       <link>https://invest.pug-o.jp/news/us-nov-jobs-report-preview-dec4.html</link>
@@ -91,6 +91,20 @@
       <description>片山さつき財務相は3日夜、ベッセント米財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致した。会談は日本時間23時ごろから約25分間行われた。片山氏は会談後の取材で、急激で一方的な円安の進行には「果断な措置を取る」と述べた。ドル円は2日の海外市場で一時161円47銭まで上昇し、約4カ月ぶりのドル高・円安水準を付けていた。</description>
     </item>
     <item>
+      <title>ビットコインは23時現在5万2100ドル台　日中安値5万100ドルから持ち直す</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-2310-52100-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-2310-52100-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 23:00:00 +0900</pubDate>
+      <description>日本時間23時10分時点でビットコインは5万2114ドル前後で推移している。19時時点の5万423ドル前後からは1700ドル近く値を戻し、この日の安値5万100ドルからの反発が続いている。CoinDeskは、ビットコインが平均取得価格の目安とされる5万2900ドルを下回ったと伝えている。今週のビットコインは9週連続の週間下落となる見通しだと、同メディアは報じている。</description>
+    </item>
+    <item>
+      <title>米11月雇用統計は就業者数6000人減　市場予想の9万人増を下回り、失業率は4.0％へ</title>
+      <link>https://invest.pug-o.jp/news/us-nov-jobs-6000-decrease-dec4.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-nov-jobs-6000-decrease-dec4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 23:00:00 +0900</pubDate>
+      <description>米労働省が4日に発表した11月の雇用統計では、非農業部門の就業者数が前月比で6000人減となった。市場では9万人程度の増加が見込まれており、結果は予想を大きく下回った。一方で失業率は4.0％と、10月の4.1％から0.1ポイント低下した。平均時給は前月比0.2％の上昇で、前年比では3.0％の伸びとなった。</description>
+    </item>
+    <item>
       <title>ドル円は午後に160円71銭まで反落　日経平均の大幅安で円買い、午前は161円13銭まで上昇</title>
       <link>https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</link>
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1310-51800-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 13:00:00 +0900</pubDate>
       <description>ビットコインは4日午後、5万1800ドル台で推移している。ロイターによると、アジア時間の取引で3.5％安の5万1835ドルまで下げ、前日の9％近い急落に続いて2年ぶりの安値を更新した。下落のきっかけは、米国家安全保障局などが暗号技術の強化を求めたことを受けて広がった暗号資産の安全性への不安で、3日には一時5万800ドル台まで下げ、2024年8月以来の安値をつけていた。</description>
-    </item>
-    <item>
-      <title>日経平均は後場に下げ幅1100円超　オープンAIの売上高報道でリスク回避、6万400円台へ</title>
-      <link>https://invest.pug-o.jp/news/nikkei-afternoon-plunge-openai-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-plunge-openai-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 +0900</pubDate>
-      <description>4日午後の東京株式市場で日経平均株価は下げ幅を広げ、12時40分現在で前日比1175円92銭安の6万433円98銭まで下落した。米ウォール・ストリート・ジャーナル電子版が、オープンAIの10〜12月期の売上高が社内で設定していた目標の達成に遅れていると報じたことがきっかけで、ランチタイムの日経平均先物に売りが広がった。午前終値は352円45銭安の6万1257円45銭だったが、後場寄り付きから下げ足</description>
-    </item>
-    <item>
-      <title>ビットコインは12時現在5万2500ドル前後　朝の反発から値を消し再び下落</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-midday-52500-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-midday-52500-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
-      <description>ビットコインは4日正午過ぎに5万2500ドル前後で推移している。朝方は5万3600ドル台まで戻していたが、その後の売りで5万2000ドル台半ばへ押し戻された。3日には一時5万800ドル台まで下げ、2024年8月以来の安値をつけていた。きっかけは米政府機関などによる耐量子暗号への移行要請を受けて広がった暗号資産の安全性への不安で、今夜22時30分には米11月雇用統計の発表も控えている。</description>
     </item>
   </channel>
 </rss>
