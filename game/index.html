@@ -347,13 +347,13 @@ function crisisFactor(st) { if (!st.married) return 1; const p = partnerById(st.
 function happyTier(st) { const h = st.happiness; if (h >= 300) return 3; if (h >= 150) return 2; if (h >= 70) return 1; return 0;}
 function applyDebtInterest(st) { const i = Math.round(st.debt * 0.08); st.debt += i; return i;} // 借金利息 年8%（ゲーム内の概算）
 function debtCap(st) { return Math.max(300, Math.round(st.lastIncome || 0));} // 借入上限の目安＝年収1倍（任意借入のみ。必須出費の借金は上限を超えても発生する）
-const HOUSE_PRICE = 3500, HOUSE_DOWN = 500, HOUSE_LOAN = 3000, HOUSE_RATE = 0.015, HOUSE_YEARS = 35; // 住宅・ローン（ゲーム内の概算）
+const HOUSE_PRICE = 3500, HOUSE_DOWN = 500, HOUSE_LOAN = 3000, HOUSE_RATE = 0.015, HOUSE_YEARS = 35; // HOUSE_PRICE/HOUSE_LOAN は旧セーブ（〜v4初期の住宅）の移行用フォールバック値。現行の物件価格は HOUSE_TYPES が正本（2026-12-06改定：1億/7,000万/5,000万）
 function annuityPayment(principal, rate, years) { return Math.round(principal * rate / (1 - Math.pow(1 + rate, -years)));} // 元利均等の年返済額
 // 住宅パターン（v4：3タイプから選ぶ。従来の家＝郊外の一戸建て。違いは価格・返済・幸福度・評価額の動きの幅だけで「正解」は作らない）
 const HOUSE_TYPES = [
-{ id: 'urban', name: '都心のマンション', price: 4800, down: 800, loan: 4000, happy: 14, bonus: 3, vol: 1.5, volNote: '評価額の動きは大きめ'},
-{ id: 'suburb', name: '郊外の一戸建て', price: 3500, down: 500, loan: 3000, happy: 10, bonus: 2, vol: 1.0, volNote: '評価額の動きはふつう'},
-{ id: 'rural', name: '地方の家', price: 2200, down: 200, loan: 2000, happy: 7, bonus: 1, vol: 0.6, volNote: '評価額の動きは小さめ'}
+{ id: 'urban', name: '都心のマンション', price: 10000, down: 2000, loan: 8000, happy: 16, bonus: 3, vol: 1.5, volNote: '評価額の動きは大きめ'},
+{ id: 'suburb', name: '郊外の一戸建て', price: 7000, down: 1500, loan: 5500, happy: 12, bonus: 2, vol: 1.0, volNote: '評価額の動きはふつう'},
+{ id: 'rural', name: '地方の家', price: 5000, down: 1000, loan: 4000, happy: 8, bonus: 1, vol: 0.6, volNote: '評価額の動きは小さめ'}
 ];
 function houseTypeById(id) { return HOUSE_TYPES.find(t => t.id === id) || HOUSE_TYPES[1]; }
 function houseTypeOf(st) { return houseTypeById(st.houseType || 'suburb'); }
