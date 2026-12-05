@@ -34,6 +34,10 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/game/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tools/loan.html</loc>
     <priority>0.8</priority>
   </url>
