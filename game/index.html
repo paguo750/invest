@@ -211,7 +211,9 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
     <div id="graphGoalWrap" style="display:none"><h3>資産の推移</h3><svg class="graph" id="graphGoal" viewBox="0 0 600 190" preserveAspectRatio="none" style="height:190px"></svg></div>
     <h3>結果をシェアする</h3>
     <textarea id="shareText" readonly></textarea>
-    <button id="copyShareBtn">📋 シェア文をコピー</button> <span id="copyMsg" class="small"></span>
+    <button id="copyShareBtn">📋 シェア文をコピー</button> <span id="copyMsg" class="small"></span><br>
+    <button id="shareImgBtn">📸 結果画像を保存</button>
+    <button id="shareXBtn">𝕏 Xでシェア</button> <span id="shareMsg" class="small"></span>
     <p class="small">シェア文は結果の記録のみで、投資を勧める内容は含みません。</p>
     <p><a href="https://invest.pug-o.jp/tools/portfolio.html" target="_blank" rel="noopener">📊 現実の数字で計算してみる：資産形成シミュレーター（投資のしっぽ）</a><br>
     <span class="small">※ゲームの結果を現実に当てはめるものではありません。計算はゲーム内の概算とは別に、シミュレーター側の条件でどうぞ。</span></p>
@@ -804,12 +806,46 @@ function rankIdx() { return rankIndex(G.housePoints);}
 function gaEvent(name, params) { try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {} }
 function assetBand(n) { if (n < 0) return 'minus'; if (n < 1000) return '0-999'; if (n < 3000) return '1000-2999'; if (n < 5000) return '3000-4999'; if (n < 10000) return '5000-9999'; return '10000+'; }
 function happyBand(h) { if (h < 50) return '0-49'; if (h < 100) return '50-99'; if (h < 150) return '100-149'; if (h < 300) return '150-299'; return '300+'; }
+// ---- GA4 共通ファネル（訪問→開始→5分→セーブ→翌日再訪） ----
+const META_KEY = 'investLifeGameMetaV1'; // 最終プレイ日だけを入れる別キー（セーブ本体の形式には触れない）
+let gameSaveFired = false; // game_save / save_done(auto) はページセッションで1回だけ
+let PLAY5MIN_MS = 5 * 60 * 1000;
+let play5Timer = null;
+function jstTodayStr() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+function loadMeta() { try { const m = JSON.parse(localStorage.getItem(META_KEY) || 'null'); return (m && typeof m === 'object')? m: {};} catch (e) { return {}; } }
+function saveMeta(m) { try { localStorage.setItem(META_KEY, JSON.stringify(m));} catch (e) {} }
+function checkReturnVisit() {
+const meta = loadMeta();
+const today = jstTodayStr();
+const last = meta.lastPlayed;
+const hasProgress = !!(G && ((G.lineage && G.lineage.length > 0) || G.life));
+if (last && last < today && hasProgress) {
+const days = Math.round((Date.parse(today) - Date.parse(last)) / 86400000);
+const band = days <= 1? '1': (days <= 6? '2-6': (days <= 29? '7-29': '30+'));
+gaEvent('return_visit', { days_since_band: band });
+}
+if (last !== today) { meta.lastPlayed = today; saveMeta(meta); }
+}
+// play_5min は「その人生の開始から5分」で人生ごとに1回。人生が始まるたびに張り直す
+function armPlay5min(lifeId) {
+if (play5Timer) { clearTimeout(play5Timer); play5Timer = null; }
+const id = lifeId;
+play5Timer = setTimeout(() => {
+play5Timer = null;
+if (G && G.life && G.life.id === id && !G.life.finished) gaEvent('play_5min', { generation: G.life.gen });
+}, PLAY5MIN_MS);
+}
 function fmt(n) { return Math.round(n).toLocaleString('ja-JP');}
 function $(id) { return document.getElementById(id);}
 
 function saveGame(silent) {
 try {
 localStorage.setItem(SAVE_KEY, JSON.stringify(G));
+if (!gameSaveFired && G && G.life && G.life.age >= 21) {
+gameSaveFired = true;
+gaEvent('game_save', { generation: G.life.gen });
+gaEvent('save_done', { method: 'auto' });
+}
 if (!silent) showSaveMsg('保存しました。', false);
 return true;
 } catch (e) {
@@ -899,6 +935,8 @@ const st = newLife({ gen: G.lineage.length + 1, name, pathId: pathEl.value, star
 st.id = 'gen' + st.gen + '-' + Date.now();
 G.life = st; G.pendingInheritance = 0; G.pendingJikka = false; G.lastLog = [{ type: 'event', text: '' + st.age + '歳、進路「' + pathById(st.pathId).name + '」を選んだ。'}];
 gaEvent('life_start', { generation: st.gen });
+gaEvent('game_start', { generation: st.gen });
+armPlay5min(st.id);
 if (st.gen >= 2) gaEvent('generation_start', { generation: st.gen });
 saveGame(true);
 renderGame();
@@ -1106,9 +1144,83 @@ $('shareText').value = share;
 renderLineage($('lineageGoal'));
 }
 
+// ---- 結果シェア（画像保存・X） ----
+function fitFillText(ctx, text, x, y, maxWidth, baseSize, bold) {
+let size = baseSize;
+ctx.font = (bold? 'bold ': '') + size + 'px sans-serif';
+while (size > 16 && ctx.measureText(text).width > maxWidth) { size -= 2; ctx.font = (bold? 'bold ': '') + size + 'px sans-serif'; }
+ctx.fillText(text, x, y);
+}
+function drawResultImage() {
+const st = G.life, r = G.goalResult;
+if (!st || !r) return;
+const avg = Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1));
+const cv = document.createElement('canvas');
+cv.width = 1200; cv.height = 630;
+const ctx = cv.getContext('2d');
+if (!ctx) return;
+ctx.fillStyle = '#f7f0e3'; ctx.fillRect(0, 0, 1200, 630);
+ctx.strokeStyle = '#b08d57'; ctx.lineWidth = 6; ctx.strokeRect(10, 10, 1180, 610);
+ctx.fillStyle = '#3b2a20'; ctx.fillRect(10, 10, 1180, 104);
+ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.fillStyle = '#f7f0e3';
+fitFillText(ctx, '人生ゲーム', 56, 64, 460, 46, true);
+ctx.fillStyle = '#d9c39a'; ctx.textAlign = 'right';
+fitFillText(ctx, '第' + st.gen + '代 ' + st.name + ' の結果', 1144, 64, 580, 30, false);
+ctx.textAlign = 'left'; ctx.fillStyle = '#7a6440'; ctx.font = '26px sans-serif';
+ctx.fillText('称号', 64, 170);
+ctx.fillStyle = '#3b2a20';
+fitFillText(ctx, '「' + r.title + '」', 64, 232, 1072, 64, true);
+ctx.strokeStyle = '#b08d57'; ctx.lineWidth = 3;
+ctx.beginPath(); ctx.moveTo(64, 286); ctx.lineTo(1136, 286); ctx.stroke();
+[['最終資産（純資産）', fmt(r.net) + '万円'], ['平均幸福度', '' + avg], ['家の格', '「' + RANKS[rankIdx()].name + '」']].forEach((row, i) => {
+const y = 352 + i * 76;
+ctx.fillStyle = '#5d4a33'; ctx.font = '30px sans-serif'; ctx.textAlign = 'left';
+ctx.fillText(row[0], 64, y);
+ctx.fillStyle = '#2e2119'; ctx.textAlign = 'right';
+fitFillText(ctx, row[1], 1136, y, 640, 46, true);
+});
+ctx.textAlign = 'left'; ctx.fillStyle = '#5a4030';
+fitFillText(ctx, 'invest.pug-o.jp/game/', 64, 578, 520, 28, true);
+ctx.textAlign = 'right'; ctx.fillStyle = '#7a6440'; ctx.font = '22px sans-serif';
+ctx.fillText('計算はゲーム内の概算です', 1136, 578);
+gaEvent('result_share', { method: 'image' });
+const done = () => { $('shareMsg').textContent = '結果画像を保存しました。'; };
+try {
+if (cv.toBlob) {
+cv.toBlob(blob => {
+try {
+if (!blob) return;
+const a = document.createElement('a');
+a.href = URL.createObjectURL(blob);
+a.download = 'jinsei-game-result-gen' + st.gen + '.png';
+document.body.appendChild(a); a.click(); a.remove();
+setTimeout(() => { try { URL.revokeObjectURL(a.href); } catch (e) {} }, 4000);
+done();
+} catch (e) {}
+}, 'image/png');
+} else {
+const a = document.createElement('a');
+a.href = cv.toDataURL('image/png');
+a.download = 'jinsei-game-result-gen' + st.gen + '.png';
+document.body.appendChild(a); a.click(); a.remove();
+done();
+}
+} catch (e) { $('shareMsg').textContent = '画像の保存に失敗しました。'; }
+}
+function shareToX() {
+const st = G.life, r = G.goalResult;
+if (!st || !r) return;
+const avg = Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1));
+const text = '【人生ゲーム】第' + st.gen + '代の結果：称号「' + r.title + '」／最終資産' + fmt(r.net) + '万円／平均幸福度' + avg + '／家の格「' + RANKS[rankIdx()].name + '」';
+const intent = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent('https://invest.pug-o.jp/game/');
+gaEvent('result_share', { method: 'x' });
+try { window.open(intent, '_blank', 'noopener'); } catch (e) {}
+}
+
 // ---- 初期化 ----
 function init() {
 G = loadGame() || freshState();
+checkReturnVisit();
 $('startBtn').addEventListener('click', startLife);
 $('advanceBtn').addEventListener('click', advance);
 document.querySelectorAll('.presetBtn').forEach(b => b.addEventListener('click', () => {
@@ -1150,6 +1262,8 @@ G.lastLog = [{ type: 'money', text: '住宅ローンの繰り上げ返済：現�
 saveGame(true); renderGame();
 }));
 $('nextGenBtn').addEventListener('click', () => { G.life = null; saveGame(true); renderStart(); $('nameInput').value = '';});
+$('shareImgBtn').addEventListener('click', drawResultImage);
+$('shareXBtn').addEventListener('click', shareToX);
 $('copyShareBtn').addEventListener('click', async () => {
 const ta = $('shareText'); ta.select();
 try { await navigator.clipboard.writeText(ta.value); $('copyMsg').textContent = 'コピーしました。';}
@@ -1159,7 +1273,9 @@ document.querySelectorAll('.exportBtn').forEach(b => b.addEventListener('click',
 const code = encodeAikotoba();
 document.querySelectorAll('.aikotobaOut').forEach(t => { t.value = code;});
 showSaveMsg('あいことばを発行しました。', false);
+gaEvent('save_done', { method: 'aikotoba' });
 }));
+document.querySelectorAll('.aikotobaOut').forEach(t => t.addEventListener('copy', () => gaEvent('save_done', { method: 'aikotoba' })));
 document.querySelectorAll('.importBtn').forEach(b => b.addEventListener('click', () => {
 const ta = b.closest('.aikotobaBox').querySelector('.aikotobaIn');
 try {
@@ -1172,7 +1288,7 @@ showSaveMsg('あいことばから復元しました。', false);
 }));
 document.querySelectorAll('.resetBtn').forEach(b => b.addEventListener('click', () => {
 if (!confirm('全データ（家系図・家の格を含む）を消して最初からにします。よろしいですか？')) return;
-try { localStorage.removeItem(SAVE_KEY);} catch (e) {}
+try { localStorage.removeItem(SAVE_KEY); localStorage.removeItem(META_KEY);} catch (e) {}
 G = freshState(); renderStart();
 }));
 if (G.life &&!G.life.finished) renderGame();
