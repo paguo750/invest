@@ -3,13 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
 <title>人生ゲーム｜投資のしっぽ</title>
 <style>
 :root{ --brown:#3b2a20; --brown2:#5a4030; --cream:#f7f0e3; --cream2:#efe3cb; --bronze:#b08d57; --ink:#2e2119; --line:#d8c9a8; }
 *{ box-sizing:border-box; }
 body{ margin:0; background:var(--brown); color:var(--ink); font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; }
-.wrap{ max-width:860px; margin:0 auto; padding:54px 12px 12px; }
-.homeBtn{ position:fixed; top:10px; left:10px; z-index:50; display:inline-block; background:#f7f0e3; color:#2e2119; border:1px solid #b08d57; border-radius:999px; padding:7px 14px; font-size:14px; font-weight:bold; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,.35); }
+.wrap{ max-width:860px; margin:0 auto; padding:64px 12px 12px; }
+.homeBtn{ position:fixed; top:10px; left:10px; z-index:50; display:inline-flex; align-items:center; min-height:44px; background:#f7f0e3; color:#2e2119; border:1px solid #b08d57; border-radius:999px; padding:10px 16px; font-size:14px; font-weight:bold; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,.35); }
 header.site{ background:var(--brown); color:var(--cream); padding:10px 4px 2px; }
 header.site h1{ margin:0; font-size:22px; color:var(--cream); }
 header.site .sub{ color:#d9c39a; font-size:12px; }
@@ -18,11 +25,11 @@ header.site .sub{ color:#d9c39a; font-size:12px; }
 .guide{ display:flex; gap:12px; align-items:center; }
 .guide img{ width:84px; height:84px; border-radius:50%; border:3px solid var(--bronze); background:#fff; }
 .small{ font-size:12px; color:#5d4a33; }
-button{ background:var(--brown2); color:var(--cream); border:1px solid var(--bronze); border-radius:8px; padding:10px 14px; font-size:15px; cursor:pointer; }
+button{ background:var(--brown2); color:var(--cream); border:1px solid var(--bronze); border-radius:8px; padding:10px 14px; font-size:15px; cursor:pointer; min-height:44px; }
 button:disabled{ opacity:.45; cursor:not-allowed; }
 button.main{ background:var(--bronze); color:#2e2119; font-weight:bold; width:100%; font-size:17px; padding:13px; }
-input[type=text],textarea{ width:100%; padding:9px; border:1px solid var(--bronze); border-radius:8px; background:#fffdf7; color:var(--ink); font-size:15px; }
-textarea{ min-height:64px; font-size:12px; }
+input[type=text],textarea{ width:100%; padding:9px; border:1px solid var(--bronze); border-radius:8px; background:#fffdf7; color:var(--ink); font-size:16px; }
+textarea{ min-height:64px; font-size:16px; }
 .pathCard{ display:block; background:#fffdf7; color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:10px; margin:8px 0; cursor:pointer; }
 .pathCard.locked{ opacity:.55; cursor:not-allowed; }
 .pathCard .lock{ color:#a33b2e; font-size:12px; }
@@ -47,7 +54,11 @@ textarea{ min-height:64px; font-size:12px; }
 .presetBtn{ flex:1; }
 .presetBtn.active{ background:var(--bronze); color:#2e2119; font-weight:bold; }
 .sliderRow{ display:grid; grid-template-columns:86px 1fr 48px; align-items:center; gap:8px; margin:7px 0; font-size:14px; color:var(--ink); }
-input[type=range]{ width:100%; accent-color:#b08d57; }
+input[type=range]{ width:100%; accent-color:#b08d57; -webkit-appearance:none; appearance:none; height:38px; background:transparent; cursor:pointer; margin:0; }
+input[type=range]::-webkit-slider-runnable-track{ height:8px; border-radius:4px; background:#e5d7ba; border:1px solid var(--line); }
+input[type=range]::-webkit-slider-thumb{ -webkit-appearance:none; appearance:none; width:28px; height:28px; border-radius:50%; background:var(--bronze); border:2px solid var(--brown); margin-top:-11px; box-shadow:0 1px 3px rgba(0,0,0,.3); }
+input[type=range]::-moz-range-track{ height:8px; border-radius:4px; background:#e5d7ba; border:1px solid var(--line); }
+input[type=range]::-moz-range-thumb{ width:26px; height:26px; border-radius:50%; background:var(--bronze); border:2px solid var(--brown); box-shadow:0 1px 3px rgba(0,0,0,.3); }
 .choiceBtn{ display:block; width:100%; text-align:left; margin:8px 0; background:#fffdf7; color:var(--ink); border:2px solid var(--bronze); }
 .choiceBtn .small{ color:#5d4a33; }
 #choiceArea{ background:#fdf6df; color:var(--ink); border:2px solid var(--bronze); border-radius:12px; padding:14px; margin:12px 0; }
@@ -60,9 +71,10 @@ input[type=range]{ width:100%; accent-color:#b08d57; }
 .richNote{ background:#fdf0c8; color:#5d4300; padding:10px; border-radius:8px; }
 .saveMsg{ font-size:13px; min-height:18px; }
 .aikotobaBox{ margin-top:10px; border-top:1px dashed var(--bronze); padding-top:10px; }
-.aikotobaBox button{ margin:4px 4px 4px 0; font-size:13px; padding:7px 10px; }
+.aikotobaBox button{ margin:4px 4px 4px 0; font-size:14px; padding:9px 12px; }
 footer.site{ color:#d9c39a; font-size:11px; text-align:center; padding:14px 8px 26px; }
 svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--line); border-radius:10px; }
+@media(max-width:480px){ .cell{ font-size:11px; min-height:34px; padding:4px 0; } .cell span{ font-size:9px; } .sliderRow{ grid-template-columns:76px 1fr 44px; gap:6px; } }
 </style>
 </head>
 <body>
@@ -158,7 +170,7 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
       <button class="drawBtn" data-draw="25">25%取り崩す</button>
       <button class="drawBtn" data-draw="50">50%取り崩す</button>
       <button class="drawBtn" data-draw="100">全額取り崩す</button>
-      <div style="margin-top:6px"><input type="text" id="drawAmount" inputmode="numeric" placeholder="金額（万円）" style="width:140px"> <button id="drawAmountBtn">金額を指定して取り崩す</button></div>
+      <div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><input type="text" id="drawAmount" inputmode="numeric" placeholder="金額（万円）" style="width:140px"> <button id="drawAmountBtn">金額を指定して取り崩す</button></div>
     </div>
     <div id="repayArea" style="border-top:1px dashed var(--bronze); padding-top:8px; margin-top:8px; display:none">
       <strong>💸 借金の繰り上げ返済</strong> <span class="small">（現金から借金を返します。利息は年8%・ゲーム内の概算）</span><br>
@@ -788,6 +800,10 @@ alloc: { save: 35, invest: 35, fun: 15, self: 15}, preset: 'balance',
 goalAppliedFor: null, lastLog: []};
 }
 function rankIdx() { return rankIndex(G.housePoints);}
+// ---- GA4 計測（投資サイトと同一プロパティ。gtag が無い環境でもゲームは完全に動作する） ----
+function gaEvent(name, params) { try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {} }
+function assetBand(n) { if (n < 0) return 'minus'; if (n < 1000) return '0-999'; if (n < 3000) return '1000-2999'; if (n < 5000) return '3000-4999'; if (n < 10000) return '5000-9999'; return '10000+'; }
+function happyBand(h) { if (h < 50) return '0-49'; if (h < 100) return '50-99'; if (h < 150) return '100-149'; if (h < 300) return '150-299'; return '300+'; }
 function fmt(n) { return Math.round(n).toLocaleString('ja-JP');}
 function $(id) { return document.getElementById(id);}
 
@@ -882,6 +898,8 @@ const scamAge = 42 + Math.floor(Math.random() * 10);
 const st = newLife({ gen: G.lineage.length + 1, name, pathId: pathEl.value, startCash, scamAge, rankIdx: rankIdx(), jikkaKept});
 st.id = 'gen' + st.gen + '-' + Date.now();
 G.life = st; G.pendingInheritance = 0; G.pendingJikka = false; G.lastLog = [{ type: 'event', text: '' + st.age + '歳、進路「' + pathById(st.pathId).name + '」を選んだ。'}];
+gaEvent('life_start', { generation: st.gen });
+if (st.gen >= 2) gaEvent('generation_start', { generation: st.gen });
 saveGame(true);
 renderGame();
 }
@@ -1059,6 +1077,7 @@ G.pendingJikka = st.hasHouse;
 G.goalAppliedFor = st.id;
 G.goalResult = { title, pts, net};
 saveGame(true);
+gaEvent('life_complete', { generation: st.gen, final_assets_band: assetBand(net), happiness_band: happyBand(Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1))) });
 }
 function showGoal() {
 processGoal();
