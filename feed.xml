@@ -5,7 +5,21 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:20:00 +0900</lastBuildDate>
+    <item>
+      <title>テザー（USDT）の時価総額がイーサリアムを上回る　暗号資産で2位に</title>
+      <link>https://invest.pug-o.jp/news/tether-usdt-overtakes-ethereum-dec6.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/tether-usdt-overtakes-ethereum-dec6.html</guid>
+      <pubDate>Sun, 06 Dec 2026 02:00:00 +0900</pubDate>
+      <description>12月4日の取引時間中、ステーブルコインのテザー（USDT）の時価総額がイーサリアムを上回り、ビットコインに次ぐ2位となった。CoinGeckoの集計では、12月4日20時46分（米東部時間）の時点でUSDTが約1724億8000万ドル、イーサリアムが約1675億7000万ドルだったとThe Defiantが伝えている。イーサリアムの価格下落が時価総額を押し下げた形で、両者の順位は当日の中で何度も</description>
+    </item>
+    <item>
+      <title>メタプラネット、ビットコイン保有の15％程度を売却可能に　10万BTCの年末目標を取り下げ</title>
+      <link>https://invest.pug-o.jp/news/metaplanet-btc-sale-policy-dec6.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/metaplanet-btc-sale-policy-dec6.html</guid>
+      <pubDate>Sun, 06 Dec 2026 02:00:00 +0900</pubDate>
+      <description>東証スタンダード市場に上場するメタプラネットは、12月4日に資本配分方針の改定を発表した。保有するビットコインの一部を売却できるようにするもので、売却の目安は改定時点の保有量の15％程度とし、市場環境などを踏まえて段階的に行うとしている。あわせて2026年末までに10万BTCを保有する目標を取り下げ、21万BTCの目標は達成時期を定めない長期目標に改めた。売却するかどうかや時期、数量は決まっておら</description>
+    </item>
     <item>
       <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/city-index-sankei-reit-bid-extended-dec14-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
       <description>村上氏関連のシティ・インデックス・フィフスは、サンケイリアルエステート投資法人に対する公開買付けの期限を12月14日まで延長した。買付価格は1口当たり12万5000円で変更はない。12月1日付で関東財務局に提出された意見表明報告書の訂正届で明らかになった。対抗提案を検討していた別の企業は11月27日、拘束力のある最終提案を提出しない方針を特別委員会に伝えており、サンケイリアルエステートは対抗提案が</description>
-    </item>
-    <item>
-      <title>ドル円はNY時間に160円70銭台で推移　米指標を受けドル買いが優勢に、161円に迫る場面も</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-ny-dec3-16074-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-ny-dec3-16074-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
-      <description>ニューヨーク外国為替市場で3日、ドル買いが優勢となり、ドル円は161円に迫る場面があった。米週間新規失業保険申請件数が18万1000件と予想を下回ったことや、米11月ISM非製造業景況指数の新規受注が約5年ぶりの高水準となったことを受け、米長期金利が上昇してドルが買われた。日米財務相会談の後に見られた円買いは限定的だった。日本時間4日4時現在は1ドル＝160円74銭〜76銭で、前日比0円09銭の円</description>
-    </item>
-    <item>
-      <title>米新規失業保険申請件数は18万1000件、1969年以来の低水準　継続受給者は173万人に増加</title>
-      <link>https://invest.pug-o.jp/news/us-jobless-claims-181k-1969-low-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-jobless-claims-181k-1969-low-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
-      <description>米労働省が3日に発表した11月28日までの週の新規失業保険申請件数（季節調整済み）は、前週比1万件減の18万1000件となった。1969年5月以来、57年ぶりの低水準で、ロイターは労働市場が引き続き底堅く推移していることを示唆する内容だと伝えている。ただ、今回の統計期間には感謝祭の祝日が含まれており、申請件数は祝日前後で変動しやすい点には注意が必要だとしている。一方、失業保険の継続受給者数は173</description>
     </item>
   </channel>
 </rss>
