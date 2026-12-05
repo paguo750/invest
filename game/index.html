@@ -8,7 +8,8 @@
 :root{ --brown:#3b2a20; --brown2:#5a4030; --cream:#f7f0e3; --cream2:#efe3cb; --bronze:#b08d57; --ink:#2e2119; --line:#d8c9a8; }
 *{ box-sizing:border-box; }
 body{ margin:0; background:var(--brown); color:var(--ink); font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; }
-.wrap{ max-width:860px; margin:0 auto; padding:12px; }
+.wrap{ max-width:860px; margin:0 auto; padding:54px 12px 12px; }
+.homeBtn{ position:fixed; top:10px; left:10px; z-index:50; display:inline-block; background:#f7f0e3; color:#2e2119; border:1px solid #b08d57; border-radius:999px; padding:7px 14px; font-size:14px; font-weight:bold; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,.35); }
 header.site{ background:var(--brown); color:var(--cream); padding:10px 4px 2px; }
 header.site h1{ margin:0; font-size:22px; color:var(--cream); }
 header.site .sub{ color:#d9c39a; font-size:12px; }
@@ -65,6 +66,7 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
 </style>
 </head>
 <body>
+<a class="homeBtn" href="/">🏠 ホーム</a>
 <div class="wrap">
 <header class="site">
   <h1>🎲 人生ゲーム</h1>
