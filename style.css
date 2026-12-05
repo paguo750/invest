@@ -906,3 +906,4 @@ h2 { font-size: 1.45rem; border-bottom: 3px solid var(--navy); padding-bottom: 9
   .hero h1 { font-size: 2rem; }
   .brand-text-only { font-size: 1.2rem; }
 }
+.news-list .news-meta { display: block; margin-top: 5px; }
