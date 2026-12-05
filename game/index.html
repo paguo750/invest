@@ -61,6 +61,8 @@ input[type=range]::-moz-range-track{ height:8px; border-radius:4px; background:#
 input[type=range]::-moz-range-thumb{ width:26px; height:26px; border-radius:50%; background:var(--bronze); border:2px solid var(--brown); box-shadow:0 1px 3px rgba(0,0,0,.3); }
 .choiceBtn{ display:block; width:100%; text-align:left; margin:8px 0; background:#fffdf7; color:var(--ink); border:2px solid var(--bronze); }
 .choiceBtn .small{ color:#5d4a33; }
+.choiceBtn:disabled{ background:#e9e2d2; color:#77664a; border-color:#c9bda1; cursor:not-allowed; }
+.choiceBtn:disabled .small{ color:#77664a; }
 #choiceArea{ background:#fdf6df; color:var(--ink); border:2px solid var(--bronze); border-radius:12px; padding:14px; margin:12px 0; }
 .treeNode{ display:flex; gap:10px; background:#fffdf7; color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:10px; }
 .treeGen{ background:var(--brown2); color:var(--cream); border-radius:8px; padding:4px 8px; height:fit-content; white-space:nowrap; font-size:13px; }
@@ -349,6 +351,18 @@ function applyDebtInterest(st) { const i = Math.round(st.debt * 0.08); st.debt +
 function debtCap(st) { return Math.max(300, Math.round(st.lastIncome || 0));} // 借入上限の目安＝年収1倍（任意借入のみ。必須出費の借金は上限を超えても発生する）
 const HOUSE_PRICE = 3500, HOUSE_DOWN = 500, HOUSE_LOAN = 3000, HOUSE_RATE = 0.015, HOUSE_YEARS = 35; // HOUSE_PRICE/HOUSE_LOAN は旧セーブ（〜v4初期の住宅）の移行用フォールバック値。現行の物件価格は HOUSE_TYPES が正本（2026-12-06改定：1億/7,000万/5,000万）
 function annuityPayment(principal, rate, years) { return Math.round(principal * rate / (1 - Math.pow(1 + rate, -years)));} // 元利均等の年返済額
+const LOAN_SCREEN_RATIO = 0.35; // 銀行審査の目安：年返済が年収の35%以内（ゲーム内の概算。Ikeda決定 2026-12-06）
+function screeningIncome(st) { // 審査に使う年収＝その年の世帯収入（配偶者の収入込み）。年金期は年金＋配偶者の年金、進学期はバイト収入
+const ph = phaseOf(st);
+if (ph === 'retire') return Math.round(st.pension || 0) + spouseIncome(st);
+if (ph === 'school') return pathById(st.pathId).partIncome;
+if (st.lastIncome > 0) return st.lastIncome;
+return Math.round(st.baseSalary * (1 + skillSalaryBonus(st.skill)) * (1 + (st.salaryBonus || 0))) + spouseIncome(st) + (st.sideIncome || 0);
+}
+function loanScreen(annual, income) { // 銀行審査：{ratio＝年収に対する年返済の割合, pass＝35%以内か, need＝審査を通る目安の年収}
+const ratio = income > 0? annual / income: Infinity;
+return { ratio, pass: ratio <= LOAN_SCREEN_RATIO + 1e-9, need: Math.ceil(annual / LOAN_SCREEN_RATIO) };
+}
 // 住宅パターン（v4：3タイプから選ぶ。従来の家＝郊外の一戸建て。違いは価格・返済・幸福度・評価額の動きの幅だけで「正解」は作らない）
 const HOUSE_TYPES = [
 { id: 'urban', name: '都心のマンション', price: 10000, down: 2000, loan: 8000, happy: 16, bonus: 3, vol: 1.5, volNote: '評価額の動きは大きめ'},
@@ -736,7 +750,10 @@ st.skill += 25; st.salaryBonus += 0.03; return '今の職場で昇進を狙っ�
 if (kind === 'house') {
 // v4：まず物件パターンを選ぶ（頭金の支払い方法は続く housepay で選ぶ）
 const t = HOUSE_TYPES.find(x => x.id === choice);
-if (t) { st.pendingHousePay = t.id; return t.name + 'を選んだ。頭金' + t.down + '万円の支払い方法を選ぼう。'; }
+if (t) {
+const scr = loanScreen(annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS), screeningIncome(st)); // 銀行審査：年返済が年収の35%を超える物件は選べない
+if (!scr.pass) return '銀行審査の目安（年返済は年収の35%以内）を超えるため、今は' + t.name + 'は選べなかった。年収が上がったら、また挑戦しよう。';
+st.pendingHousePay = t.id; return t.name + 'を選んだ。頭金' + t.down + '万円の支払い方法を選ぼう。'; }
 st.houseDone = true;
 return '賃貸でいくことにした。住居費は軽いまま。';
 }
@@ -907,7 +924,7 @@ const crash = Math.min(4, st.crashSurvived * 2);
 return { total: asset + hap + noDebt + lasted + skill + crash + st.familyPts, asset, hap, noDebt, lasted, skill, crash, route: st.familyPts};
 }
 
-const CORE = { REGIMES, JOBS, PATHS, RANKS, PRESETS, RANDOM_EVENTS, RETIRE_EVENTS, PARTNERS, EVENT_POL, rankIndex, inheritAmount, applyReturn, newLife, normalizeLife, livingCost, totalAssets, stepYear, applyFixedChoice, decideTitle, housePoints, ageFactor, skillSalaryBonus, phaseOf, pathById, jobById, partnerById, ROT_EVENTS, currentRotEvent, drawdown, payBorrow, payCost, applyDebtInterest, debtCap, happyTier, pickMixedEvents, crisisFactor, gainHappy, happyAgeFactor, happyGainMul, annuityPayment, childChanceForAge, maybeMarriageOpp, HOUSE_PRICE, HOUSE_DOWN, HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS, HOUSE_TYPES, houseTypeById, houseTypeOf, fluctuateHouse, illnessStrike, rollIllness, maybeHouseOffer};
+const CORE = { REGIMES, JOBS, PATHS, RANKS, PRESETS, RANDOM_EVENTS, RETIRE_EVENTS, PARTNERS, EVENT_POL, rankIndex, inheritAmount, applyReturn, newLife, normalizeLife, livingCost, totalAssets, stepYear, applyFixedChoice, decideTitle, housePoints, ageFactor, skillSalaryBonus, phaseOf, pathById, jobById, partnerById, ROT_EVENTS, currentRotEvent, drawdown, payBorrow, payCost, applyDebtInterest, debtCap, happyTier, pickMixedEvents, crisisFactor, gainHappy, happyAgeFactor, happyGainMul, annuityPayment, childChanceForAge, maybeMarriageOpp, HOUSE_PRICE, HOUSE_DOWN, HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS, HOUSE_TYPES, houseTypeById, houseTypeOf, fluctuateHouse, illnessStrike, rollIllness, maybeHouseOffer, screeningIncome, loanScreen, LOAN_SCREEN_RATIO};
 if (typeof module!== 'undefined' && module.exports) module.exports = CORE;
 
 </script>
@@ -1285,7 +1302,16 @@ if ([32, 42, 52].includes(st.age) &&!st.jobChangeDone[st.age] && ph === 'work') 
 { key: 'specialist', label: '専門職へ転職', desc: st.skill >= 120? 'スキル条件クリア（120以上）。年収+12%・スキル+30が確実': 'スキル120以上が必要（現在 ' + st.skill + '）', disabled: st.skill < 120},
 { key: 'freelance', label: '独立・フリーランス', desc: st.skill >= 80? '準備費用100万円。年収は毎年ぶれる（天井は高い）。結果は運次第（+35%／+5%／-15%）': 'スキル80以上が必要（現在 ' + st.skill + '）', disabled: st.skill < 80},
 { key: 'stay', label: '今の職場で昇進狙い', desc: '確実にスキル+25・年収+3%'}]};
-if ((st.age === 38 || (st.houseRebuyAge && st.age >= st.houseRebuyAge)) &&!st.houseDone &&!st.hasHouse) return { kind: 'house', title: '🏠 住宅購入の機会（' + st.age + '歳）', text: '物件は3タイプから選べます。価格・頭金・ローン・毎年の返済・幸福度を比べてください（すべてゲーム内の概算）。評価額は毎年少しずつ動きます（売るまでは「含み」の数字です）。', options: HOUSE_TYPES.map(t => { const annual = annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS); return { key: t.id, label: t.name + '（' + fmt(t.price) + '万円）', desc: '頭金' + fmt(t.down) + '万円＋ローン' + fmt(t.loan) + '万円／年返済 約' + annual + '万円（毎月約' + (Math.round(annual / 12 * 10) / 10) + '万円）／購入時の幸福度+' + t.happy + '・保有中は毎年+' + t.bonus + '／' + t.volNote }; }).concat([{ key: 'rent', label: '賃貸でいく', desc: '住居費は軽いままです'}]) };
+if ((st.age === 38 || (st.houseRebuyAge && st.age >= st.houseRebuyAge)) &&!st.houseDone &&!st.hasHouse) {
+const inc = screeningIncome(st); // 銀行審査に使う年収（世帯収入）
+const hopts = HOUSE_TYPES.map(t => { const annual = annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS); const scr = loanScreen(annual, inc); const pct = isFinite(scr.ratio)? Math.round(scr.ratio * 100): 999;
+const base = '頭金' + fmt(t.down) + '万円＋ローン' + fmt(t.loan) + '万円／年返済 約' + annual + '万円（毎月約' + (Math.round(annual / 12 * 10) / 10) + '万円）／購入時の幸福度+' + t.happy + '・保有中は毎年+' + t.bonus + '／' + t.volNote;
+if (scr.pass) return { key: t.id, label: t.name + '（' + fmt(t.price) + '万円）', desc: base + '／返済比率 約' + pct + '%（年収' + fmt(inc) + '万円に対して）——審査の目安（35%以内）をクリア' };
+return { key: t.id, label: t.name + '（' + fmt(t.price) + '万円）', desc: base + '／年返済 約' + annual + '万円は年収' + fmt(inc) + '万円の約' + pct + '%——審査の目安（35%以内）を超えるため、今は選べません（目安：年収約' + fmt(scr.need) + '万円以上）', disabled: true }; });
+let htext = '物件は3タイプから選べます。価格・頭金・ローン・毎年の返済・幸福度を比べてください（すべてゲーム内の概算）。住宅ローンには銀行審査の目安があり、年返済が年収の35%を超える物件は選べません（審査は世帯年収 ' + fmt(inc) + '万円で計算しています）。評価額は毎年少しずつ動きます（売るまでは「含み」の数字です）。';
+if (hopts.every(o => o.disabled)) htext += '<br>🐶 案内役のぱぐお「今はどの物件も審査が通らなかったみたい…。年収が上がったら、また挑戦しよう！」';
+return { kind: 'house', title: '🏠 住宅購入の機会（' + st.age + '歳）', text: htext, options: hopts.concat([{ key: 'rent', label: '賃貸でいく（今回は買わない）', desc: '住居費は軽いままです'}]) };
+}
 if (st.age === 43 &&!st.carDone) return { kind: 'car', title: '🚗 車の購入（43歳）', text: '大きな買い物の選択です。', options: [
 { key: 'buy_auto', label: '買う（現金→投資取り崩しで払う・240万円）', desc: '幸福度+6。維持費が少し増えます'},
 { key: 'buy_borrow', label: '買う（不足分は借金で払う・240万円）', desc: '幸福度+6。借金が増えます（利息 年8%・概算）'},
