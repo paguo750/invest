@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:15:00 +0900</lastBuildDate>
     <item>
       <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
@@ -33,6 +33,20 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
       <description>ミシガン大学が4日に公表した12月の消費者態度指数（速報値）は55.7だった。11月の確報値51.5から4.2ポイントの上昇で、市場予想の53.2程度を上回った。2月以来の高水準となる。内訳では期待指数が58.8へ大きく上がった一方、現況指数は50.8と予想の53.1を下回った。1年先のインフレ期待は3.5％へ低下している。</description>
+    </item>
+    <item>
+      <title>ビットコインは15時現在4万4600ドル台　朝の急落後は4万4000ドル台で推移</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-1510-44600-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1510-44600-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0900</pubDate>
+      <description>ビットコインは5日15時10分時点で4万4629ドル前後で推移している。Finnhubの集計では5日の値動きは始値5万1698ドル、高値5万2762ドル、安値4万2000ドルで、24時間の下落率は13.67％となっている。CoinMarketCapの集計では、日本時間12時時点で4万4274ドル、24時間比15.11％安だった。</description>
+    </item>
+    <item>
+      <title>住居系J-REITの入れ替え時賃料は最大＋18％超　稼働率95％超、東京23区は＋22％</title>
+      <link>https://invest.pug-o.jp/news/residential-reit-rent-rise-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/residential-reit-rent-rise-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0900</pubDate>
+      <description>楽天証券の投資情報メディア「トウシル」が5日朝に掲載した記事で、住居系J-REIT主要5銘柄の直近決算（2026年4〜9月期）の内容が整理された。期中の平均稼働率は約95〜97％で、入居者入れ替え時の賃料変動率は＋8〜18％に達した。アドバンス・レジデンス投資法人は入れ替え時＋18.7％、三井不動産アコモデーションファンド投資法人は同＋15.2％だった。総務省の消費者物価指数では東京都区部の民営家</description>
     </item>
     <item>
       <title>ビットコインは11時現在4万3900ドル台　朝に4万1666ドルまで急落し年初来安値を更新</title>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-2310-52100-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 23:00:00 +0900</pubDate>
       <description>日本時間23時10分時点でビットコインは5万2114ドル前後で推移している。19時時点の5万423ドル前後からは1700ドル近く値を戻し、この日の安値5万100ドルからの反発が続いている。CoinDeskは、ビットコインが平均取得価格の目安とされる5万2900ドルを下回ったと伝えている。今週のビットコインは9週連続の週間下落となる見通しだと、同メディアは報じている。</description>
-    </item>
-    <item>
-      <title>米11月雇用統計は就業者数6000人減　市場予想の9万人増を下回り、失業率は4.0％へ</title>
-      <link>https://invest.pug-o.jp/news/us-nov-jobs-6000-decrease-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-nov-jobs-6000-decrease-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 23:00:00 +0900</pubDate>
-      <description>米労働省が4日に発表した11月の雇用統計では、非農業部門の就業者数が前月比で6000人減となった。市場では9万人程度の増加が見込まれており、結果は予想を大きく下回った。一方で失業率は4.0％と、10月の4.1％から0.1ポイント低下した。平均時給は前月比0.2％の上昇で、前年比では3.0％の伸びとなった。</description>
-    </item>
-    <item>
-      <title>ドル円は午後に160円71銭まで反落　日経平均の大幅安で円買い、午前は161円13銭まで上昇</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
-      <description>4日の東京外国為替市場でドル円は反落した。午前は強い米経済指標を受けたFRBの引き締め観測からドル買いが進み、一時161円13銭まで上昇した。午後に入ると日経平均株価の大幅安を受けてリスク回避の円買いが強まり、160円71銭まで値を下げた。午後3時時点は160円66〜70銭で取引されている。</description>
     </item>
   </channel>
 </rss>

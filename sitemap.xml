@@ -34,14 +34,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://invest.pug-o.jp/game/</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://invest.pug-o.jp/game/hints/</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://invest.pug-o.jp/tools/loan.html</loc>
     <priority>0.8</priority>
   </url>
@@ -3060,6 +3052,16 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/news/bitcoin-1110-41666-crash-dec5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/residential-reit-rent-rise-dec5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-1510-44600-dec5.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
