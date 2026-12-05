@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:10:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:14:00 +0900</lastBuildDate>
     <item>
       <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
@@ -33,6 +33,13 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
       <description>ミシガン大学が4日に公表した12月の消費者態度指数（速報値）は55.7だった。11月の確報値51.5から4.2ポイントの上昇で、市場予想の53.2程度を上回った。2月以来の高水準となる。内訳では期待指数が58.8へ大きく上がった一方、現況指数は50.8と予想の53.1を下回った。1年先のインフレ期待は3.5％へ低下している。</description>
+    </item>
+    <item>
+      <title>ビットコインは11時現在4万3900ドル台　朝に4万1666ドルまで急落し年初来安値を更新</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-1110-41666-crash-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1110-41666-crash-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0900</pubDate>
+      <description>5日朝、ビットコインは節目の5万ドルを割り込むと、8時過ぎには一時4万1666ドルまで急落した。9時半には4万5000ドル前後まで値を戻したが、11時10分時点では4万3931ドル前後と、再び4万4000ドルを割り込んでいる。年初来安値の更新となり、24時間前と比べると15％前後の下落幅となった。</description>
     </item>
     <item>
       <title>米11月雇用統計は今夜22時30分に発表　非農業部門雇用者数は9万人増の予想、失業率4.1％</title>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-afternoon-reversal-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
       <description>4日の東京外国為替市場でドル円は反落した。午前は強い米経済指標を受けたFRBの引き締め観測からドル買いが進み、一時161円13銭まで上昇した。午後に入ると日経平均株価の大幅安を受けてリスク回避の円買いが強まり、160円71銭まで値を下げた。午後3時時点は160円66〜70銭で取引されている。</description>
-    </item>
-    <item>
-      <title>ビットコインは19時現在5万400ドル台　5万1000ドルを割り込み、2年ぶりの安値圏で推移</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-evening-50400-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-evening-50400-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 19:00:00 +0900</pubDate>
-      <description>ビットコインは4日夕方、5万1000ドルを割り込んで5万400ドル台で推移している。日本時間19時7分時点の価格は5万423ドル前後で、この日の安値は5万100ドルとなっている。量子コンピューターによる暗号の解読への警戒を背景に売りが続いており、ロイターは2年ぶりの安値圏での推移と伝えている。レバレッジ取引の清算額は20億ドルを超えたとの集計もある。</description>
     </item>
   </channel>
 </rss>
