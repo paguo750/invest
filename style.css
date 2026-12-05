@@ -909,7 +909,7 @@ h2 { font-size: 1.45rem; border-bottom: 3px solid var(--navy); padding-bottom: 9
 .news-list .news-meta { display: block; margin-top: 5px; }
 
 /* ===== redesign v2 2026-12-05: 新聞トップ型＋推し全面＋モバイル基準 ===== */
-.site-title { font-size: 1.6rem; margin: 18px 0 6px; }
+.site-title { font-size: 1.15rem; margin: 16px 0 2px; color: var(--muted); letter-spacing: .04em; }
 .market-strip { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px 6px; margin-top: 14px; box-shadow: 0 2px 8px rgba(42,26,16,.06); }
 .ms-cells { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
 .ms-cell { flex: 0 0 auto; display: flex; flex-direction: column; line-height: 1.35; padding-right: 12px; border-right: 1px solid var(--line); }
