@@ -165,7 +165,6 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
     <h3 style="margin-bottom:4px">資産の推移</h3>
     <svg class="graph" id="graph" viewBox="0 0 600 190" preserveAspectRatio="none" style="height:190px"></svg>
   </div>
-  <div id="choiceArea" style="display:none"></div>
   <div class="card">
     <h2>今年のお金の配分</h2>
     <div class="presetRow">
@@ -196,6 +195,7 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
       <button class="mrepayBtn" data-mrepay="50">現金の半分で繰り上げ返済</button>
       <button class="mrepayBtn" data-mrepay="100">現金でできるだけ繰り上げ返済</button>
     </div>
+    <div id="choiceArea" style="display:none"></div>
     <button id="advanceBtn" class="main">▶ 1年進む</button>
     <div id="logArea" style="margin-top:10px"></div>
   </div>
@@ -274,7 +274,7 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
 </footer>
 </div>
 <script id="game-core">
-// ===== 人生ゲーム（仮）コアロジック（試作v3：出費は全額借金まで／住宅ローン／幸福度の年齢感度／結婚は1人2択・機会は確率制／早婚ほど子ども率↑／子どもで幸福度↑） =====
+// ===== 人生ゲーム（仮）コアロジック（試作v4：家3パターン・評価額変動・買取オファー・病気・結婚式／v3：出費は全額借金まで／住宅ローン／幸福度の年齢感度／結婚は1人2択・機会は確率制／早婚ほど子ども率↑／子どもで幸福度↑） =====
 // 単位は万円。計算はすべて「ゲーム内の概算」。
 'use strict';
 
@@ -337,10 +337,10 @@ function childChanceForAge(age) { if (age <= 29) return 0.82; if (age <= 34) ret
 
 // 結婚相手タイプ（§v2-5）
 const PARTNERS = [
-{ id: 'stable', name: '安定型', income: 115, living: 125, crisisMul: 0.7, crisisCut: 20, retireMul: 0.55, happyNote: '結婚時+6／毎年、幸福度が40を下回らないよう支えてくれる', desc: '共働きで堅実。世帯収入は中くらい、危機の支えが強く幸福度が安定する。生活費は標準。'},
-{ id: 'hobby', name: '趣味共有型', income: 85, living: 98, crisisMul: 0.85, crisisCut: 10, retireMul: 0.5, happyNote: '結婚時+6／楽しみで得る幸福度が1.25倍になる', desc: '収入は控えめだが、楽しみの幸福度が伸びやすい。生活費はやや低め。'},
-{ id: 'career', name: 'キャリア型', income: 185, living: 182, crisisMul: 0.9, crisisCut: 7, retireMul: 0.6, happyNote: '結婚時+6／幸福度の下支えは弱め（忙しい）', desc: '世帯収入が一番高いが、生活費も高い。忙しく幸福度は安定しにくい。'},
-{ id: 'relaxed', name: 'のんびり型', income: 90, living: 105, crisisMul: 0.5, crisisCut: 33, retireMul: 0.5, happyNote: '結婚時+6／毎年、幸福度が45を下回らないよう支えてくれる', desc: '収入は普通だが危機の支えが最強で、幸福度の下支えが大きい。生活費は低め。'}
+{ id: 'stable', name: '安定型', income: 115, living: 125, crisisMul: 0.7, crisisCut: 20, retireMul: 0.55, happyNote: '結婚時+8／毎年、幸福度が40を下回らないよう支えてくれる', desc: '共働きで堅実。世帯収入は中くらい、危機の支えが強く幸福度が安定する。生活費は標準。'},
+{ id: 'hobby', name: '趣味共有型', income: 85, living: 98, crisisMul: 0.85, crisisCut: 10, retireMul: 0.5, happyNote: '結婚時+8／楽しみで得る幸福度が1.25倍になる', desc: '収入は控えめだが、楽しみの幸福度が伸びやすい。生活費はやや低め。'},
+{ id: 'career', name: 'キャリア型', income: 185, living: 182, crisisMul: 0.9, crisisCut: 7, retireMul: 0.6, happyNote: '結婚時+8／幸福度の下支えは弱め（忙しい）', desc: '世帯収入が一番高いが、生活費も高い。忙しく幸福度は安定しにくい。'},
+{ id: 'relaxed', name: 'のんびり型', income: 90, living: 105, crisisMul: 0.5, crisisCut: 33, retireMul: 0.5, happyNote: '結婚時+8／毎年、幸福度が45を下回らないよう支えてくれる', desc: '収入は普通だが危機の支えが最強で、幸福度の下支えが大きい。生活費は低め。'}
 ];
 function partnerById(id) { return PARTNERS.find(p => p.id === id) || PARTNERS[0];}
 function crisisFactor(st) { if (!st.married) return 1; const p = partnerById(st.partnerId); return p.crisisMul;}
@@ -349,6 +349,52 @@ function applyDebtInterest(st) { const i = Math.round(st.debt * 0.08); st.debt +
 function debtCap(st) { return Math.max(300, Math.round(st.lastIncome || 0));} // 借入上限の目安＝年収1倍（任意借入のみ。必須出費の借金は上限を超えても発生する）
 const HOUSE_PRICE = 3500, HOUSE_DOWN = 500, HOUSE_LOAN = 3000, HOUSE_RATE = 0.015, HOUSE_YEARS = 35; // 住宅・ローン（ゲーム内の概算）
 function annuityPayment(principal, rate, years) { return Math.round(principal * rate / (1 - Math.pow(1 + rate, -years)));} // 元利均等の年返済額
+// 住宅パターン（v4：3タイプから選ぶ。従来の家＝郊外の一戸建て。違いは価格・返済・幸福度・評価額の動きの幅だけで「正解」は作らない）
+const HOUSE_TYPES = [
+{ id: 'urban', name: '都心のマンション', price: 4800, down: 800, loan: 4000, happy: 14, bonus: 3, vol: 1.5, volNote: '評価額の動きは大きめ'},
+{ id: 'suburb', name: '郊外の一戸建て', price: 3500, down: 500, loan: 3000, happy: 10, bonus: 2, vol: 1.0, volNote: '評価額の動きはふつう'},
+{ id: 'rural', name: '地方の家', price: 2200, down: 200, loan: 2000, happy: 7, bonus: 1, vol: 0.6, volNote: '評価額の動きは小さめ'}
+];
+function houseTypeById(id) { return HOUSE_TYPES.find(t => t.id === id) || HOUSE_TYPES[1]; }
+function houseTypeOf(st) { return houseTypeById(st.houseType || 'suburb'); }
+function fluctuateHouse(st, rng) { // 住宅評価額のランダムウォーク（期待値ゼロ／購入価格の50%〜200%にクランプ）。実際に動いた割合を返す
+if (!st.hasHouse) return 0;
+const vol = houseTypeOf(st).vol;
+let delta;
+if (rng() < 1 / 12) delta = (rng() * 16 - 8) / 100 * vol; // まれに大きな動き（郊外基準で最大±8%）
+else delta = (rng() * 6 - 3) / 100 * vol; // 通常年は郊外基準で±3%
+const base = st.houseBuyPrice || st.houseValue || HOUSE_PRICE;
+const cur = st.houseValue || base;
+const nv = clamp(Math.round(cur * (1 + delta)), Math.round(base * 0.5), Math.round(base * 2));
+st.houseValue = nv;
+return cur > 0? (nv - cur) / cur: 0;
+}
+function illnessStrike(st, rng) { // 病気の発症処理そのもの（発生確率は rollIllness 側）。{severe, cost} を返す
+const severe = rng() < 0.25; // 重症は少数（入院・手術）
+let cost = severe? 80 + Math.floor(rng() * 121): 20 + Math.floor(rng() * 31);
+if (st.married) cost = Math.round(cost * (0.35 + 0.65 * crisisFactor(st))); // 配偶者の支え（既存の医療系イベントと同じ軽減の考え方）
+payCost(st, cost); // 払えなければ既存ルールどおり借金になる。ゲームオーバーにはならない
+if (severe) { st.happiness = hClamp(st.happiness - 8); st.incomeCutNext = true; } // 重症は翌年の収入-10%（休職）
+else st.happiness = hClamp(st.happiness - 3);
+return { severe, cost };
+}
+function rollIllness(st, rng, log) { // 病気イベント（専用ロール）：就業期 約3%／老後期 約6%。学生期は対象外
+const ph = phaseOf(st);
+const prob = ph === 'work'? 0.03: (ph === 'retire'? 0.06: 0);
+if (!prob || rng() >= prob) return;
+const r = illnessStrike(st, rng);
+log.push({ type: 'event', text: '\u3010\u51fa\u6765\u4e8b\u3011' + (r.severe? '病気で入院・手術をした。医療費' + r.cost + '万円の出費。しばらく休職するため、来年の収入は1割ほど減る見込み。幸福度が下がった。': '病気で通院した。医療費' + r.cost + '万円の出費。幸福度が少し下がった。')});
+}
+function maybeHouseOffer(st, rng, log) { // 買取オファー：購入から5年以上・前回から3年以上あけて、年 約4%
+if (!st.hasHouse || st.pendingOffer) return;
+if (st.houseBoughtAge == null || st.houseBoughtAge < 0 || st.age - st.houseBoughtAge < 5) return;
+if (st.age - (st.lastOfferAge != null? st.lastOfferAge: -99) < 3) return;
+if (rng() >= 0.04) return;
+const price = Math.round((st.houseValue || 0) * (1.05 + rng() * 0.15)); // 提示額は評価額×1.05〜1.20
+st.pendingOffer = { price, age: st.age };
+st.lastOfferAge = st.age;
+if (log) log.push({ type: 'event', text: '\u3010\u51fa\u6765\u4e8b\u3011家の買取オファーが届いた（提示額' + price + '万円）。このあと、売却するかどうかを選べます。'});
+}
 function drawdown(st, amount) { const amt = Math.max(0, Math.min(Math.round(amount), Math.floor(st.invest))); st.invest -= amt; st.cash += amt; return amt;} // 投資の取り崩し
 function payBorrow(st, amount) { // 任意の大きな買い物用：現金→借金（上限まで）→投資の順。上限はこの経路にだけ効く。払い切れない場合は0を返し何もしない
 const room = Math.max(0, debtCap(st) - st.debt);
@@ -377,6 +423,7 @@ happiness: 55, skill: path.skillStart, salaryBonus: 0,
 route: 'undecided', married: false, childFromAge: -1, childUntilAge: -1, familyPts: 0,
 partnerId: '', partnerIncome: 0, partnerLiving: 0, childPlanned: false, hasChild: false, childBornAge: -1,
 houseValue: 0, mortgage: 0, mortgageAnnual: 0, hadMortgage: false, _debtAdded: 0,
+houseType: '', houseBuyPrice: 0, houseBoughtAge: -1, lastOfferAge: -99, pendingOffer: null, pendingHousePay: '', houseRebuyAge: 0, pendingWedding: false, wedding: false, incomeCutNext: false,
 pendingMarriage: null, marriageOpps: 0, lastOppAge: -99, lastOppPartnerId: '', marriageAge: -1, childChance: 0,
 marriageTries: 0, successorDone: false, lastIncome: 0, sideIncome: 0, freelance: false,
 carDone: false, businessDone: false, rankIdxAtStart: rankIdx, carOwned: false, rotNextAge: 27, rotDone: {}, choiceThisYear: false,
@@ -392,7 +439,7 @@ function normalizeLife(st) { // v1セーブ互換：新フィールドに既定�
 if (!st || typeof st !== 'object') return st;
 const d = { partnerId: '', partnerIncome: 0, partnerLiving: 0, childPlanned: false, hasChild: false, childBornAge: -1,
 houseValue: 0, mortgage: 0, mortgageAnnual: 0, hadMortgage: false, _debtAdded: 0, pendingMarriage: null, marriageOpps: 0, lastOppAge: -99, lastOppPartnerId: '', marriageAge: -1, childChance: 0,
-marriageTries: 0, successorDone: false, lastIncome: 0, sideIncome: 0, freelance: false, carDone: false, businessDone: false, rankIdxAtStart: 0, carOwned: false, rotNextAge: (st.age || 20) + 1, rotDone: {}, choiceThisYear: false, careShield: 0, salaryBonus: 0, familyPts: 0, successorType: '', scamDone: false, houseDone: false,
+marriageTries: 0, successorDone: false, lastIncome: 0, sideIncome: 0, freelance: false, carDone: false, businessDone: false, rankIdxAtStart: 0, carOwned: false, rotNextAge: (st.age || 20) + 1, rotDone: {}, choiceThisYear: false, careShield: 0, salaryBonus: 0, familyPts: 0, successorType: '', scamDone: false, houseDone: false, houseType: '', houseBuyPrice: 0, houseBoughtAge: -1, lastOfferAge: -99, pendingOffer: null, pendingHousePay: '', houseRebuyAge: 0, pendingWedding: false, wedding: false, incomeCutNext: false,
 jobChangeDone: {}, history: [{ age: st.age || 20, total: 0}], happinessSum: st.happiness || 55, yearsPlayed: 0, crashSurvived: 0,
 everDebt: false, debtInRetire: false, retired: false, pension: 0, lastSalary: 0, hasHouse: false, jikkaKept: false, skill: 0, debt: 0, cash: 0, invest: 0};
 for (const k in d) if (st[k] === undefined) st[k] = d[k];
@@ -401,6 +448,11 @@ if (st.hasChild && st.childFromAge >= 0) st.childUntilAge = st.childFromAge + 20
 if (st.hasHouse && !st.houseValue) { st.houseValue = HOUSE_PRICE; st.mortgage = 0; st.mortgageAnnual = 0;} // v2の一括払い住宅は資産化して引き継ぐ（ローンなし扱い）
 if (st.mortgage > 0 && !st.mortgageAnnual) st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS);
 if (st.mortgageAnnual > 0) st.hadMortgage = true; // ローンを組んだことがある（完済ミッション判定用。v2一括払い住宅は mortgageAnnual=0 のまま）
+if (st.hasHouse) { // v4移行：既存の住宅は「郊外の一戸建て」扱いとし、評価額＝購入価格を起点にする
+if (!st.houseType) st.houseType = 'suburb';
+if (!st.houseBuyPrice) st.houseBuyPrice = HOUSE_PRICE;
+if (st.houseBoughtAge == null || st.houseBoughtAge < 0) st.houseBoughtAge = Math.min(st.age || 38, 38);
+}
 if (st.age >= 45 && !st.married && st.route === 'undecided') st.route = 'single'; // 結婚の機会の窓（〜44歳）を過ぎた旧セーブ
 if (st.married && st.marriageAge < 0) st.marriageAge = Math.max(20, st.age - 1);
 if (st.married && !st.partnerId) { st.partnerId = 'stable'; st.partnerIncome = 110; st.partnerLiving = 125;}
@@ -618,8 +670,46 @@ st.married = true; st.route = 'married'; st.partnerId = p.id; st.partnerIncome =
 st.marriageAge = st.age;
 st.childChance = childChanceForAge(st.age); // §v3-7：早い結婚ほど高い（UIには出さない）
 st.childPlanned = rng() < st.childChance; st.childBornAge = st.age + 1 + Math.floor(rng() * 4); // 生まれる場合は1〜4年後
-st.happiness = hClamp(st.happiness + 6); st.familyPts += 2;
-return '結婚した（相手は' + p.name + '）。配偶者の収入 年' + p.income + '万円が世帯に加わり、生活費は年+' + p.living + '万円。ピンチの出費は約' + p.crisisCut + '%軽くなる。';
+st.pendingWedding = true; st.familyPts += 2; // 幸福度ボーナスは続く結婚式の選択で付ける（式は+25を gainHappy 経由／入籍のみは+8）
+return '結婚した（相手は' + p.name + '）。配偶者の収入 年' + p.income + '万円が世帯に加わり、生活費は年+' + p.living + '万円。ピンチの出費は約' + p.crisisCut + '%軽くなる。続けて、結婚式をどうするか選ぼう。';
+}
+if (kind === 'wedding') {
+st.pendingWedding = false;
+if (choice === 'ceremony_auto' || choice === 'ceremony_borrow') {
+if (choice === 'ceremony_borrow') {
+const paid = payBorrow(st, 250);
+if (paid < 250) { payCost(st, 10); st.happiness = hClamp(st.happiness + 8); return '式の費用250万円を用意できず（借入上限の目安＝年収の約1倍まで）、入籍のみにした。手続き費用10万円。ささやかでも、あたたかい門出になった。'; }
+} else payCost(st, 250);
+st.wedding = true; st.familyPts += 2; // 家系図に残り、家の格の評価（家族ポイント）でも小さく加点
+gainHappy(st, 25); // 結婚式の大きな幸福度上昇（年齢・子どもの係数が乗る）
+return '結婚式を挙げた（費用250万円、' + (choice === 'ceremony_borrow'? '不足分は借金で': '現金→投資取り崩しで') + '支払い）。家族や友人に囲まれ、幸福度が大きく上がった。この門出は家系図に残る。';
+}
+payCost(st, 10); st.happiness = hClamp(st.happiness + 8); // 入籍のみ＝通常の結婚ボーナス+8（二重計上しない）
+return '入籍のみにした（手続き費用 約10万円）。式は挙げなかったが、二人の新しい暮らしが始まった。';
+}
+if (kind === 'housepay') {
+if (choice === 'cancel') { st.pendingHousePay = ''; return '物件の選択に戻った。'; }
+const t = houseTypeById(st.pendingHousePay || 'suburb');
+st.pendingHousePay = '';
+st.houseDone = true;
+let paid = 0;
+if (choice === 'buy_borrow') paid = payBorrow(st, t.down); else { payCost(st, t.down); paid = t.down; }
+if (choice === 'buy_borrow' && paid < t.down) { st.houseDone = false; return '頭金' + t.down + '万円を用意できず（借入上限の目安＝年収の約1倍まで）、今回は購入を見送った。'; }
+st.hasHouse = true; st.houseType = t.id; st.houseBuyPrice = t.price; st.houseValue = t.price; st.houseBoughtAge = st.age;
+st.mortgage = t.loan; st.mortgageAnnual = annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS); st.hadMortgage = true;
+st.happiness = hClamp(st.happiness + t.happy);
+return t.name + 'を購入した（物件' + t.price + '万円＝頭金' + t.down + '万円＋住宅ローン' + t.loan + '万円／年利1.5%・35年・元利均等、年約' + st.mortgageAnnual + '万円＝毎月約' + Math.round(st.mortgageAnnual / 12 * 10) / 10 + '万円。ゲーム内の概算）。住宅が資産に加わり幸福度が上がった。評価額は毎年少しずつ動き、毎年の返済でローン残高が減っていく。';
+}
+if (kind === 'offer') {
+const off = st.pendingOffer; st.pendingOffer = null;
+if (!off || choice !== 'sell') return '買取オファーを見送った。今の家で暮らし続ける。';
+const received = off.price - Math.round(st.mortgage || 0); // 精算：提示額 − ローン残高 ＝ 手元に残る現金
+st.cash += received;
+if (st.cash < 0) { const need = -st.cash, sell = Math.min(Math.max(0, st.invest), need); st.invest -= sell; st.cash += sell; if (st.cash < 0) { st.debt += -st.cash; st.cash = 0; st.everDebt = true; if (st.age >= 65) st.debtInRetire = true; } }
+st.hasHouse = false; st.houseValue = 0; st.houseBuyPrice = 0; st.houseType = ''; st.mortgage = 0; st.mortgageAnnual = 0; st.houseBoughtAge = -1; st.houseDone = false;
+st.happiness = hClamp(st.happiness - 5); // 住み慣れた家への愛着ぶん
+if (st.age <= 76) st.houseRebuyAge = st.age + 2; // 2年後に買い直しの機会が1回だけ来る
+return '家を売却した（提示額' + off.price + '万円 − ローン残高の完済 ＝ 手元に' + received + '万円）。住まいは賃貸に戻り生活費が軽くなる。住み慣れた家との別れで、幸福度が少し下がった。';
 }
 if (kind === 'jobchange') {
 st.jobChangeDone[st.age] = true;
@@ -644,15 +734,10 @@ st.salaryBonus = Math.max(-0.3, st.salaryBonus - 0.15); return '独立の準備�
 st.skill += 25; st.salaryBonus += 0.03; return '今の職場で昇進を狙った。スキルが伸び、年収も少し上がった（+3%）。';
 }
 if (kind === 'house') {
+// v4：まず物件パターンを選ぶ（頭金の支払い方法は続く housepay で選ぶ）
+const t = HOUSE_TYPES.find(x => x.id === choice);
+if (t) { st.pendingHousePay = t.id; return t.name + 'を選んだ。頭金' + t.down + '万円の支払い方法を選ぼう。'; }
 st.houseDone = true;
-if (choice === 'buy_auto' || choice === 'buy_borrow') {
-let paid = 0;
-if (choice === 'buy_borrow') paid = payBorrow(st, HOUSE_DOWN); else { payCost(st, HOUSE_DOWN); paid = HOUSE_DOWN;}
-if (choice === 'buy_borrow' && paid < HOUSE_DOWN) { st.houseDone = false; return '頭金' + HOUSE_DOWN + '万円を用意できず（借入上限の目安＝年収の約1倍まで）、今回は購入を見送った。';}
-st.hasHouse = true; st.houseValue = HOUSE_PRICE; st.mortgage = HOUSE_LOAN; st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS); st.hadMortgage = true;
-st.happiness = hClamp(st.happiness + 10);
-return '住宅を購入した（物件' + HOUSE_PRICE + '万円＝頭金' + HOUSE_DOWN + '万円＋住宅ローン' + HOUSE_LOAN + '万円／年利1.5%・35年・元利均等、年約' + st.mortgageAnnual + '万円＝毎月約' + Math.round(st.mortgageAnnual / 12 * 10) / 10 + '万円。ゲーム内の概算）。住宅が資産に加わり幸福度が上がった。毎年の返済でローン残高が減っていく。';
-}
 return '賃貸でいくことにした。住居費は軽いまま。';
 }
 if (kind === 'car') {
@@ -720,6 +805,7 @@ let salary = st.baseSalary * Math.pow(1 + job.growth, yearsWorked) * (1 + skillS
 const tier = happyTier(st);
 if (tier === 3) salary *= 1.12; else if (tier === 2) salary *= 1.08; else if (tier === 1) salary *= 1.05;
 if (st.freelance) salary *= 0.85 + rng() * 0.4;
+if (st.incomeCutNext) { salary *= 0.9; st.incomeCutNext = false; burnoutNote += '病気の休職明けで、収入が1割ほど減った。'; } // v4：重症の病気の翌年
 if (st.happiness < 30) { if (rng() < 0.25) { salary *= 0.8; burnoutNote = '燃え尽き気味で仕事の効率が落ちた。';}}
 else if (st.happiness < 50) { if (rng() < 0.08) { salary *= 0.9; burnoutNote = '疲れがたまり、仕事の効率が少し落ちた。';}}
 st.lastSalary = Math.round(salary);
@@ -739,6 +825,7 @@ log.push({ type: 'money', text: '住宅ローン返済' + mortgageDue + '万円�
 }
 let free = income - living - mortgageDue;
 log.push({ type: 'money', text: '収入' + income + '万円 − 生活費' + living + '万円' + (mortgageDue? ' − 住宅ローン' + mortgageDue + '万円': '') + ' ＝ 自由に使えるお金 ' + free + '万円。' + burnoutNote});
+if (st.hasHouse) { const hd = fluctuateHouse(st, rng); if (Math.abs(hd) >= 0.05) log.push({ type: 'event', text: '住宅の評価額が' + (hd > 0? '上がり': '下がり') + '、' + Math.round(st.houseValue) + '万円になった（前年比' + (hd > 0? '+': '') + Math.round(hd * 100) + '%・ゲーム内の概算）。売るまでは「含み」の数字です。'}); } // v4：評価額の変動（大きな動きだけ知らせる）
 // 4) 配分
 if (st.debt > 0) { const intr = applyDebtInterest(st); if (intr > 0) log.push({ type: 'warn', text: '借金に利息が付いた（年8%・ゲーム内の概算）：+' + intr + '万円（残高' + st.debt + '万円／借入上限の目安は年収の約1倍 ' + debtCap(st) + '万円）。'});}
 if (free < 0) { const added = payCost(st, -free); st._debtAdded -= added; log.push({ type: 'warn', text: (ph === 'retire'? '年金だけでは足りず、貯金・投資を取り崩してまかなった（取り崩し）。': '支出が収入を上回り、貯金・投資の取り崩しでまかなった。') + (added > 0? ' それでも足りず、借金が' + added + '万円増えた（借金残高 ' + st.debt + '万円）。': '')}); free = 0;}
@@ -753,7 +840,7 @@ if (st.debt > 0) { st.cash += amtInvest;} else { st.invest += amtInvest;}
 const funGain = 10 * (1 - Math.exp(-amtFun / 70)) * (st.route === 'single'? 1.3: 1.0) * (st.married && st.partnerId === 'hobby'? 1.25: 1.0);
 st.happiness = hClamp(st.happiness - 4); gainHappy(st, funGain); // §v3-3/8：増加分に年齢×子どもの係数
 if (st.married) { const floor = st.partnerId === 'relaxed'? 45: 40; if (st.happiness < floor) st.happiness = Math.min(floor, st.happiness + 3);}
-if (st.hasHouse) st.happiness = hClamp(st.happiness + 2); // 持ち家の暮らしの安定（小さな継続プラス）
+if (st.hasHouse) st.happiness = hClamp(st.happiness + houseTypeOf(st).bonus); // 持ち家の暮らしの安定（小さな継続プラス。パターンで差）
 if (st.debt > 0) { st.happiness = hClamp(st.happiness - 2); if (st.lastIncome > 0 && st.debt > st.lastIncome) { st.happiness = hClamp(st.happiness - 3); log.push({ type: 'warn', text: '借金が年収を超え、生活を切り詰めている。幸福度に圧力がかかっている。'});}}
 if (st.route === 'single' && ph!== 'retire' && rng() < 0.12) { st.happiness = hClamp(st.happiness - 6); log.push({ type: 'event', text: 'ふと寂しさを感じる夜があった。幸福度が下がった。'});}
 // 自己投資（現役期＝スキル／定年後＝健康・学び）
@@ -780,11 +867,13 @@ log.push({ type: 'event', text: '\u3010\u51fa\u6765\u4e8b\u3011' + ev.text + res
 delete st._evScale;
 if (st._debtAdded > 0) { log.push({ type: 'warn', text: '出費が資産を上回り、借金が' + st._debtAdded + '万円増えた（借金残高 ' + st.debt + '万円）。'}); st._debtAdded = 0;}
 }
+rollIllness(st, rng, log); // v4：病気イベント（専用ロール）
 // 6) 記録と加齢
 st.choiceThisYear = false;
 st.happinessSum += st.happiness; st.yearsPlayed += 1;
 st.age += 1;
 maybeMarriageOpp(st, rng, log); // 新しい年齢での結婚の機会（確率制・非開示パラメータ含む）
+maybeHouseOffer(st, rng, log); // v4：住宅の買取オファー（確率制）
 st.history.push({ age: st.age, total: totalAssets(st)});
 if (st.age >= 80) st.finished = true;
 return { log, regime: regime.id, rate};
@@ -818,7 +907,7 @@ const crash = Math.min(4, st.crashSurvived * 2);
 return { total: asset + hap + noDebt + lasted + skill + crash + st.familyPts, asset, hap, noDebt, lasted, skill, crash, route: st.familyPts};
 }
 
-const CORE = { REGIMES, JOBS, PATHS, RANKS, PRESETS, RANDOM_EVENTS, RETIRE_EVENTS, PARTNERS, EVENT_POL, rankIndex, inheritAmount, applyReturn, newLife, normalizeLife, livingCost, totalAssets, stepYear, applyFixedChoice, decideTitle, housePoints, ageFactor, skillSalaryBonus, phaseOf, pathById, jobById, partnerById, ROT_EVENTS, currentRotEvent, drawdown, payBorrow, payCost, applyDebtInterest, debtCap, happyTier, pickMixedEvents, crisisFactor, gainHappy, happyAgeFactor, happyGainMul, annuityPayment, childChanceForAge, maybeMarriageOpp, HOUSE_PRICE, HOUSE_DOWN, HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS};
+const CORE = { REGIMES, JOBS, PATHS, RANKS, PRESETS, RANDOM_EVENTS, RETIRE_EVENTS, PARTNERS, EVENT_POL, rankIndex, inheritAmount, applyReturn, newLife, normalizeLife, livingCost, totalAssets, stepYear, applyFixedChoice, decideTitle, housePoints, ageFactor, skillSalaryBonus, phaseOf, pathById, jobById, partnerById, ROT_EVENTS, currentRotEvent, drawdown, payBorrow, payCost, applyDebtInterest, debtCap, happyTier, pickMixedEvents, crisisFactor, gainHappy, happyAgeFactor, happyGainMul, annuityPayment, childChanceForAge, maybeMarriageOpp, HOUSE_PRICE, HOUSE_DOWN, HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS, HOUSE_TYPES, houseTypeById, houseTypeOf, fluctuateHouse, illnessStrike, rollIllness, maybeHouseOffer};
 if (typeof module!== 'undefined' && module.exports) module.exports = CORE;
 
 </script>
@@ -827,6 +916,7 @@ if (typeof module!== 'undefined' && module.exports) module.exports = CORE;
 'use strict';
 const SAVE_KEY = 'investLifeGameV1';
 let G = null;
+let lastChoiceSig = '', choiceScrollArmed = false; // 選択肢が新しく出たときだけ、操作エリア近くへ静かにスクロールするための状態
 function freshState() {
 return { life: null, lineage: [], housePoints: 0, familyName: '',
 mission: null, missionHistory: [], missionNotice: '',
@@ -1114,7 +1204,7 @@ if (!G.lineage.length) { el.innerHTML = '<p class="small">まだ記録はあり�
 let html = '<div class="tree">';
 G.lineage.forEach((rec, i) => {
 html += '<div class="treeNode"><div class="treeGen">第' + rec.gen + '代</div><div><strong>' + rec.name + '</strong>（' + rec.pathName + '→' + rec.jobName + '）<br>' +
-'最終資産 ' + fmt(rec.finalAssets) + '万円' + (rec.mortgageAt80? '（住宅ローン残高' + fmt(rec.mortgageAt80) + '万円を差し引き済み）': '') + '／称号「' + rec.title + '」／' + routeLabel(rec) + '／幸福度 最終' + (rec.finalHappiness != null? Math.round(rec.finalHappiness): '―') + '・平均' + (rec.avgHappiness != null? Math.round(rec.avgHappiness): '―') + '／家格+' + rec.points + 'pt</div></div>';
+'最終資産 ' + fmt(rec.finalAssets) + '万円' + (rec.mortgageAt80? '（住宅ローン残高' + fmt(rec.mortgageAt80) + '万円を差し引き済み）': '') + '／称号「' + rec.title + '」／' + routeLabel(rec) + (rec.wedding? '／💐 結婚式を挙げた': '') + '／幸福度 最終' + (rec.finalHappiness != null? Math.round(rec.finalHappiness): '―') + '・平均' + (rec.avgHappiness != null? Math.round(rec.avgHappiness): '―') + '／家格+' + rec.points + 'pt</div></div>';
 if (i < G.lineage.length - 1) html += '<div class="treeArrow">▼ 相続（約半分）</div>';
 });
 html += '</div><p class="small">家の格：<strong>' + RANKS[rankIdx()].name + '</strong>（累計 ' + G.housePoints + 'pt）／次のランクまで ' + (rankIdx() < RANKS.length - 1? (RANKS[rankIdx() + 1].need - G.housePoints) + 'pt': '―（最高位）') + '</p>';
@@ -1160,6 +1250,10 @@ $('graph').innerHTML = svg;
 // ---- 固定イベント（選択式） ----
 function pendingChoiceFor(st) {
 const ph = phaseOf(st);
+if (st.pendingWedding) return { kind: 'wedding', title: '💐 結婚式をどうする？', text: '結婚が決まりました。式を挙げるかどうかは、二人の門出の形です（数字はゲーム内の概算）。', options: [
+{ key: 'ceremony_auto', label: '結婚式を挙げる（費用250万円・現金→投資取り崩しで払う）', desc: '幸福度が大きく上がります（+25が基本。若いうちほど効きやすい）。家系図に「結婚式を挙げた」と残り、家の格の評価でも小さく加点されます'},
+{ key: 'ceremony_borrow', label: '結婚式を挙げる（費用250万円・不足分は借金で払う）', desc: '幸福度が大きく上がります。借金が増えます（利息 年8%・概算／任意借入の上限は年収の約1倍。用意できない場合は入籍のみになります）'},
+{ key: 'register', label: '入籍のみ（費用 約10万円）', desc: '通常の結婚ボーナス（幸福度+8）。資産を温存できます'}]};
 if (st.pendingMarriage) {
 const p = partnerById(st.pendingMarriage.partnerId);
 const estInc = phaseOf(st) === 'school'? pathById(st.pathId).partIncome: Math.round(st.baseSalary * (1 + skillSalaryBonus(st.skill)) * (1 + (st.salaryBonus || 0))) + (st.sideIncome || 0);
@@ -1171,16 +1265,27 @@ return { kind: 'marriage', title: '💒 結婚の決断（' + st.age + '歳）',
 { key: 'marry', label: 'この人と結婚する', desc: p.name + 'と家庭を持つ。上のカードの数字がそのまま効いてきます'},
 { key: 'decline', label: st.pendingMarriage.final? '見送る（これが最後の機会です）': '今回は見送る', desc: st.pendingMarriage.final? '見送ると独身ルートが確定します（55歳で後継者を選べます）': '次の機会が来るかは分かりません（44歳まで・あと最大' + (5 - st.marriageOpps) + '回）'}]};
 }
+if (st.pendingOffer) {
+const bal = Math.round(st.mortgage || 0);
+return { kind: 'offer', title: '🏡 家の買取オファー（' + st.age + '歳）', text: '「この家を売ってくれませんか」というオファーが届きました。<br>・提示額：<strong>' + fmt(st.pendingOffer.price) + '万円</strong>（現在の評価額 ' + fmt(st.houseValue || 0) + '万円への上乗せ込み）<br>・ローン残高：' + fmt(bal) + '万円（売却時に提示額から完済します）<br>・売却すると手元に残る現金：<strong>' + fmt(st.pendingOffer.price - bal) + '万円</strong><br><span class="small">売ると住まいは賃貸に戻り生活費が軽くなりますが、持ち家の安定ボーナスはなくなります。買い直しの機会は2年後に1回だけ来ます。数字はゲーム内の概算です。</span>', options: [
+{ key: 'sell', label: '売る（手元に ' + fmt(st.pendingOffer.price - bal) + '万円）', desc: 'ローンを完済し、差額が現金になります。住み慣れた家との別れで幸福度が少し下がります'},
+{ key: 'decline', label: '見送る', desc: '何も起きません。今の家で暮らし続けます'}]};
+}
+if (st.pendingHousePay) {
+const t = houseTypeById(st.pendingHousePay);
+const annual = annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS);
+return { kind: 'housepay', title: '🏠 ' + t.name + 'の支払い方法', text: '物件' + fmt(t.price) + '万円＝頭金' + fmt(t.down) + '万円＋住宅ローン' + fmt(t.loan) + '万円（年利1.5%・35年・元利均等／年約' + annual + '万円＝毎月約' + (Math.round(annual / 12 * 10) / 10) + '万円が毎年引かれます）。頭金の支払い方法を選んでください。', options: [
+{ key: 'buy_auto', label: '頭金を払って購入（現金→投資取り崩し）', desc: '住宅資産+' + fmt(t.price) + '万円／ローン残高' + fmt(t.loan) + '万円。幸福度+' + t.happy},
+{ key: 'buy_borrow', label: '頭金を払って購入（不足分は借金で）', desc: '現金・投資を残せますが借金が増えます（利息 年8%・概算／任意借入の上限は年収の約1倍）'},
+{ key: 'cancel', label: 'やっぱり買わない', desc: '物件の選択に戻ります'}]};
+}
 if ([32, 42, 52].includes(st.age) &&!st.jobChangeDone[st.age] && ph === 'work') return { kind: 'jobchange', title: '🔀 転職の好機（' + st.age + '歳）', text: '転職の誘いが来ています。数字はゲーム内の目安です。', options: [
 { key: 'big', label: '大手へ転職', desc: '成功率65%／成功で年収+18%。失敗すると少し疲れます'},
 { key: 'venture', label: 'ベンチャーへ転職', desc: '成功率35%／成功で年収+45%。失敗で年収-8%と疲労'},
 { key: 'specialist', label: '専門職へ転職', desc: st.skill >= 120? 'スキル条件クリア（120以上）。年収+12%・スキル+30が確実': 'スキル120以上が必要（現在 ' + st.skill + '）', disabled: st.skill < 120},
 { key: 'freelance', label: '独立・フリーランス', desc: st.skill >= 80? '準備費用100万円。年収は毎年ぶれる（天井は高い）。結果は運次第（+35%／+5%／-15%）': 'スキル80以上が必要（現在 ' + st.skill + '）', disabled: st.skill < 80},
 { key: 'stay', label: '今の職場で昇進狙い', desc: '確実にスキル+25・年収+3%'}]};
-if (st.age === 38 &&!st.houseDone) return { kind: 'house', title: '🏠 住宅購入の機会（38歳）', text: '物件' + HOUSE_PRICE + '万円＝頭金' + HOUSE_DOWN + '万円＋住宅ローン' + HOUSE_LOAN + '万円（年利1.5%・35年・元利均等／年約' + annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS) + '万円＝毎月約' + (Math.round(annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS) / 12 * 10) / 10) + '万円が毎年引かれます）。家は資産に増え、幸福度も上がります。すべてゲーム内の概算です。', options: [
-{ key: 'buy_auto', label: '購入する（頭金は現金→投資取り崩しで払う）', desc: '住宅資産+' + HOUSE_PRICE + '万円／ローン残高' + HOUSE_LOAN + '万円。暮らしが安定し、次世代に「実家」が残ります'},
-{ key: 'buy_borrow', label: '購入する（頭金は不足分を借金で払う）', desc: '現金・投資を残せますが借金が増えます（利息 年8%・概算／任意借入の上限は年収の約1倍）'},
-{ key: 'rent', label: '賃貸でいく', desc: '住居費は軽いままです'}]};
+if ((st.age === 38 || (st.houseRebuyAge && st.age >= st.houseRebuyAge)) &&!st.houseDone &&!st.hasHouse) return { kind: 'house', title: '🏠 住宅購入の機会（' + st.age + '歳）', text: '物件は3タイプから選べます。価格・頭金・ローン・毎年の返済・幸福度を比べてください（すべてゲーム内の概算）。評価額は毎年少しずつ動きます（売るまでは「含み」の数字です）。', options: HOUSE_TYPES.map(t => { const annual = annuityPayment(t.loan, HOUSE_RATE, HOUSE_YEARS); return { key: t.id, label: t.name + '（' + fmt(t.price) + '万円）', desc: '頭金' + fmt(t.down) + '万円＋ローン' + fmt(t.loan) + '万円／年返済 約' + annual + '万円（毎月約' + (Math.round(annual / 12 * 10) / 10) + '万円）／購入時の幸福度+' + t.happy + '・保有中は毎年+' + t.bonus + '／' + t.volNote }; }).concat([{ key: 'rent', label: '賃貸でいく', desc: '住居費は軽いままです'}]) };
 if (st.age === 43 &&!st.carDone) return { kind: 'car', title: '🚗 車の購入（43歳）', text: '大きな買い物の選択です。', options: [
 { key: 'buy_auto', label: '買う（現金→投資取り崩しで払う・240万円）', desc: '幸福度+6。維持費が少し増えます'},
 { key: 'buy_borrow', label: '買う（不足分は借金で払う・240万円）', desc: '幸福度+6。借金が増えます（利息 年8%・概算）'},
@@ -1217,6 +1322,7 @@ $('statDebt').style.color = st.debt > 0? '#a33b2e': '';
 $('debtInfo').innerHTML = st.debt > 0? '⚠ <strong>借金 ' + fmt(st.debt) + '万円</strong>（利息 年8%・ゲーム内の概算／借入上限の目安は年収の約1倍＝' + fmt(debtCap(st)) + '万円' + (st.lastIncome > 0 && st.debt > st.lastIncome? '／上限超過のため生活を切り詰め中・新規借入不可': '') + '）。借金がある間は投資できず、自由なお金は返済が優先されます。現金があれば下の「繰り上げ返済」も使えます。': '';
 $('repayArea').style.display = st.debt > 0? 'block': 'none';
 $('statHouse').textContent = st.hasHouse? fmt(st.houseValue || HOUSE_PRICE) + '万円': 'なし';
+$('statHouse').parentElement.querySelector('.k').textContent = st.hasHouse? '🏠 住宅 評価額（' + houseTypeOf(st).name + '）': '🏠 住宅（資産）';
 $('statMortgage').textContent = (st.mortgage || 0) > 0? fmt(st.mortgage) + '万円': (st.hasHouse? '完済 🎉': '―');
 $('statMortgage').style.color = (st.mortgage || 0) > 0? '#a33b2e': '';
 $('mortRepayArea').style.display = (st.mortgage || 0) > 0? 'block': 'none';
@@ -1240,9 +1346,16 @@ ca.querySelectorAll('.choiceBtn').forEach(btn => btn.addEventListener('click', (
 const res = applyFixedChoice(G.life, btn.dataset.kind, btn.dataset.key, Math.random);
 G.life._debtAdded = 0;
 G.lastLog = [{ type: 'event', text: '' + res}];
+choiceScrollArmed = true;
 saveGame(true); renderGame();
 }));
 } else ca.style.display = 'none';
+// 選択肢が新しく出たら、ボタンを押した手の流れのまま届くよう、近くまで静かにスクロールする（見えているときは何もしない）
+const choiceSig = pc? pc.kind + '|' + pc.title: '';
+if (pc && choiceSig !== lastChoiceSig) {
+requestAnimationFrame(() => { const r = ca.getBoundingClientRect(); const vh = window.innerHeight || 700; if (r.top < 8 || r.bottom > vh - 8) ca.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+}
+lastChoiceSig = choiceSig;
 $('advanceBtn').disabled =!!pc;
 $('allocSum').textContent = '合計 ' + (G.alloc.save + G.alloc.invest + G.alloc.fun + G.alloc.self) + '%（100%でなくても自動で調整します）';
 ['save', 'invest', 'fun', 'self'].forEach(k => { $('sl_' + k).value = G.alloc[k]; $('sv_' + k).textContent = G.alloc[k] + '%';});
@@ -1254,6 +1367,7 @@ renderMissionPanels();
 function advance() {
 const st = G.life;
 if (!st || st.finished || pendingChoiceFor(st)) return;
+choiceScrollArmed = true;
 const res = stepYear(st, G.alloc, Math.random);
 G.lastLog = res.log;
 saveGame(true);
@@ -1273,7 +1387,7 @@ G.lineage.push({ gen: st.gen, name: st.name, pathName: pathById(st.pathId).name,
 route: st.route, successorLabel: succLabel,
 inheritanceType: st.hasChild? '子ども': ('後継者（' + (succLabel || '未選択') + '）'),
 finalHappiness: Math.round(st.happiness), avgHappiness: Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1)),
-everDebt:!!st.everDebt,
+everDebt:!!st.everDebt, wedding: !!st.wedding, houseTypeName: st.hasHouse? houseTypeOf(st).name: '',
 finalAssets: net, title, points: pts.total, history: st.history, hasHouse: st.hasHouse, houseValue: st.houseValue || 0, mortgageAt80: Math.round(st.mortgage || 0)});
 G.pendingInheritance = inheritAmount(net);
 G.pendingJikka = st.hasHouse;
@@ -1299,7 +1413,7 @@ $('goalCard').innerHTML =
 '<tr><td>ルート</td><td>' + (st.route === 'married'? '結婚ルート': '独身ルート') + '</td></tr>' +
 '<tr><td>家格ポイント</td><td>+' + r.pts.total + 'pt（資産' + r.pts.asset + '／幸福' + r.pts.hap + '／完走' + (r.pts.noDebt + r.pts.lasted) + '／スキル' + r.pts.skill + '／暴落克服' + r.pts.crash + '／家族・社会' + r.pts.route + '）</td></tr>' +
 '<tr><td>家の格</td><td><strong>' + RANKS[rankIdx()].name + '</strong>（累計' + G.housePoints + 'pt）</td></tr>' +
-'<tr><td>住宅（資産）／住宅ローン残高</td><td>' + (st.hasHouse? fmt(st.houseValue || HOUSE_PRICE) + '万円／' + fmt(st.mortgage || 0) + '万円' + ((st.mortgage || 0) > 0? '（残高は最終資産から差し引いて計算済み）': '（完済）'): 'なし') + '</td></tr>' +
+'<tr><td>住宅（資産）／住宅ローン残高</td><td>' + (st.hasHouse? houseTypeOf(st).name + ' 評価額' + fmt(st.houseValue || HOUSE_PRICE) + '万円／' + fmt(st.mortgage || 0) + '万円' + ((st.mortgage || 0) > 0? '（残高は最終資産から差し引いて計算済み）': '（完済）'): 'なし') + '</td></tr>' +
 '<tr><td>次世代への相続</td><td><strong>' + fmt(G.pendingInheritance) + '万円</strong>（最終資産の約半分・ゲーム内の概算）</td></tr></table>' +
 (r.missionName? '<p class="richNote">🎉 今週の家系ミッション達成！「' + r.missionName + '」（家の格 +3pt）</p>': '') +
 (rankIdx() >= 5? '<p class="richNote">🎉 家の格が「富裕」に到達しました！何代もかけて育てた家の到達です。</p>': '');
