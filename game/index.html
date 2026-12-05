@@ -96,6 +96,10 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
     </div>
     <p class="notice">※このゲームの計算はすべて<strong>ゲーム内の概算</strong>です。登場する相場は架空のもので、現実の投資を勧めるものではありません。増減が保証されるものでもありません。</p>
   </div>
+  <div class="card" style="background:#fdf6df">
+    <div class="missionBox"></div>
+    <div class="stampBox" style="margin-top:10px;border-top:1px dashed var(--bronze);padding-top:8px"></div>
+  </div>
   <div class="card">
     <h2 id="genLabel">第1代の人生をはじめます</h2>
     <div id="inheritInfo" class="notice" style="display:none"></div>
@@ -116,6 +120,12 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
     <div id="lineageStart"></div>
   </div>
   <div class="card">
+    <h2>🏅 家系ミッションの記録</h2>
+    <div class="missionHistoryBox"></div>
+    <h3 style="margin-top:14px">📖 ぱぐおの日誌（今日のひとこと）</h3>
+    <div class="stampJournalBox"></div>
+  </div>
+  <div class="card">
     <h2>💾 データとあいことば</h2>
     <p class="saveMsg"></p>
     <div class="aikotobaBox">
@@ -134,6 +144,10 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
   <div class="card">
     <div id="statusHead"></div>
     <div class="board" id="board" style="margin-top:10px"></div>
+  </div>
+  <div class="card" style="background:#fdf6df">
+    <div class="missionBox"></div>
+    <div class="stampBox" style="margin-top:10px;border-top:1px dashed var(--bronze);padding-top:8px"></div>
   </div>
   <div class="card">
     <div class="stats">
@@ -190,6 +204,12 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
     <div id="lineageGame"></div>
   </div>
   <div class="card">
+    <h2>🏅 家系ミッションの記録</h2>
+    <div class="missionHistoryBox"></div>
+    <h3 style="margin-top:14px">📖 ぱぐおの日誌（今日のひとこと）</h3>
+    <div class="stampJournalBox"></div>
+  </div>
+  <div class="card">
     <h2>💾 データとあいことば</h2>
     <p class="saveMsg"></p>
     <div class="aikotobaBox">
@@ -205,6 +225,10 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
 
 <!-- ゴール画面 -->
 <section id="screenGoal" style="display:none">
+  <div class="card" style="background:#fdf6df">
+    <div class="missionBox"></div>
+    <div class="stampBox" style="margin-top:10px;border-top:1px dashed var(--bronze);padding-top:8px"></div>
+  </div>
   <div class="card">
     <h2>🎓 80歳——人生のゴール</h2>
     <div id="goalCard"></div>
@@ -222,6 +246,12 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
   <div class="card">
     <h2>🏠 家系図</h2>
     <div id="lineageGoal"></div>
+  </div>
+  <div class="card">
+    <h2>🏅 家系ミッションの記録</h2>
+    <div class="missionHistoryBox"></div>
+    <h3 style="margin-top:14px">📖 ぱぐおの日誌（今日のひとこと）</h3>
+    <div class="stampJournalBox"></div>
   </div>
   <div class="card">
     <h2>💾 データとあいことば</h2>
@@ -346,7 +376,7 @@ cash: opts.startCash || 0, invest: 0, debt: 0, careShield: 0,
 happiness: 55, skill: path.skillStart, salaryBonus: 0,
 route: 'undecided', married: false, childFromAge: -1, childUntilAge: -1, familyPts: 0,
 partnerId: '', partnerIncome: 0, partnerLiving: 0, childPlanned: false, hasChild: false, childBornAge: -1,
-houseValue: 0, mortgage: 0, mortgageAnnual: 0, _debtAdded: 0,
+houseValue: 0, mortgage: 0, mortgageAnnual: 0, hadMortgage: false, _debtAdded: 0,
 pendingMarriage: null, marriageOpps: 0, lastOppAge: -99, lastOppPartnerId: '', marriageAge: -1, childChance: 0,
 marriageTries: 0, successorDone: false, lastIncome: 0, sideIncome: 0, freelance: false,
 carDone: false, businessDone: false, rankIdxAtStart: rankIdx, carOwned: false, rotNextAge: 27, rotDone: {}, choiceThisYear: false,
@@ -361,7 +391,7 @@ finished: false
 function normalizeLife(st) { // v1セーブ互換：新フィールドに既定値を補う
 if (!st || typeof st !== 'object') return st;
 const d = { partnerId: '', partnerIncome: 0, partnerLiving: 0, childPlanned: false, hasChild: false, childBornAge: -1,
-houseValue: 0, mortgage: 0, mortgageAnnual: 0, _debtAdded: 0, pendingMarriage: null, marriageOpps: 0, lastOppAge: -99, lastOppPartnerId: '', marriageAge: -1, childChance: 0,
+houseValue: 0, mortgage: 0, mortgageAnnual: 0, hadMortgage: false, _debtAdded: 0, pendingMarriage: null, marriageOpps: 0, lastOppAge: -99, lastOppPartnerId: '', marriageAge: -1, childChance: 0,
 marriageTries: 0, successorDone: false, lastIncome: 0, sideIncome: 0, freelance: false, carDone: false, businessDone: false, rankIdxAtStart: 0, carOwned: false, rotNextAge: (st.age || 20) + 1, rotDone: {}, choiceThisYear: false, careShield: 0, salaryBonus: 0, familyPts: 0, successorType: '', scamDone: false, houseDone: false,
 jobChangeDone: {}, history: [{ age: st.age || 20, total: 0}], happinessSum: st.happiness || 55, yearsPlayed: 0, crashSurvived: 0,
 everDebt: false, debtInRetire: false, retired: false, pension: 0, lastSalary: 0, hasHouse: false, jikkaKept: false, skill: 0, debt: 0, cash: 0, invest: 0};
@@ -370,6 +400,7 @@ if (st.hasChild === false && st.childFromAge >= 0 && st.age >= st.childFromAge) 
 if (st.hasChild && st.childFromAge >= 0) st.childUntilAge = st.childFromAge + 20; // 同居期間は約20年（v3）
 if (st.hasHouse && !st.houseValue) { st.houseValue = HOUSE_PRICE; st.mortgage = 0; st.mortgageAnnual = 0;} // v2の一括払い住宅は資産化して引き継ぐ（ローンなし扱い）
 if (st.mortgage > 0 && !st.mortgageAnnual) st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS);
+if (st.mortgageAnnual > 0) st.hadMortgage = true; // ローンを組んだことがある（完済ミッション判定用。v2一括払い住宅は mortgageAnnual=0 のまま）
 if (st.age >= 45 && !st.married && st.route === 'undecided') st.route = 'single'; // 結婚の機会の窓（〜44歳）を過ぎた旧セーブ
 if (st.married && st.marriageAge < 0) st.marriageAge = Math.max(20, st.age - 1);
 if (st.married && !st.partnerId) { st.partnerId = 'stable'; st.partnerIncome = 110; st.partnerLiving = 125;}
@@ -618,7 +649,7 @@ if (choice === 'buy_auto' || choice === 'buy_borrow') {
 let paid = 0;
 if (choice === 'buy_borrow') paid = payBorrow(st, HOUSE_DOWN); else { payCost(st, HOUSE_DOWN); paid = HOUSE_DOWN;}
 if (choice === 'buy_borrow' && paid < HOUSE_DOWN) { st.houseDone = false; return '頭金' + HOUSE_DOWN + '万円を用意できず（借入上限の目安＝年収の約1倍まで）、今回は購入を見送った。';}
-st.hasHouse = true; st.houseValue = HOUSE_PRICE; st.mortgage = HOUSE_LOAN; st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS);
+st.hasHouse = true; st.houseValue = HOUSE_PRICE; st.mortgage = HOUSE_LOAN; st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS); st.hadMortgage = true;
 st.happiness = hClamp(st.happiness + 10);
 return '住宅を購入した（物件' + HOUSE_PRICE + '万円＝頭金' + HOUSE_DOWN + '万円＋住宅ローン' + HOUSE_LOAN + '万円／年利1.5%・35年・元利均等、年約' + st.mortgageAnnual + '万円＝毎月約' + Math.round(st.mortgageAnnual / 12 * 10) / 10 + '万円。ゲーム内の概算）。住宅が資産に加わり幸福度が上がった。毎年の返済でローン残高が減っていく。';
 }
@@ -698,6 +729,7 @@ income = st.lastSalary + spouseIncome(st) + (st.sideIncome || 0); st.lastIncome 
 const living = livingCost(st);
 let mortgageDue = 0;
 if ((st.mortgage || 0) > 0) {
+st.hadMortgage = true;
 if (!st.mortgageAnnual) st.mortgageAnnual = annuityPayment(HOUSE_LOAN, HOUSE_RATE, HOUSE_YEARS);
 const interest = Math.round(st.mortgage * HOUSE_RATE);
 mortgageDue = Math.min(st.mortgage + interest, st.mortgageAnnual);
@@ -797,6 +829,7 @@ const SAVE_KEY = 'investLifeGameV1';
 let G = null;
 function freshState() {
 return { life: null, lineage: [], housePoints: 0, familyName: '',
+mission: null, missionHistory: [], missionNotice: '',
 pendingInheritance: 0, pendingJikka: false,
 alloc: { save: 35, invest: 35, fun: 15, self: 15}, preset: 'balance',
 goalAppliedFor: null, lastLog: []};
@@ -825,6 +858,134 @@ const band = days <= 1? '1': (days <= 6? '2-6': (days <= 29? '7-29': '30+'));
 gaEvent('return_visit', { days_since_band: band });
 }
 if (last !== today) { meta.lastPlayed = today; saveMeta(meta); }
+}
+// ---- 今週の家系ミッション（週替わり・月曜はじまり JST／全員同じ週は同じミッション） ----
+const MISSIONS = [
+{ id: 'finish', name: '1人生を完走する（80歳に到達）'},
+{ id: 'happy150', name: '平均幸福度150以上で完走する'},
+{ id: 'nodebt', name: '借金残高ゼロで完走する'},
+{ id: 'mortgage', name: '住宅ローンを完済した人生を終える'},
+{ id: 'gen3', name: '3世代目に到達する'},
+{ id: 'net5000', name: '純資産5,000万円以上で完走する'},
+{ id: 'married', name: '結婚した人生を完走する'},
+{ id: 'inherit', name: '家を継いで次世代を始める'}
+];
+function currentWeek(nowMs) { // JSTの月曜〜日曜。key=その週の月曜の日付、label=木曜基準の「○年○月第○週」
+const t = (nowMs == null? Date.now(): nowMs) + 9 * 3600 * 1000;
+const dayNum = Math.floor(t / 86400000);
+const dowMon = (((dayNum + 3) % 7) + 7) % 7; // 0=月曜（1970-01-01は木曜）
+const mondayNum = dayNum - dowMon;
+const mon = new Date(mondayNum * 86400000);
+const thu = new Date((mondayNum + 3) * 86400000);
+return { key: mon.toISOString().slice(0, 10), index: Math.floor(mondayNum / 7),
+label: thu.getUTCFullYear() + '年' + (thu.getUTCMonth() + 1) + '月第' + (Math.floor((thu.getUTCDate() - 1) / 7) + 1) + '週'};
+}
+function missionForWeek(w) { return MISSIONS[((w.index % MISSIONS.length) + MISSIONS.length) % MISSIONS.length];}
+function ensureMission() { // 週が変わっていたら今週のミッションに切り替える（履歴は残す）。変わったら true
+if (!G) return false;
+const w = currentWeek();
+if (!G.mission || G.mission.weekKey !== w.key) {
+const m = missionForWeek(w);
+G.mission = { weekKey: w.key, weekLabel: w.label, missionId: m.id, done: false};
+G.missionNotice = '';
+return true;
+}
+return false;
+}
+function completeMission() { // 達成処理：履歴に記録＋家の格 +3pt（週1回）＋GA4。達成したミッション名を返す
+ensureMission();
+if (!G.mission || G.mission.done) return null;
+const m = MISSIONS.find(x => x.id === G.mission.missionId) || missionForWeek(currentWeek());
+G.mission.done = true;
+if (!Array.isArray(G.missionHistory)) G.missionHistory = [];
+G.missionHistory.push({ week: G.mission.weekLabel, weekKey: G.mission.weekKey, missionId: m.id, name: m.name});
+G.housePoints += 3;
+G.missionNotice = '🎉 今週の家系ミッション達成！「' + m.name + '」家の格 +3pt';
+gaEvent('weekly_mission_complete', { mission_id: m.id, week: G.mission.weekLabel});
+return m.name;
+}
+function checkGoalMissions(st, net) { // ゴール処理時点の判定（完走系ミッション）
+if (!G.mission || G.mission.done) return null;
+const avgH = st.happinessSum / Math.max(1, st.yearsPlayed + 1);
+let ok = false;
+const id = G.mission.missionId;
+if (id === 'finish') ok = true;
+else if (id === 'happy150') ok = avgH >= 150;
+else if (id === 'nodebt') ok = st.debt <= 0;
+else if (id === 'mortgage') ok = !!(st.hasHouse && st.hadMortgage && (st.mortgage || 0) <= 0);
+else if (id === 'net5000') ok = net >= 5000;
+else if (id === 'married') ok = st.route === 'married';
+return ok? completeMission(): null;
+}
+function checkStartMissions(st) { // 世代開始時点の判定（到達系ミッション）
+if (!G.mission || G.mission.done) return null;
+if (G.mission.missionId === 'gen3' && st.gen >= 3) return completeMission();
+if (G.mission.missionId === 'inherit' && st.gen >= 2) return completeMission();
+return null;
+}
+// ---- 今日のひとこと（日替わりスタンプ：数字効果なし・記録だけ。meta キーに保存） ----
+const STAMP_LINES = [
+'おはよう。今日も来てくれてありがとう。人生は長いから、あせらず一歩ずつだよ。',
+'小さな一歩でも、毎日積み重なると大きな道になるんだ。',
+'雨の日は雨の日なりに。お茶でも飲んで、ゆっくりいこう。',
+'今日の自分を、昨日の自分と比べなくていいんだよ。比べるなら、未来の自分とね。',
+'家族の笑顔が一番の財産だと思うなあ。',
+'疲れたら休むのも大事な仕事のうちだよ。',
+'備えがあると、心にも余裕が生まれるんだ。',
+'うまくいかない日もある。でも、それも人生の大事な1ページだよ。',
+'今日できたことを一つ数えてみよう。それだけで十分えらい。',
+'お金は道具。何のために使うかを考えるのが楽しいんだ。',
+'若い頃の経験は、年を取ってから効いてくることが多いんだよ。',
+'誰かと比べるより、自分のペースで進むのが一番の近道だと思うな。',
+'笑う門には福来る、って本当だと思う。今日も笑っていこう。',
+'大事なのは続けること。完璧じゃなくていいんだ。',
+'今日のごはんは美味しかった？そういう小さな幸せを大切にね。',
+'困ったときは一人で抱え込まないで。誰かに頼るのも力だよ。',
+'季節の移り変わりを楽しめる心の余裕を持ちたいね。',
+'貯めることも、使うことも、どっちも人生の一部だよ。',
+'失敗は終わりじゃなくて、次への材料だよ。',
+'今日会えたことに感謝。一期一会ってやつだね。',
+'焦らなくて大丈夫。木も一気には大きくならないからね。',
+'自分を大事にすることが、家族を大事にする第一歩だよ。',
+'明日のことは明日考えよう。今日は今日を生きよう。',
+'小さな約束を守ることが、大きな信頼につながるんだ。',
+'たまには空を見上げてみて。気持ちが少し軽くなるよ。',
+'続けてきた日々は、ちゃんと君の力になってるよ。',
+'健康が何よりの資本だね。体をいたわってね。',
+'今日も一日おつかれさま。明日もここで待ってるよ。'
+];
+function stampIndexFor(dateStr) { let h = 0; for (let i = 0; i < dateStr.length; i++) h = (h * 31 + dateStr.charCodeAt(i)) >>> 0; return h % STAMP_LINES.length;}
+function ensureTodayStamp() { // 今日の分がなければ記録する（同日に何度開いても1つだけ）
+const meta = loadMeta();
+const today = jstTodayStr();
+if (!meta.stamps || typeof meta.stamps !== 'object') meta.stamps = {};
+if (!(today in meta.stamps)) { meta.stamps[today] = stampIndexFor(today); saveMeta(meta);}
+return meta;
+}
+function fmtDateJp(s) { const p = String(s).split('-'); if (p.length !== 3) return s; return p[0] + '年' + parseInt(p[1], 10) + '月' + parseInt(p[2], 10) + '日';}
+function renderMissionPanels() { // ミッションパネル・今日のひとこと・達成履歴・日誌を全画面分まとめて描く
+if (!G) return;
+if (ensureMission()) saveGame(true);
+const m = MISSIONS.find(x => x.id === G.mission.missionId) || missionForWeek(currentWeek());
+let html = '<strong>🎯 今週の家系ミッション</strong> <span class="small">（' + G.mission.weekLabel + '）</span><br>' +
+'<span style="font-size:15px">' + m.name + '</span><br>状態：' + (G.mission.done? '<strong style="color:#5a6e46">達成済み 🎉</strong>': '挑戦中') +
+'<br><span class="small">達成で家の格 +3pt（週に1回だけ）。できなくてもペナルティはありません。</span>';
+if (G.missionNotice) html += '<div class="notice" style="margin-top:6px">' + G.missionNotice + '</div>';
+document.querySelectorAll('.missionBox').forEach(el => { el.innerHTML = html;});
+const meta = loadMeta();
+const today = jstTodayStr();
+const stamps = (meta.stamps && typeof meta.stamps === 'object')? meta.stamps: {};
+const tIdx = (today in stamps)? stamps[today]: stampIndexFor(today);
+const sHtml = '<strong>📖 今日のひとこと</strong> <span class="small">（' + fmtDateJp(today) + '）</span><br>「' + STAMP_LINES[tIdx % STAMP_LINES.length] + '」<span class="small"> ― 案内役のぱぐお</span><br><span class="small">その日の言葉は下の「ぱぐおの日誌」に残ります。</span>';
+document.querySelectorAll('.stampBox').forEach(el => { el.innerHTML = sHtml;});
+let hHtml;
+if (Array.isArray(G.missionHistory) && G.missionHistory.length) {
+hHtml = G.missionHistory.slice().reverse().map(h => '<div class="log log-event">🏅 ' + h.week + '：' + h.name + '（家の格 +3pt）</div>').join('');
+} else hHtml = '<p class="small">まだ達成記録はありません。今週のミッションを達成すると、ここに刻まれます。</p>';
+document.querySelectorAll('.missionHistoryBox').forEach(el => { el.innerHTML = hHtml;});
+const days = Object.keys(stamps).sort().reverse();
+const jHtml = days.length? days.map(d => '<div class="log">' + fmtDateJp(d) + '：' + STAMP_LINES[stamps[d] % STAMP_LINES.length] + '</div>').join(''): '<p class="small">まだ日誌はありません。ゲームを開いた日に、ぱぐおのひとことが残ります。</p>';
+document.querySelectorAll('.stampJournalBox').forEach(el => { el.innerHTML = jHtml;});
 }
 // play_5min は「その人生の開始から5分」で人生ごとに1回。人生が始まるたびに張り直す
 function armPlay5min(lifeId) {
@@ -919,6 +1080,7 @@ div.innerHTML = '<input type="radio" name="path" value="' + p.id + '"' + (locked
 wrap.appendChild(div);
 });
 renderLineage($('lineageStart'));
+renderMissionPanels();
 }
 function startLife() {
 const name = $('nameInput').value.trim() || ((G.lineage.length + 1) + '代目');
@@ -934,6 +1096,8 @@ const scamAge = 42 + Math.floor(Math.random() * 10);
 const st = newLife({ gen: G.lineage.length + 1, name, pathId: pathEl.value, startCash, scamAge, rankIdx: rankIdx(), jikkaKept});
 st.id = 'gen' + st.gen + '-' + Date.now();
 G.life = st; G.pendingInheritance = 0; G.pendingJikka = false; G.lastLog = [{ type: 'event', text: '' + st.age + '歳、進路「' + pathById(st.pathId).name + '」を選んだ。'}];
+const startMissionName = checkStartMissions(st);
+if (startMissionName) G.lastLog.unshift({ type: 'event', text: '🎉 今週の家系ミッション達成！「' + startMissionName + '」家の格 +3pt'});
 gaEvent('life_start', { generation: st.gen });
 gaEvent('game_start', { generation: st.gen });
 armPlay5min(st.id);
@@ -1085,6 +1249,7 @@ $('allocSum').textContent = '合計 ' + (G.alloc.save + G.alloc.invest + G.alloc
 document.querySelectorAll('.presetBtn').forEach(b => b.classList.toggle('active', b.dataset.preset === G.preset));
 $('logArea').innerHTML = G.lastLog.map(l => '<div class="log log-' + l.type + '">' + l.text + '</div>').join('');
 renderLineage($('lineageGame'));
+renderMissionPanels();
 }
 function advance() {
 const st = G.life;
@@ -1112,8 +1277,9 @@ everDebt:!!st.everDebt,
 finalAssets: net, title, points: pts.total, history: st.history, hasHouse: st.hasHouse, houseValue: st.houseValue || 0, mortgageAt80: Math.round(st.mortgage || 0)});
 G.pendingInheritance = inheritAmount(net);
 G.pendingJikka = st.hasHouse;
+const goalMissionName = checkGoalMissions(st, net);
 G.goalAppliedFor = st.id;
-G.goalResult = { title, pts, net};
+G.goalResult = { title, pts, net, missionName: goalMissionName};
 saveGame(true);
 gaEvent('life_complete', { generation: st.gen, final_assets_band: assetBand(net), happiness_band: happyBand(Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1))) });
 }
@@ -1135,6 +1301,7 @@ $('goalCard').innerHTML =
 '<tr><td>家の格</td><td><strong>' + RANKS[rankIdx()].name + '</strong>（累計' + G.housePoints + 'pt）</td></tr>' +
 '<tr><td>住宅（資産）／住宅ローン残高</td><td>' + (st.hasHouse? fmt(st.houseValue || HOUSE_PRICE) + '万円／' + fmt(st.mortgage || 0) + '万円' + ((st.mortgage || 0) > 0? '（残高は最終資産から差し引いて計算済み）': '（完済）'): 'なし') + '</td></tr>' +
 '<tr><td>次世代への相続</td><td><strong>' + fmt(G.pendingInheritance) + '万円</strong>（最終資産の約半分・ゲーム内の概算）</td></tr></table>' +
+(r.missionName? '<p class="richNote">🎉 今週の家系ミッション達成！「' + r.missionName + '」（家の格 +3pt）</p>': '') +
 (rankIdx() >= 5? '<p class="richNote">🎉 家の格が「富裕」に到達しました！何代もかけて育てた家の到達です。</p>': '');
 renderGraph(st);
 $('graphGoalWrap').style.display = 'block';
@@ -1142,6 +1309,7 @@ $('graphGoal').innerHTML = $('graph').innerHTML;
 const share = '第' + st.gen + '代 ' + st.name + 'の人生：最終資産' + fmt(r.net) + '万円／平均幸福度' + Math.round(st.happinessSum / Math.max(1, st.yearsPlayed + 1)) + '／称号「' + r.title + '」／家の格「' + RANKS[rankIdx()].name + '」 #ぱぐお';
 $('shareText').value = share;
 renderLineage($('lineageGoal'));
+renderMissionPanels();
 }
 
 // ---- 結果シェア（画像保存・X） ----
@@ -1220,6 +1388,8 @@ try { window.open(intent, '_blank', 'noopener'); } catch (e) {}
 // ---- 初期化 ----
 function init() {
 G = loadGame() || freshState();
+if (ensureMission()) saveGame(true);
+ensureTodayStamp();
 checkReturnVisit();
 $('startBtn').addEventListener('click', startLife);
 $('advanceBtn').addEventListener('click', advance);
@@ -1281,7 +1451,7 @@ const ta = b.closest('.aikotobaBox').querySelector('.aikotobaIn');
 try {
 const data = decodeAikotoba(ta.value);
 if (!confirm('現在のデータを、あいことばの内容で上書きします。よろしいですか？')) return;
-G = data; saveGame(true);
+G = data; ensureMission(); saveGame(true);
 if (G.life &&!G.life.finished) renderGame(); else if (G.life && G.life.finished) showGoal(); else renderStart();
 showSaveMsg('あいことばから復元しました。', false);
 } catch (e) { showSaveMsg('⚠ あいことばの読み込みに失敗しました：' + e.message, true);}
