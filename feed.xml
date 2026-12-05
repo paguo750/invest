@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:06:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:18:00 +0900</lastBuildDate>
     <item>
       <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
@@ -33,6 +33,20 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
       <description>ミシガン大学が4日に公表した12月の消費者態度指数（速報値）は55.7だった。11月の確報値51.5から4.2ポイントの上昇で、市場予想の53.2程度を上回った。2月以来の高水準となる。内訳では期待指数が58.8へ大きく上がった一方、現況指数は50.8と予想の53.1を下回った。1年先のインフレ期待は3.5％へ低下している。</description>
+    </item>
+    <item>
+      <title>イーサリアムは23時現在1300ドル台　2023年1月以来の安値圏まで下落</title>
+      <link>https://invest.pug-o.jp/news/ethereum-2310-1300-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ethereum-2310-1300-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 +0900</pubDate>
+      <description>暗号資産取引所コインベースでは、イーサリアムが一時1313.14ドルまで下落し、2023年1月9日以来の安値を付けたとThe Defiantが伝えた。レンディングサービスAaveでは、約3万5000ETH相当の担保が強制清算されたと報じられている。Finnhubの集計では23時7分時点で1300.56ドルで推移しており、5日の値動きは高値1597.87ドル、安値1243.20ドルで、前日終値と比べ</description>
+    </item>
+    <item>
+      <title>ビットコインは23時現在4万3200ドル台　夜に4万1000ドル台まで下げ安値を更新</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-2310-43200-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-2310-43200-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 +0900</pubDate>
+      <description>日本時間5日21時台、ビットコインは下げを速め、一時4万1000ドル台まで下落した。朝に付けた安値4万1666ドルを下回り、約3年ぶりの安値をさらに更新した形となった。その後は持ち直し、Finnhubの集計では23時10分時点で4万3200ドル台で推移している。5日の値動きは高値5万2194ドル、安値4万832ドル87セントで、前日終値と比べた下落率は17.09％となっている。</description>
     </item>
     <item>
       <title>日経平均は週間で1233円高の5万9944円　2週続伸も週末は1665円安で6万円割れ</title>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-jobless-claims-181k-1969-low-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
       <description>米労働省が3日に発表した11月28日までの週の新規失業保険申請件数（季節調整済み）は、前週比1万件減の18万1000件となった。1969年5月以来、57年ぶりの低水準で、ロイターは労働市場が引き続き底堅く推移していることを示唆する内容だと伝えている。ただ、今回の統計期間には感謝祭の祝日が含まれており、申請件数は祝日前後で変動しやすい点には注意が必要だとしている。一方、失業保険の継続受給者数は173</description>
-    </item>
-    <item>
-      <title>エヌビディアのフアンCEO、米上院銀行委で公開証言　機密情報の提供を改めて否定</title>
-      <link>https://invest.pug-o.jp/news/nvidia-huang-senate-testimony-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nvidia-huang-senate-testimony-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:00 +0900</pubDate>
-      <description>米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は3日、米上院銀行委員会の公聴会で証言した。公開の場で証言するのは初めてとなる。フアン氏は冒頭陳述で、不倫関係にあった中国人実業家について中国のスパイとは考えておらず、機密情報を渡したとも認識していないと改めて主張した。公聴会では、先端半導体が中国に流出した疑いへの関与も追及された。</description>
-    </item>
-    <item>
-      <title>米ビットコイン現物ETF、12月2日に1.9億ドルの純流入　10営業日続いた流出に歯止め</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-etf-inflow-dec2-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-etf-inflow-dec2-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:00 +0900</pubDate>
-      <description>米国のビットコイン現物ETFは12月2日、約1億9024万ドルの純流入となった。資金の純流入は10営業日ぶりで、それまでの10営業日では合計約41億8000万ドルの資金が流出していた。ブラックロックのIBITが約2億2147万ドルの流入を集めた一方、フィデリティのFBTCなどは流出が続いた。ビットコインの価格自体は3日に5万ドル台前半まで下落している。</description>
     </item>
   </channel>
 </rss>

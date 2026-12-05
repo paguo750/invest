@@ -42,10 +42,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://invest.pug-o.jp/game/about/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://invest.pug-o.jp/tools/portfolio.html</loc>
     <priority>0.8</priority>
   </url>
@@ -4697,6 +4693,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-2310-43200-dec5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/ethereum-2310-1300-dec5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.5</priority>
@@ -4838,6 +4844,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/仮想通貨.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/仮想通貨相場.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.5</priority>
   </url>
