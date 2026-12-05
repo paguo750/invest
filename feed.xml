@@ -5,7 +5,7 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:51:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:14:00 +0900</lastBuildDate>
     <item>
       <title>ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</title>
       <link>https://invest.pug-o.jp/news/bitcoin-0705-48400-dec5.html</link>
@@ -33,6 +33,27 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/us-michigan-sentiment-557-dec5.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0900</pubDate>
       <description>ミシガン大学が4日に公表した12月の消費者態度指数（速報値）は55.7だった。11月の確報値51.5から4.2ポイントの上昇で、市場予想の53.2程度を上回った。2月以来の高水準となる。内訳では期待指数が58.8へ大きく上がった一方、現況指数は50.8と予想の53.1を下回った。1年先のインフレ期待は3.5％へ低下している。</description>
+    </item>
+    <item>
+      <title>日経平均は週間で1233円高の5万9944円　2週続伸も週末は1665円安で6万円割れ</title>
+      <link>https://invest.pug-o.jp/news/nikkei-weekly-recap-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-weekly-recap-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 +0900</pubDate>
+      <description>今週（11月30日〜12月4日）の日経平均株価は、前週末比1233円62銭高の5万9944円73銭で取引を終えた。週初からAI・半導体関連株を中心に買いが先行し、11月16日以来の6万円台を回復したが、週末の4日は前日比1665円17銭（2.70％）安と7営業日ぶりに反落し、1週間ぶりに6万円を割り込んだ。4日のTOPIXは69.08ポイント安の3916.37だった。ドル円は4日17時時点で1ドル</description>
+    </item>
+    <item>
+      <title>消費税減税はインフレ加速の恐れ　黒田前日銀総裁が指摘、日銀の追加利上げ要因に</title>
+      <link>https://invest.pug-o.jp/news/kuroda-consumption-tax-cut-inflation-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/kuroda-consumption-tax-cut-inflation-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 +0900</pubDate>
+      <description>黒田東彦前日銀総裁は5日までに共同通信のインタビューに応じ、現在の日本経済について円安や原油高で物価が上昇しているとして「政策金利を上げていくことは正しい」と述べ、利上げの継続を支持した。あわせて飲食料品の消費税減税については、消費が刺激されてかえってインフレが加速する恐れがあると指摘した。食品の消費税率を1％に引き下げると「消費が増え、インフレになる」とし、需要増を相殺する代替増税などの対策が示</description>
+    </item>
+    <item>
+      <title>ビットコインは19時現在4万4900ドル台　安値4万2000ドルから持ち直し時価総額1兆ドル台に</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-1910-44900-dec5.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1910-44900-dec5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 +0900</pubDate>
+      <description>Finnhubの集計では、ビットコインは日本時間5日19時10分時点で4万4884ドル前後で推移している。5日の値動きは高値5万2762ドル、安値4万2000ドルで、前日終値と比べた下落率は11.18％となっている。未明に5万ドルを割り込んだ後は4万1000ドル台まで下げる場面があったが、その後は4万4000ドル台での推移が続き、時価総額は1.02兆ドルとなっている。</description>
     </item>
     <item>
       <title>ビットコインは15時現在4万4600ドル台　朝の急落後は4万4000ドル台で推移</title>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-etf-inflow-dec2-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 03:00:00 +0900</pubDate>
       <description>米国のビットコイン現物ETFは12月2日、約1億9024万ドルの純流入となった。資金の純流入は10営業日ぶりで、それまでの10営業日では合計約41億8000万ドルの資金が流出していた。ブラックロックのIBITが約2億2147万ドルの流入を集めた一方、フィデリティのFBTCなどは流出が続いた。ビットコインの価格自体は3日に5万ドル台前半まで下落している。</description>
-    </item>
-    <item>
-      <title>米11月ISM非製造業景況指数は55.8　新規受注は約5年ぶりの高水準、雇用は縮小に転じる</title>
-      <link>https://invest.pug-o.jp/news/us-ism-services-nov-558-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-ism-services-nov-558-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:00 +0900</pubDate>
-      <description>米供給管理協会（ISM）が3日に発表した11月の非製造業購買担当者景気指数（PMI）は55.8と、10月の54.5から上昇した。内訳では新規受注指数が61.9と、2021年12月以来の高水準となった。一方で雇用指数は48.9と、10月の51.4から低下して縮小圏に入った。投入価格指数は68.5と、10月の73.0から低下したものの高止まりしている。</description>
-    </item>
-    <item>
-      <title>片山財務相とベッセント米財務長官がオンライン会談　為替動向に高い警戒感で連携、急激な円安には「果断な措置」</title>
-      <link>https://invest.pug-o.jp/news/katayama-bessent-fx-talks-result-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/katayama-bessent-fx-talks-result-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:00 +0900</pubDate>
-      <description>片山さつき財務相は3日夜、ベッセント米財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致した。会談は日本時間23時ごろから約25分間行われた。片山氏は会談後の取材で、急激で一方的な円安の進行には「果断な措置を取る」と述べた。ドル円は2日の海外市場で一時161円47銭まで上昇し、約4カ月ぶりのドル高・円安水準を付けていた。</description>
-    </item>
-    <item>
-      <title>ビットコインは23時現在5万2100ドル台　日中安値5万100ドルから持ち直す</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-2310-52100-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-2310-52100-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 23:00:00 +0900</pubDate>
-      <description>日本時間23時10分時点でビットコインは5万2114ドル前後で推移している。19時時点の5万423ドル前後からは1700ドル近く値を戻し、この日の安値5万100ドルからの反発が続いている。CoinDeskは、ビットコインが平均取得価格の目安とされる5万2900ドルを下回ったと伝えている。今週のビットコインは9週連続の週間下落となる見通しだと、同メディアは報じている。</description>
     </item>
   </channel>
 </rss>
