@@ -5,7 +5,28 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:14:00 +0900</lastBuildDate>
+    <item>
+      <title>ドル円は160円70銭台で週末入り　米雇用統計の予想外の減少でドル売り、米10年債利回りも低下</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-ny-dec5-16070-dec6.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-ny-dec5-16070-dec6.html</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+      <description>4日のニューヨーク外国為替市場で、円相場は1ドル＝160円70〜80銭で引けた。前日比で14銭の円高・ドル安だった。11月の米雇用統計で非農業部門雇用者数が前月比6000人減と、市場予想の9万人増に反して減少したことが分かると、米長期金利の低下とともにドル売りが広がった。発表前には一時161円17銭までドル高が進んでいたが、発表後は一時160円38銭までドル安が進んだ。</description>
+    </item>
+    <item>
+      <title>ビットコインは6時現在4万3200ドル台　5日は一時4万800ドル台まで下げ、1日で11.4％安</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-0610-43200-dec6.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-0610-43200-dec6.html</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+      <description>Finnhubの集計では、ビットコインは日本時間12月6日5時58分時点で4万3224.02ドルで推移している。23時時点の4万3200ドル台とほぼ同じ水準で、夜間の急落からは下げ止まった形だ。ただ、12月5日（協定世界時）の1日では始値4万8786.07ドルから4万3224ドルまで下げ、下落率は11.40％に達した。日中の安値は4万832.87ドルだった。ビットコインの30日間の予想変動率を示す</description>
+    </item>
+    <item>
+      <title>NYダウは396ドル安の5万760ドル　ナスダック2.37％安、エヌビディア7％超安でAI株に売り</title>
+      <link>https://invest.pug-o.jp/news/us-stocks-dec5-close-nvidia-dec6.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-dec5-close-nvidia-dec6.html</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+      <description>12月5日の米国株式市場は、3指数そろって下げて引けた。エヌビディアが四半期報告書の提出遅れを明らかにしたことをきっかけに、人工知能（AI）関連株への売りが広がった。ナスダック総合は586.24ポイント安の2万4186.78、S&amp;P500は108.91ポイント安の7297.07、ダウ平均は396.08ドル安の5万760.79だった。同日発表の11月米雇用統計で非農業部門雇用者数が予想に反して減少し</description>
+    </item>
     <item>
       <title>テザー（USDT）の時価総額がイーサリアムを上回る　暗号資産で2位に</title>
       <link>https://invest.pug-o.jp/news/tether-usdt-overtakes-ethereum-dec6.html</link>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-outlook-dec4-cme-61785-dec4.html</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
       <description>シカゴ市場の日経平均先物は6万1785円で取引を終えた。3日の日経平均株価は前日比977円17銭高の6万1609円90銭で引けており、先物は大阪取引所の終値を35円上回る水準となった。ロイターの見通し記事では、きょうの東京株式市場について、フィラデルフィア半導体指数（SOX）の3.90％高を好感してAI・半導体関連を中心に買いが優勢になりそうだと伝えている。日経平均の予想レンジは6万1200円〜6</description>
-    </item>
-    <item>
-      <title>ビットコインは一時5万800ドル台、2024年8月以来の安値　12時間で20億ドル超の清算</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-dec3-below-50800-aug2024-low-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-dec3-below-50800-aug2024-low-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
-      <description>3日の暗号資産市場でビットコインは一時5万800ドルを下回り、2024年8月以来の安値をつけた。1日の下げ幅は約14％で、今年2月以来の大きさとなった。米国家安全保障局（NSA）などが耐量子暗号への移行を急ぐよう呼びかけたことをきっかけに暗号技術への懸念が広がり、コイングラスのデータでは12時間で20億ドル超の暗号資産のロングポジションが清算された。米当局は、最近のAIの進展が既存の暗号システムに</description>
-    </item>
-    <item>
-      <title>NYダウは100ドル安の5万1156ドル、7日続伸が止まる　S&amp;Pとナスダックは小幅高</title>
-      <link>https://invest.pug-o.jp/news/us-stocks-dec3-close-mixed-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-dec3-close-mixed-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
-      <description>3日のニューヨーク株式市場は高安まちまちで取引を終えた。ダウ工業株30種平均は前日比100ドル45セント（0.20％）安の5万1156ドル87セントとなり、7営業日続いた上昇が止まった。S&amp;P500種株価指数は4.72ポイント（0.06％）高の7405.98、ナスダック総合株価指数は84.01ポイント（0.34％）高の2万4773.02で引けた。暗号技術を巡る懸念からサイバーセキュリティー関連株が</description>
-    </item>
-    <item>
-      <title>シティ・インデックス、サンケイリアルエステートへのTOB期限を12月14日まで延長　対抗提案は見送りに</title>
-      <link>https://invest.pug-o.jp/news/city-index-sankei-reit-bid-extended-dec14-dec4.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/city-index-sankei-reit-bid-extended-dec14-dec4.html</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
-      <description>村上氏関連のシティ・インデックス・フィフスは、サンケイリアルエステート投資法人に対する公開買付けの期限を12月14日まで延長した。買付価格は1口当たり12万5000円で変更はない。12月1日付で関東財務局に提出された意見表明報告書の訂正届で明らかになった。対抗提案を検討していた別の企業は11月27日、拘束力のある最終提案を提出しない方針を特別委員会に伝えており、サンケイリアルエステートは対抗提案が</description>
     </item>
   </channel>
 </rss>
