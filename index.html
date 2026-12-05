@@ -32,7 +32,6 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/">
-      <img class="brand-art" src="/images/paguo-invest.jpg" alt="" width="72" height="72">
       <span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span>
     </a>
     <nav class="site-nav">
@@ -46,39 +45,60 @@
 </header>
 <main>
 <div class="wrap">
-
-<section class="hero">
-  <div class="hero-main">
-    <p class="hero-kicker">INVESTMENT DATA &amp; TOOLS</p>
-    <h1>投資のしっぽ</h1>
-    <p class="lead">不動産・REIT、金利・経済指標、仮想通貨、株式。投資まわりのニュースを自分の言葉での要約と出典リンクでまとめ、銘柄ごとの指標を整理した図鑑と、資産管理の道具を置く個人サイトです。</p>
-    <div class="hero-stats">
-      <a href="/zukan/"><strong>260+</strong><span>銘柄・資産の図鑑</span></a>
-      <a href="/learn/"><strong>39</strong><span>しくみ解説</span></a>
-      <a href="/tools/"><strong>5</strong><span>計算ツール</span></a>
-      <a href="/news/"><strong>毎日</strong><span>ニュース更新</span></a>
-    </div>
+<!--MARKET_STRIP_START-->
+<div class="market-strip"><div class="ms-cells"><div class="ms-cell"><span class="ms-lab">日経平均</span><span class="ms-val">61,609.90円</span><span class="ms-chg ms-up">前日比 +977.17円</span></div><div class="ms-cell"><span class="ms-lab">TOPIX</span><span class="ms-val">3,916.37</span><span class="ms-chg ms-down">前日比 -69.08</span></div><div class="ms-cell"><span class="ms-lab">ドル円</span><span class="ms-val">160円74銭〜76銭</span><span class="ms-chg ms-up">前日比 +0円09銭</span></div><div class="ms-cell"><span class="ms-lab">NYダウ</span><span class="ms-val">50,760.79ドル</span></div><div class="ms-cell"><span class="ms-lab">S&P500</span><span class="ms-val">7,297.07</span><span class="ms-chg ms-down">前日比 -108.91</span></div><div class="ms-cell"><span class="ms-lab">ビットコイン</span><span class="ms-val">48,472.31ドル</span></div></div><p class="ms-note">数値は各ニュース記事の出典・時点に基づくものです（最新：2026年12月4日（金）の記事）</p></div>
+<!--MARKET_STRIP_END-->
+<nav class="jump-nav">
+  <a href="#flagship">分析の道具箱</a><a href="#news">ニュース</a><a href="#themes">テーマ</a><a href="#zukan">銘柄図鑑</a><a href="#learn">しくみ解説</a>
+</nav>
+<h1 class="site-title">投資のしっぽ</h1>
+<div class="layout">
+<div class="col-main">
+<section id="flagship">
+  <p class="sec-kicker">FLAGSHIP</p>
+  <h2>分析の道具箱</h2>
+  <p class="flag-lead">銘柄選びや不動産投資の検討で、数字を比べたい人のための場所です。ニュースを読むだけでなく、分析するときに開く道具を揃えています。</p>
+  <div class="flag-grid">
+    <a class="flag-card flag-main" href="/zukan/reit-hikaku.html">
+      <span class="flag-tag">J-REIT分析</span>
+      <span class="flag-head">J-REIT全銘柄の比較表</span>
+      <span class="flag-desc">分配金利回り・NAV倍率・LTV・稼働率を、全銘柄で同じ物差しで並べた比較表と、各銘柄の図鑑ページ。</span>
+      <span class="card-link">比較表を見る →</span>
+    </a>
+    <a class="flag-card" href="/tools/">
+      <span class="flag-tag">シミュレーター</span>
+      <span class="flag-head">計算ツール5本</span>
+      <span class="flag-desc">住宅ローン／不動産投資の収支／配当金／買うvs借りる／ポートフォリオ配分。その場で計算できます。</span>
+      <span class="card-link">ツール一覧 →</span>
+    </a>
+    <a class="flag-card" href="/zukan/">
+      <span class="flag-tag">不動産クラファン比較</span>
+      <span class="flag-head">クラファン全サービスの図鑑</span>
+      <span class="flag-desc">不動産クラウドファンディングの各サービスを、同じ指標で整理した図鑑と比較。</span>
+      <span class="card-link">図鑑で比べる →</span>
+    </a>
+    <a class="flag-card" href="/tools/portfolio.html">
+      <span class="flag-tag">ポートフォリオ</span>
+      <span class="flag-head">配分の見える化と資産管理</span>
+      <span class="flag-desc">資産配分の割合を出す計算ツールと、資産全体を一目で把握するスプレッドシートの紹介。</span>
+      <span class="card-link">配分を計算する →</span>
+    </a>
   </div>
-  <img class="hero-art" src="/images/paguo-invest.jpg" alt="投資ぱぐお" width="1206" height="1206">
 </section>
-<section class="hero-note">
-  <p>ニュースは「見出し＋自分の言葉での要約＋ポイント整理」で紹介し、記事本文や写真の転載はしません。当サイトは一般的な情報の提供を目的としたもので、特定の金融商品の購入・売却を勧めるものではありません。くわしくは「<a href="/about/">このサイトについて</a>」の免責事項をご覧ください。</p>
-</section>
-
-<section>
+<section id="news">
   <p class="sec-kicker">NEWS</p>
   <h2>最新のニュース</h2>
 <!--LATEST_NEWS_START-->
-<a class="news-featured" href="/news/bitcoin-0705-48400-dec5.html"><span class="nf-kicker">最新記事</span><span class="nf-head">ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</span><span class="nf-sum">日本時間5日7時5分時点でビットコインは4万8472ドル前後で推移している。4日には4万7500ドルまで下げ、4万8000ドルを割り込むのは2024年2月以来となった。3時時点の4万9710ドル前後からは1200ドルあま</span><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">仮想通貨</span></span></a>
-<ul class="news-list">
-<li><a href="/news/us-stocks-dec4-close-plunge-dec5.html">NYダウは396ドル安の5万760ドル　エヌビディアが7.8％急落しナスダックは2.4％安</a><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">株式・指数</span></span></li>
-<li><a href="/news/bitcoin-0310-49700-dec5.html">ビットコインは3時現在4万9700ドル台　5万ドルを割り込み安値を更新</a><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">仮想通貨</span></span></li>
-</ul>
+<a class="news-featured" href="/news/bitcoin-0705-48400-dec5.html"><img class="nf-thumb" src="/images/ogp-zukan-crypto.jpg" alt="" loading="lazy"><span class="nf-body"><span class="nf-kicker">トップニュース</span><span class="nf-head">ビットコインは7時現在4万8400ドル台　4万8000ドル割れで2024年2月以来の安値圏、ETF流出も続く</span><span class="nf-sum">日本時間5日7時5分時点でビットコインは4万8472ドル前後で推移している。4日には4万7500ドルまで下げ、4万8000ドルを割り込むのは2024年2月以来となった。3時時点の4万9710ドル前後からは1200ドルあま</span><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">仮想通貨</span></span></span></a>
+<div class="sub-row">
+<a class="news-sub" href="/news/us-stocks-dec4-close-plunge-dec5.html"><img src="/images/ogp-zukan-stock.jpg" alt="" loading="lazy"><span class="ns-head">NYダウは396ドル安の5万760ドル　エヌビディアが7.8％急落しナスダックは2.4％安</span><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">株式・指数</span></span></a>
+<a class="news-sub" href="/news/bitcoin-0310-49700-dec5.html"><img src="/images/ogp-zukan-crypto.jpg" alt="" loading="lazy"><span class="ns-head">ビットコインは3時現在4万9700ドル台　5万ドルを割り込み安値を更新</span><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">仮想通貨</span></span></a>
+<a class="news-sub" href="/news/us-michigan-sentiment-557-dec5.html"><img src="/images/ogp-zukan-index.jpg" alt="" loading="lazy"><span class="ns-head">米12月ミシガン大学消費者態度指数は55.7　市場予想を上回り2月以来の高水準に</span><span class="news-meta">2026年12月5日（土）　<span class="tag-mini">金利・経済指標</span></span></a>
+</div>
 <!--LATEST_NEWS_END-->
   <p><a href="/news/">ニュース一覧へ →</a></p>
 </section>
-
-<section>
+<section id="themes">
   <p class="sec-kicker">THEMES</p>
   <h2>5つのテーマ</h2>
   <div class="exam-cards">
@@ -115,38 +135,62 @@
   </div>
 </section>
 <div class="ad-slot" aria-hidden="true"></div>
-<section>
+
+<section id="zukan">
   <p class="sec-kicker">DATABASE</p>
   <h2>銘柄図鑑</h2>
-  <p>注目する銘柄・資産ごとに1ページを作り、株価や投資口価格、PER・配当利回り・ROE（株式）、分配金利回り・NAV倍率・LTV（REIT）などの主要指標と、その数字の基準日・出典を整理しています。数字は定期的に更新し、基準日を書き換えます。</p>
-  <p><a href="/zukan/">銘柄図鑑の一覧へ →</a></p>
-  <p><a href="/zukan/reit-hikaku.html">J-REIT全銘柄を用途別に整理した比較表 →</a></p>
+  <p>銘柄・資産ごとに、主要指標とその基準日・出典を1ページに整理しています。</p>
+<!--ZUKAN_PICK_START-->
+<div class="pick-grid">
+<a class="pick-card" href="/zukan/reit-nbf.html"><img src="/images/zukan/cat-reit.webp" alt="" loading="lazy"><span class="pick-name">日本ビルファンド投資法人</span><span class="pick-chips"><span class="pick-chip">投資口価格（終値） <strong>120,100円</strong></span><span class="pick-chip">分配金利回り <strong>4.25%</strong></span><span class="pick-chip">NAV倍率 <strong>0.96倍</strong></span></span></a>
+<a class="pick-card" href="/zukan/reit-3283.html"><img src="/images/zukan/cat-reit.webp" alt="" loading="lazy"><span class="pick-name">日本プロロジスリート投資法人</span><span class="pick-chips"><span class="pick-chip">投資口価格（終値） <strong>80,400円</strong></span><span class="pick-chip">分配金利回り <strong>4.91%</strong></span><span class="pick-chip">NAV倍率 <strong>0.79倍</strong></span></span></a>
+<a class="pick-card" href="/zukan/toyota.html"><img src="/images/zukan/cat-stock.webp" alt="" loading="lazy"><span class="pick-name">トヨタ自動車</span><span class="pick-chips"><span class="pick-chip">株価（終値） <strong>3,406円</strong></span><span class="pick-chip">PER（会社予想） <strong>11.47倍</strong></span><span class="pick-chip">PBR（実績） <strong>1.07倍</strong></span></span></a>
+<a class="pick-card" href="/zukan/mufg.html"><img src="/images/zukan/cat-stock.webp" alt="" loading="lazy"><span class="pick-name">三菱UFJフィナンシャル・グループ</span><span class="pick-chips"><span class="pick-chip">株価（終値） <strong>3,122円</strong></span><span class="pick-chip">PER（実績） <strong>13.2倍</strong></span><span class="pick-chip">PBR（実績） <strong>1.56倍</strong></span></span></a>
+<a class="pick-card" href="/zukan/softbank-group.html"><img src="/images/zukan/cat-stock.webp" alt="" loading="lazy"><span class="pick-name">ソフトバンクグループ</span><span class="pick-chips"><span class="pick-chip">株価（終値） <strong>2,696.5円</strong></span><span class="pick-chip">PER（実績） <strong>11.96倍</strong></span><span class="pick-chip">PBR（実績） <strong>0.94倍</strong></span></span></a>
+<a class="pick-card" href="/zukan/bitcoin.html"><img src="/images/zukan/cat-crypto.webp" alt="" loading="lazy"><span class="pick-name">ビットコイン（BTC）</span><span class="pick-chips"><span class="pick-chip">価格 <strong>9,508,840円</strong></span><span class="pick-chip">時価総額 <strong>約1.18兆ドル</strong></span><span class="pick-chip">時価総額ランキング <strong>1位</strong></span></span></a>
+</div><p class="pick-note">指標は 2026年11月25日 時点のデータです。各ページに出典と基準日を明記しています。</p>
+<!--ZUKAN_PICK_END-->
+  <p><a href="/zukan/">銘柄図鑑の一覧へ →</a>　<a href="/zukan/reit-hikaku.html">J-REIT全銘柄の比較表 →</a></p>
 </section>
-
-<section>
+<section id="learn">
   <p class="sec-kicker">LEARN</p>
   <h2>しくみ解説</h2>
-  <p>不動産証券化やREITの仕組み、REITの分配金と金利の関係、配当金・分配金にかかる税金、為替レートが動く要因、株価指数の違い、金利と経済指標の見方、iDeCo・新NISAの制度、仮想通貨の基礎について、お金や権利の流れを示す図解と、一般的な数値例で組み立て直した解説ページ集です。制度・仕組みの一般的な解説で、特定の商品や銘柄の推奨ではありません。</p>
+  <div class="exam-cards">
+    <a class="exam-card" href="/learn/fudosan-shokenka.html"><h3>不動産証券化のしくみ</h3><p class="exam-meta">不動産・REIT</p><p>不動産証券化とは何かを、SPV（特別目的事業体）を介してお金と権利が流れる仕組みから解説。賃料収入が分配されるまでの流れ、信託受益権や投資法人などの器の違い、実…</p><span class="card-link">読む →</span></a>
+    <a class="exam-card" href="/learn/reit-nyumon.html"><h3>REIT入門</h3><p class="exam-meta">不動産・REIT</p><p>REIT（不動産投資信託）の入門解説。投資家から集めたお金で不動産を購入し、賃料や売却益を分配金として戻す仕組み、株式との違い、分配金の計算方法と利回りの見方、…</p><span class="card-link">読む →</span></a>
+    <a class="exam-card" href="/learn/kinri-shihyo.html"><h3>金利と経済指標の見方</h3><p class="exam-meta">金利・経済指標</p><p>金利と経済指標の見方を基礎から解説。政策金利が短期金利・長期金利・貸出金利へ伝わる仕組み、日本銀行の金融政策と物価安定目標、消費者物価指数（CPI）やGDPなど…</p><span class="card-link">読む →</span></a>
+  </div>
   <p><a href="/learn/">しくみ解説の一覧へ →</a></p>
 </section>
-
-<section>
-  <p class="sec-kicker">TOOLS</p>
-  <h2>資産管理ツール</h2>
-  <p>資産の全体像を一目で把握するための、Google Sheets版の資産管理スプレッドシートを紹介しています。現在は紹介のみで、販売は準備中です。</p>
-  <p><a href="/tools/">資産管理ツールの紹介へ →</a></p>
+<section class="hero-note">
+  <p>ニュースは「見出し＋自分の言葉での要約＋ポイント整理」で紹介し、記事本文や写真の転載はしません。当サイトは一般的な情報の提供を目的としたもので、特定の金融商品の購入・売却を勧めるものではありません。くわしくは「<a href="/about/">このサイトについて</a>」の免責事項をご覧ください。</p>
 </section>
 
-<section>
-  <p class="sec-kicker">ABOUT</p>
-  <h2>このサイトについて</h2>
-  <p>当サイトは、不動産と投資を学ぶ個人が、自分のために集めた情報を公開している個人サイトです。運営者の保有資産や取引内容は掲載しません。ニュースの要約は事実関係を自分の言葉で短くまとめたもので、詳しい内容は出典元の記事でご確認ください。</p>
-  <div class="disclaimer">
-    <h2>免責事項（要約）</h2>
-    <p>本サイトは、投資や経済に関する一般的な情報の提供を目的とした個人サイトです。掲載しているニュース要約・解説は、特定の金融商品の購入・売却・保有を推奨するものではなく、投資助言を行うものではありません。投資の最終判断は、ご自身の責任において行ってください。全文は「<a href="/about/">このサイトについて</a>」をご覧ください。</p>
+
+</div>
+<aside class="rail">
+  <div class="rail-box">
+    <h3>よく使う道具</h3>
+    <ul>
+      <li><a href="/zukan/reit-hikaku.html">J-REIT全銘柄の比較表</a></li>
+      <li><a href="/tools/loan.html">住宅ローン計算</a></li>
+      <li><a href="/tools/estate.html">不動産投資の収支計算</a></li>
+      <li><a href="/tools/portfolio.html">ポートフォリオ配分</a></li>
+      <li><a href="/tools/dividend.html">配当金の税引後計算</a></li>
+    </ul>
   </div>
-</section>
-
+  <div class="rail-box">
+    <h3>図鑑の見方</h3>
+    <p>図鑑の星は「リスク／リターンの大きさ」の一般的な目安で、おすすめ度ではありません。各ページに指標の基準日と出典を明記しています。</p>
+    <p><a href="/zukan/">銘柄図鑑の一覧 →</a></p>
+  </div>
+  <div class="rail-box">
+    <h3>はじめての方へ</h3>
+    <p>制度や仕組みから知りたい方は、しくみ解説からどうぞ。</p>
+    <p><a href="/learn/">しくみ解説の一覧 →</a></p>
+  </div>
+</aside>
+</div>
 </div>
 </main>
 <footer class="site-footer">
