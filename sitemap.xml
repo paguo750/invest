@@ -2,32 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://invest.pug-o.jp/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/news/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/reit-hikaku.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/delisted.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -37,6 +37,10 @@
   <url>
     <loc>https://invest.pug-o.jp/game/</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/game/about/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/game/intro/</loc>
@@ -72,7 +76,7 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/search.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -10803,28 +10807,428 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://invest.pug-o.jp/learn/fudosan-shokenka.html</loc>
+    <loc>https://invest.pug-o.jp/zukan/nichiryoku.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/kan-nanmaru.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/takasho.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/vt-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/argo-graphics.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/uoriki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/idom.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/japan-medical-dynamic-marketing.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/poplar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ledax.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/gyet.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/umenohana-group.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tabaya-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/shinwa.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/sk-japan.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/daitron.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tay-two.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/hiday-hidaka.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/siix.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/om2-network.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/kyoto-kimono-yuzen-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/colowide.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tanaka.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ukai.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/naito.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/global-dining.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ohashi-technica.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/ichibanya.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/hoshiiryo-sanki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/handsman.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/hakudo.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/new-art-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/top-culture.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/daiichi.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/plant.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/o-well.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/daiko-tsusan.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/natty-swanky-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/central-forest-group.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/yashima-kizai.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/asakuma.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/yakuodo-holdings.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/hamayuu.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/double-a.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/buysell-technologies.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/hitomile.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/micreed.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/copa-corporation.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/earth-infinity.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/itsumo.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/reform-technology.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/iceco.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/omni-plus-system.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/shimadzu.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/jms.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/precision-system-science.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/sukegawa-electric.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/sigma-koki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/nagano-keiki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/nakanishi.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/v-technology.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tokyo-koki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tokyo-keiki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/kokusai-keisokuki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/aichi-tokei-denki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/inter-action.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/kuroda-precision.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/oval-corporation.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/tokyo-seimitsu.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/riken-keiki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/noritsu-koki.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/okamoto-glass.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/asahi-intecc.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/medikit.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/imv.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/rhythm.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/nihon-seimitsu.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/japan-tissue-engineering.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/daiken-medical.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/zukan/cellseed.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/learn/fudosan-shokenka.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/reit-nyumon.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/kinri-shihyo.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/ideco-nisa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/learn/crypto-kiso.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -12608,273 +13012,393 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-0110-46400-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nvidia-10q-delay-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-weekly-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/rimawarikun-vol26-ensemble-oi-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-23h-trading-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-etf-outflow-1251m-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/keiki-doukou-oct-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/alternabank-part13-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-premarket-dec7-60150.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-0825-46274-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/next-funds-foreign-reit-distribution-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/real-estate-price-index-resume-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/daiwa-office-reit-kioicho-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dormant-wallets-move-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-ny-close-16072-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/earnings-schedule-dec7-three-companies.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-open-dec7-60407.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usd-jpy-tokyo-1000-dec7-16076.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-above-47000-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/j-reit-yield-58-nav-08-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/gold-crowd-yokkaichi-dec7.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/6万ドル.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/BTC.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/COZUCHI.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/CREAL.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/DARWIN funding.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ETF.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/FOMC.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/FRB.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/J-REIT.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/LSEED.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/NYダウ.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/OwnersBook.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/TOB.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/TOPIX.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/TORCHES.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/iDeCo.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/イーサリアム.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/エヌビディア.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/サンケイリアルエステート.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ドル円.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ナスダック.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコインETF.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン価格.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ビットコイン現物ETF.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ファンド.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/ホテル.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/不動産クラウドファンディング.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/不動産・REIT.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/仮想通貨.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/仮想通貨相場.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/円安.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/分配金.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/分配金利回り.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/利上げ.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/半導体.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/半導体株.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/想定利回り.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/政策金利.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/新規ファンド.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日本銀行.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日経平均.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日経平均株価.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日銀.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/暗号資産.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/東証REIT指数.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/株式・指数.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/為替.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/物流REIT.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/物流施設.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米国.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米国株.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米国経済.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/米雇用統計.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/金利・経済指標.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/長期金利.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
