@@ -5,7 +5,35 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:12:00 +0900</lastBuildDate>
+    <item>
+      <title>ビットコインは4万6994ドルで取引　週末の安値4万952ドルから戻し、イーサは1466ドル</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-46994-dec7-afternoon.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-46994-dec7-afternoon.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
+      <description>暗号資産ビットコインは7日のアジア時間に値動きの荒い展開となり、直近では1％高の4万6994ドルで取引されていたとロイターが伝えた。週末には2024年1月以来の安値となる4万952.89ドルを付けていた。イーサは1.8％高の1466.25ドルだった。AIの進歩で現在の暗号化システムが破られる可能性への懸念が、背景として挙げられている。</description>
+    </item>
+    <item>
+      <title>国債利回りは10年債2.75％で横ばい　2年債1.845％・5年債2.140％は小幅低下</title>
+      <link>https://invest.pug-o.jp/news/jgb-yields-dec7-10y-275.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jgb-yields-dec7-10y-275.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
+      <description>7日の国債市場では、政策金利の影響を受けやすい2年債利回りが0.5ベーシスポイント低下して1.845％、5年債利回りが1ベーシスポイント低下して2.140％となった。長期金利の指標である10年債利回りは2.75％で横ばいだった。20年債は3.675％、30年債は4.005％と、それぞれ0.5ベーシスポイント低下したとロイターが伝えた。今週は8日に30年債、10日に5年債の入札が予定されている。</description>
+    </item>
+    <item>
+      <title>ドル円は14時現在160円92〜94銭　前日比1銭のドル高・円安、ユーロ円は174円10〜11銭</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-1400-dec7-16092.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-1400-dec7-16092.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
+      <description>7日14時時点の東京外国為替市場では、ドル円は1ドル＝160円92〜94銭で、前日比1銭のドル高・円安だった。ユーロ円は1ユーロ＝174円10〜11銭で、前日比24銭のユーロ安・円高となった。午前に一時161円に迫ったドル円は、13時時点で160円92〜93銭と、ほぼ同水準で推移している。</description>
+    </item>
+    <item>
+      <title>日経平均は14時現在5万9808円86銭　前日比135円87銭安、TOPIXは3902.42</title>
+      <link>https://invest.pug-o.jp/news/nikkei-1400-dec7-59808.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-1400-dec7-59808.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
+      <description>7日14時時点の東京株式市場で、日経平均株価は前日比135円87銭安の5万9808円86銭だった。東証株価指数（TOPIX）は同13.95ポイント安の3902.42と、午前終値（5万9918円48銭、TOPIX3907.94）からいずれも水準を下げた。共同通信が14時01分に伝えた数値である。</description>
+    </item>
     <item>
       <title>AGクラウドファンディング「不動産担保ローンファンド#238」は12月7日12時から募集　想定利回り年8.00％・募集金額1億700万円</title>
       <link>https://invest.pug-o.jp/news/ag-crowdfunding-238-dec7.html</link>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/j-reit-yield-58-nav-08-dec7.html</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0900</pubDate>
       <description>楽天証券の投資情報メディア「トウシル」は7日8時、12月4日までのデータに基づくJ-REITの集計を公表した。平均分配金利回りは5.8％、平均NAV倍率は約0.8倍で、保有不動産の時価よりもJ-REITの時価総額が小さい状態が続いているとされている。東証REIT指数の12月4日の終値は1619.25だった。</description>
-    </item>
-    <item>
-      <title>ビットコインが一時4万7000ドルを上回る　暗号資産の時価総額は24時間で5％増の1兆7720億ドル</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-above-47000-dec7.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-47000-dec7.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0900</pubDate>
-      <description>暗号資産市場では、ビットコインが一時4万7000ドルを上回ったとTokenPostが7日9時23分（日本時間）に伝えた。その後は4万6500ドル付近で推移し、24時間の上昇率は7.4％、イーサリアムは1430ドルで7.1％高だった。暗号資産全体の時価総額は24時間で5％増えて1兆7720億ドルとなった。Finnhubの10時7分時点の価格は4万6101ドルで、前日終値比7.12％高だった。</description>
-    </item>
-    <item>
-      <title>ドル円は10時現在160円75〜77銭　東京市場、ユーロ円は174円2〜3銭</title>
-      <link>https://invest.pug-o.jp/news/usd-jpy-tokyo-1000-dec7-16076.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-tokyo-1000-dec7-16076.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0900</pubDate>
-      <description>7日午前の東京外国為替市場では、ドル円が10時現在1ドル＝160円75〜77銭で取引された。9時時点は160円73〜74銭で、前週末17時時点の160円93銭と比べて20銭の円高・ドル安だったと時事通信が伝えた。前週末に発表された11月の米雇用統計が弱かったことが、ドル売りの背景として報じられている。</description>
-    </item>
-    <item>
-      <title>日経平均は6万407円で寄り付き　前週末比462円高、9時15分は6万384円</title>
-      <link>https://invest.pug-o.jp/news/nikkei-open-dec7-60407.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-dec7-60407.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0900</pubDate>
-      <description>7日の東京株式市場で、日経平均株価の始値は前週末比462円50銭高の6万407円23銭だった。9時15分時点では440円02銭高の6万384円75銭となり、TOPIXは17.29ポイント高の3933.66だった。日本経済新聞は、大規模な自社株買いを発表したキオクシアが買い気配で始まり、AI・半導体関連株や日経平均先物に買いが波及して、上げ幅が700円を超える場面があったと伝えた。</description>
-    </item>
-    <item>
-      <title>12月7日の決算発表は3社　萩原工業（7856）の本決算、アイル（3854）と共和工業所（5971）も予定</title>
-      <link>https://invest.pug-o.jp/news/earnings-schedule-dec7-three-companies.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/earnings-schedule-dec7-three-companies.html</guid>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <description>12月7日に決算発表を予定している上場企業は3社で、萩原工業が本決算、アイルが第1四半期決算、共和工業所が第2四半期決算を公表する予定だ。発表時刻はいずれも未確認とされ、直近の公表時刻は萩原工業が15時30分、アイルと共和工業所が15時40分だった。</description>
     </item>
   </channel>
 </rss>
