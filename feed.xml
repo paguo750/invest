@@ -5,7 +5,42 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:12:00 +0900</lastBuildDate>
+    <item>
+      <title>SENSE OWNERS No.07の応募は募集額の91％（12月7日朝時点）　先着式の締切は12月8日18時</title>
+      <link>https://invest.pug-o.jp/news/sense-owners-no07-91pct-dec7.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/sense-owners-no07-91pct-dec7.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>不動産クラウドファンディング「SENSE OWNERS」のNo.07「大阪市住吉区我孫子一丁目PJ」は、12月7日朝時点の公式ページで応募が募集額の91％に達していたと伝えられている。募集は先着式で、締切は12月8日18時とされているが、100％に達した時点で終了する形式である。想定利回りは年15.0％、運用期間は275日、劣後出資の割合は42％と案内されている。</description>
+    </item>
+    <item>
+      <title>アジアREIT・リサーチ・オープン（年2回決算型）の償還日は12月7日　基準価額は2万6404円、純資産は3.39億円</title>
+      <link>https://invest.pug-o.jp/news/asia-reit-research-open-redemption-dec7.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/asia-reit-research-open-redemption-dec7.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>三井住友トラスト・アセットマネジメントが運用する「アジアREIT・リサーチ・オープン（年2回決算型）」について、楽天証券のファンドページでは償還日が2026年12月7日と表示され、委託会社からの繰上償還のお知らせも案内されている。直近の基準価額は12月4日時点で2万6404円、純資産額は3.39億円だった。同ファンドは日本を除くアジアの上場REITに分散投資する方針で運用されてきた。</description>
+    </item>
+    <item>
+      <title>ビットコイン価格は12時7分現在4万7088ドル　当日の高値は4万7509ドル、安値は4万3420ドル</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-1207-dec7-47088.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-1207-dec7-47088.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>FinnhubのBTC/USDT価格は、7日12時7分時点で4万7088.91ドルだった。同日の高値は4万7509.5ドル、安値は4万3420ドルと表示されている。週末には2024年1月以来の安値となる4万952.89ドルを付けたとロイターが伝えており、7日はその水準を上回る価格で取引されている。</description>
+    </item>
+    <item>
+      <title>ドル円は11時30分現在160円89〜90銭　ユーロ円は174円03〜05銭</title>
+      <link>https://invest.pug-o.jp/news/usd-jpy-1130-dec7-16089.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usd-jpy-1130-dec7-16089.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>7日11時30分時点の外国為替市場では、1ドルが160円89銭から160円90銭で取引され、前日比は4銭のドル高・円安だった。ユーロは1ユーロ174円03銭から174円05銭で、前日比17銭のユーロ安・円高となった。ドル円は同日10時時点の160円75〜77銭から、11時30分時点では160円台後半の水準に移っている。</description>
+    </item>
+    <item>
+      <title>日経平均の午前終値は5万9918円48銭　前週末比26円25銭安、TOPIXは3907.94</title>
+      <link>https://invest.pug-o.jp/news/nikkei-morning-close-dec7-59918.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-dec7-59918.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>7日午前の東京株式市場で、日経平均株価は前週末の終値を挟んで推移し、午前終値は26円25銭安の5万9918円48銭となった。朝方は買い戻しで一時700円超上昇して6万円台を回復した一方、その後はAIビジネスへの懸念が材料となり一時600円超下落した。TOPIXの前引けは8.43ポイント安の3907.94だった。</description>
+    </item>
     <item>
       <title>FOMCの0.25％利上げ織り込みは96％程度　ドル円は7日午前160円65〜81銭のレンジ</title>
       <link>https://invest.pug-o.jp/news/fomc-fedwatch-dec7-usdjpy-range.html</link>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/next-funds-foreign-reit-distribution-dec7.html</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
       <description>野村アセットマネジメントは、12月7日を決算日とするETF6銘柄の収益分配金見込額を公表した。NEXT FUNDS 外国REIT・S&amp;P先進国REIT指数（除く日本・為替ヘッジなし）連動型上場投信（2515）は100口につき1100円、S&amp;P500配当貴族指数連動型（364A）は100口につき1000円とされている。見込額は12月2日現在の予想数値で、計算期末日までの前提条件の変化により変動する場</description>
-    </item>
-    <item>
-      <title>ビットコイン価格は8時25分現在4万6274ドル　前日終値比8.46％高、イーサリアムは1435ドル</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-0825-46274-dec7.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-0825-46274-dec7.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
-      <description>仮想通貨市場では、ビットコインが日本時間7日8時25分時点で4万6274ドル台で推移した。前日終値比では3609ドル高の8.46％高となり、当日の高値は4万7314ドル、安値は4万2540ドルだった。イーサリアムは同じ時点で1435ドル台、前日終値比8.88％高となっている。</description>
-    </item>
-    <item>
-      <title>日経平均の寄り前材料、シカゴ先物は6万150円で終了　ロイターの予想レンジは5万9200円〜6万800円</title>
-      <link>https://invest.pug-o.jp/news/nikkei-premarket-dec7-60150.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-premarket-dec7-60150.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
-      <description>7日の東京株式市場について、ロイターは日経平均株価が6万円を挟んだ動きになるとの市場関係者の見方を伝えた。シカゴ日経平均先物は6万150円で取引を終え、前営業日の日経平均終値は5万9944円73銭だった。ドル円は160円後半付近で推移していると報じられている。</description>
-    </item>
-    <item>
-      <title>オルタナバンク「年末大感謝ファンドpart13」は12月7日23時59分まで募集　目標利回り8.5％・募集総額1億5500万円</title>
-      <link>https://invest.pug-o.jp/news/alternabank-part13-dec7.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/alternabank-part13-dec7.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:00:00 +0900</pubDate>
-      <description>SAMURAI証券が運営するクラウドファンディング「オルタナバンク」は、新商品「年末大感謝ファンドpart13 ID1225」を公開している。募集総額は1億5500万円、目標利回りは税引前8.5％で、募集期間は12月4日12時から12月7日23時59分までと案内されている。最低申込金額は1万円で、最低成立金額は1000万円以上の投資申込とされている。</description>
-    </item>
-    <item>
-      <title>景気動向指数の10月分は12月7日14時に公表予定　一致DIの予測中央値は25.0％（QUICK調査）</title>
-      <link>https://invest.pug-o.jp/news/keiki-doukou-oct-dec7.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/keiki-doukou-oct-dec7.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:00:00 +0900</pubDate>
-      <description>内閣府の景気動向指数10月分は、12月7日14時に公表される予定となっている。日本経済新聞が伝えたQUICKコンセンサス調査（12月4日11時30分時点）では、一致指数DIの予測中央値は25.0％で、前月の44.4％を下回る水準が集計されている。先行指数DIの予測中央値は55.6％（前月60.0％）とされている。同日14時には消費活動指数の発表も予定されている。</description>
-    </item>
-    <item>
-      <title>米ビットコイン現物ETFは2日で12億5130万ドルの純流出　12月4日は5億3570万ドル、IBITが大半</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-etf-outflow-1251m-dec7.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-etf-outflow-1251m-dec7.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:00:00 +0900</pubDate>
-      <description>Farside Investorsの集計では、米国のビットコイン現物ETFは12月4日に5億3570万ドルの純流出となった。前日の12月3日も7億1560万ドルの純流出で、2日間の累計は12億5130万ドルに達している。12月4日の流出のうちブラックロックのIBITが5億2840万ドルを占め、イーサリアム現物ETFも同日に7000万ドルの純流出だったと集計されている。</description>
     </item>
   </channel>
 </rss>
