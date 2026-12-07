@@ -71,15 +71,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://invest.pug-o.jp/tools/spreadsheet.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://invest.pug-o.jp/search.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://invest.pug-o.jp/about/</loc>
     <priority>0.5</priority>
   </url>
@@ -13362,6 +13353,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/cme-nikkei-futures-59065-dec8.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/ny-yen-16031-us10y-5012-dec7.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/rba-fomc-schedule-dec8.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-47984-dec8-0826.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/creal-cumulative-1261oku-dec6.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-162191-dec7.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
@@ -13608,6 +13629,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/日経平均.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/日経平均先物.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
   </url>
