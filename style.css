@@ -889,7 +889,7 @@ h2 { font-size: 1.45rem; border-bottom: 3px solid var(--navy); padding-bottom: 9
 .hero-stats span { font-size: .74rem; color: #d9c9a3; }
 .hero-note { margin-bottom: 44px; }
 .hero-note p { font-size: .86rem; color: var(--muted); line-height: 1.8; margin: 0; }
-.sec-kicker { font-size: .74rem; letter-spacing: .3em; font-weight: 700; color: #a07c3f; margin: 0 0 4px; }
+.sec-kicker { font-size: .74rem; letter-spacing: .3em; font-weight: 700; color: #8a6d3b; margin: 0 0 4px; }
 .news-featured {
   display: block; background: #fff; border: 1px solid var(--line); border-top: 5px solid #b08d57;
   border-radius: 16px; padding: 24px 26px 18px; text-decoration: none; color: var(--ink);
@@ -940,7 +940,7 @@ h2 { font-size: 1.45rem; border-bottom: 3px solid var(--navy); padding-bottom: 9
 .flag-card:hover { transform: translateY(-2px); }
 .flag-main { background: linear-gradient(135deg, #2a1a10, #453019); color: #f3e7d3; border: none; }
 .flag-main .flag-head { color: #fdf6e3; } .flag-main .flag-desc { color: #e2d3ae; } .flag-main .card-link { color: #d9b878; }
-.flag-tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; background: #b08d57; color: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+.flag-tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; background: #8a6d3b; color: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
 .flag-head { display: block; font-family: "Hiragino Mincho ProN", serif; font-size: 1.28rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px; }
 .flag-desc { display: block; font-size: .9rem; line-height: 1.8; margin-bottom: 10px; }
 .news-featured { padding: 0; overflow: hidden; }
@@ -960,3 +960,12 @@ h2 { font-size: 1.45rem; border-bottom: 3px solid var(--navy); padding-bottom: 9
 .pick-chip { display: inline-block; font-size: .74rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; margin: 0 4px 4px 0; }
 .pick-note { font-size: .78rem; color: var(--muted); }
 .hero, .hero-note { display: none; }
+
+/* タップ領域44px・フォーカス可視化（2026-12-08 AdSense対策、本体横展開） */
+.tag-chip{display:inline-flex;align-items:center;min-height:44px}
+.more-list>summary{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px}
+:focus-visible{outline:3px solid #b08d57;outline-offset:2px}
+html{scroll-padding-top:16px}
+/* angle3-20261208 reduced motion */
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
