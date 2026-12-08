@@ -13653,6 +13653,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/jreit-etf-2552-distribution-12yen-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-0400-16077-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-0603-7611884-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/wall-street-close-dec8-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/cozuchi-lotte-fund-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/160円.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
@@ -13724,6 +13749,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/OwnersBook.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/S%26P500.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
   </url>
