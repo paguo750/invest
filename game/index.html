@@ -11,6 +11,15 @@
   gtag('config', 'G-669BYPTSKL');
 </script>
 <title>人生ゲーム｜投資のしっぽ</title>
+<meta name="description" content="20歳から80歳まで、何代もかけて家系を育てる資産形成すごろく「人生ゲーム」。収入・支出・投資・住宅・老後をゲーム内の概算で体験できます。セーブは端末内のみで、現実の投資を勧めるものではありません。">
+<link rel="canonical" href="https://invest.pug-o.jp/game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="人生ゲーム｜投資のしっぽ">
+<meta property="og:description" content="20歳から80歳まで、何代もかけて家系を育てる資産形成すごろく「人生ゲーム」。収入・支出・投資・住宅・老後をゲーム内の概算で体験できます。セーブは端末内のみで、現実の投資を勧めるものではありません。">
+<meta property="og:url" content="https://invest.pug-o.jp/game/">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+
 <style>
 :root{ --brown:#3b2a20; --brown2:#5a4030; --cream:#f7f0e3; --cream2:#efe3cb; --bronze:#b08d57; --ink:#2e2119; --line:#d8c9a8; }
 *{ box-sizing:border-box; }
@@ -270,6 +279,8 @@ svg.graph{ width:100%; height:auto; background:#fffdf7; border:1px solid var(--l
 </section>
 
 <footer class="site">
+<nav class="footer-nav" style="margin-top:8px"><a href="/about/" style="color:#d9c39a">このサイトについて</a>｜<a href="/privacy/" style="color:#d9c39a">プライバシーポリシー</a>｜<a href="/contact/" style="color:#d9c39a">お問い合わせ</a></nav>
+
   <a href="/game/hints/" style="color:#f7f0e3;font-weight:bold;font-size:13px;">💡 ヒント集（遊び方のコツ）はこちら</a><br><br>
   人生ゲーム・試作版｜計算はすべてゲーム内の概算です。登場する相場は架空のもので、実在の商品・銘柄とは関係ありません。過去の結果が将来を保証するものではなく、現実の投資を勧めるものでもありません。<br>
   保存はこの端末の中だけ（localStorage）です。端末を変えるときは「あいことば」で引き継げます。
@@ -327,7 +338,7 @@ active: { name: '積極', save: 10, invest: 55, fun: 10, self: 25}
 
 function ageFactor(age) { if (age < 35) return 1.0; if (age < 45) return 0.8; if (age < 55) return 0.55; return 0.3;}
 function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v));}
-function hClamp(v) { return Math.max(0, v);} // 幸福度は上限なし（下限0のみ、Ikeda決定）
+function hClamp(v) { return Math.max(0, v);} // 幸福度は上限なし（下限0のみ）
 function happyAgeFactor(age) { if (age < 30) return 1.5; if (age < 40) return 1.3; if (age < 50) return 1.15; if (age < 60) return 1.0; if (age < 70) return 0.85; return 0.7;} // §v3-3 年齢感度（増加分のみ）
 function happyGainMul(st) { // 年齢係数×子どもの係数（合計上限×2.0）
 let m = happyAgeFactor(st.age);
@@ -351,7 +362,7 @@ function applyDebtInterest(st) { const i = Math.round(st.debt * 0.08); st.debt +
 function debtCap(st) { return Math.max(300, Math.round(st.lastIncome || 0));} // 借入上限の目安＝年収1倍（任意借入のみ。必須出費の借金は上限を超えても発生する）
 const HOUSE_PRICE = 3500, HOUSE_DOWN = 500, HOUSE_LOAN = 3000, HOUSE_RATE = 0.015, HOUSE_YEARS = 35; // HOUSE_PRICE/HOUSE_LOAN は旧セーブ（〜v4初期の住宅）の移行用フォールバック値。現行の物件価格は HOUSE_TYPES が正本（2026-12-06改定：1億/7,000万/5,000万）
 function annuityPayment(principal, rate, years) { return Math.round(principal * rate / (1 - Math.pow(1 + rate, -years)));} // 元利均等の年返済額
-const LOAN_SCREEN_RATIO = 0.35; // 銀行審査の目安：年返済が年収の35%以内（ゲーム内の概算。Ikeda決定 2026-12-06）
+const LOAN_SCREEN_RATIO = 0.35; // 銀行審査の目安：年返済が年収の35%以内（ゲーム内の概算）
 function screeningIncome(st) { // 審査に使う年収＝その年の世帯収入（配偶者の収入込み）。年金期は年金＋配偶者の年金、進学期はバイト収入
 const ph = phaseOf(st);
 if (ph === 'retire') return Math.round(st.pension || 0) + spouseIncome(st);
@@ -419,7 +430,7 @@ if (rest > 0) { const b = Math.min(room, rest); if (b > 0) { st.debt += b; st.ev
 if (rest > 0) { const sell = Math.min(st.invest, rest); st.invest -= sell; rest -= sell;}
 return amount - rest;
 }
-function inheritAmount(finalNet) { return Math.max(0, Math.round(finalNet * 0.5));} // 相続率50%（Ikeda決定）
+function inheritAmount(finalNet) { return Math.max(0, Math.round(finalNet * 0.5));} // 相続率50%
 function applyReturn(invest, rate) { return Math.round(invest * (1 + rate) * 10) / 10;}
 function skillSalaryBonus(skill) { return Math.min(0.6, Math.floor(skill / 80) * 0.05);} // スキルによる給与上乗せ（上限+60%）
 
