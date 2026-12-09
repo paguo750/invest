@@ -93,12 +93,12 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/nikkei225.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/topix.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -518,22 +518,22 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/creal.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/cozuchi.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/ownersbook.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/funds.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -618,7 +618,7 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/nasdaq100.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -633,17 +633,17 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/xrp.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/solana.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://invest.pug-o.jp/zukan/dogecoin.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -13903,6 +13903,31 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/news/justfit-karuizawa-oversubscribed-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/one-liberty-dividend-045-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tbill-6m-yield-15032-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-2110-48567-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-futures-1917-dec9.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/lifull-mj-chiiki-kyosei-dec9.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
