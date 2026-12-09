@@ -5,7 +5,35 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:13:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:13:00 +0900</lastBuildDate>
+    <item>
+      <title>米国株の終値はダウ3.63ドル安の5万735.17ドル　S&amp;P500は0.01％高、ナスダックは0.16％高（12月9日）</title>
+      <link>https://invest.pug-o.jp/news/us-stocks-close-dec9-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-stocks-close-dec9-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>9日の米国株式市場は、米連邦準備制度理事会（FRB）の0.25％利上げと2027年の追加利上げ見通しを受け、主要指数が小幅な値動きで取引を終えた。ダウ平均は前日比3.63ドル安の5万735.17ドル、S&amp;P500は0.99ポイント高の7258.07、ナスダック総合は37.28ポイント高の2万4063.38だった。</description>
+    </item>
+    <item>
+      <title>ビットコイン価格は10日朝時点で4万9679ドル　24時間比4.8％高、5万ドルの節目を下回る水準</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-49679-dec10-morning.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-49679-dec10-morning.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>10日朝のビットコインは1BTC当たり4万9679ドルで、24時間前と比べて4.8％高い水準だった。前日の米連邦準備制度理事会（FRB）の利上げ発表の前後には5万ドルを挟んで取引される場面があった。価格はCoinGeckoの集計に基づく。</description>
+    </item>
+    <item>
+      <title>FOMC金利見通しとは　2027年末の政策金利中央値は4.6％、9月時点の4.1％から引き上げ</title>
+      <link>https://invest.pug-o.jp/news/fomc-dots-2027-46-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/fomc-dots-2027-46-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>米連邦公開市場委員会（FOMC）が12月9日に公表した経済見通しでは、2027年末時点の政策金利見通しの中央値が4.6％となった。9月時点の4.1％から0.5％ポイント高く、現在の誘導目標レンジ（4.00〜4.25％）から0.25％の利上げ2回分に相当する水準だ。長期の中央値も3.2％から3.4％に改められた。</description>
+    </item>
+    <item>
+      <title>Annaly Capital Management（NLY）の分配金は1株当たり0.75ドル　2026年第4四半期分、支払いは2027年1月29日</title>
+      <link>https://invest.pug-o.jp/news/annaly-dividend-075-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/annaly-dividend-075-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>住宅ローン関連資産を運用するAnnaly Capital Managementの取締役会は、2026年第4四半期の普通株配当を1株当たり0.75ドルと決めた。基準日は12月31日で、支払いは2027年1月29日に予定されている。同社はREITとして課税される形態を選択している。</description>
+    </item>
     <item>
       <title>オルタナバンク「年末大感謝ファンドpart14 ID1226」は12月11日23時59分まで募集　目標利回り8.5％・募集総額1億4725万円</title>
       <link>https://invest.pug-o.jp/news/alternabank-part14-id1226-dec10.html</link>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/justfit-karuizawa-oversubscribed-dec9.html</guid>
       <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
       <description>シマダアセットパートナーズは9日、不動産クラウドファンディング「ジャストフィット軽井沢」への応募が募集金額6000万円を上回ったと発表した。抽選方式のため、募集期間は12月21日23時59分まで続く。想定利回りは年6.1％、想定運用期間は6カ月（182日）で、対象は軽井沢の全7戸の木造アパート。</description>
-    </item>
-    <item>
-      <title>日経平均株価の終値は9日、5万9354円99銭で前日比657円34銭安　TOPIXは3870.89</title>
-      <link>https://invest.pug-o.jp/news/nikkei-close-59354-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-59354-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-      <description>9日の東京株式市場で、日経平均株価は前日比657円34銭安の5万9354円99銭で取引を終えた。TOPIXは22.35ポイント安の3870.89。出来高は約21億6726万株だった。</description>
-    </item>
-    <item>
-      <title>イーサリアム財団、耐量子セキュリティのHegotáアップグレードを2027年第1四半期に支持　ETH価格は1413.28ドル</title>
-      <link>https://invest.pug-o.jp/news/ethereum-hegota-2027q1-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ethereum-hegota-2027q1-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-      <description>イーサリアム財団は、実行レイヤーに耐量子セキュリティを加えるHegotáアップグレードについて、2027年第1四半期のメインネット導入を支持する姿勢を示した。9日時点の集計では、イーサリアム価格は1413.28ドルで24時間比1.0％安、ビットコイン価格は4万7126.87ドルで同0.4％高だった。</description>
-    </item>
-    <item>
-      <title>ドル円は9日17時時点で161円20〜22銭　ユーロ円は175円10〜13銭、FOMC結果公表を控える</title>
-      <link>https://invest.pug-o.jp/news/usdjpy-1700-16120-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-1700-16120-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-      <description>9日の東京外国為替市場では、17時時点でドル円が161円20〜22銭で取引された。前日同時点との比較では68銭の円安・ドル高。ユーロ円は175円10〜13銭で、ユーロドルは1.0862〜63ドルだった。</description>
-    </item>
-    <item>
-      <title>いちご（2337）、FTSE EPRA Nareit Global Developed Indexへ12月21日付で新規組み入れ　REIT・不動産株指数とは</title>
-      <link>https://invest.pug-o.jp/news/ichigo-ftse-epra-nareit-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/ichigo-ftse-epra-nareit-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-      <description>いちごは12月7日、先進国の上場不動産会社とREITを対象とする「FTSE EPRA Nareit Global Developed Index」に、2026年12月21日付で新たに組み入れられると発表した。同指数は時価総額や株式流動性、不動産事業の収益構成などの基準で構成銘柄が選ばれる。発表は9日13時57分にFISCOを通じて伝えられた。</description>
     </item>
   </channel>
 </rss>
