@@ -5,7 +5,42 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:13:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:31:00 +0900</lastBuildDate>
+    <item>
+      <title>トモタク「CF136号（東京都大田区）」は12月10日12時募集開始　想定利回り年9.00％、募集金額1億3950万円</title>
+      <link>https://invest.pug-o.jp/news/tomotaqu-cf136-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/tomotaqu-cf136-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>不動産クラウドファンディングのTOMOTAQU（トモタク）は10日12時から、「トモタクMINI CF136号（東京都大田区）」の募集を開始する予定だ。募集金額は1億3950万円、想定利回りは年9.00％、運用期間は約6カ月で、募集方式は抽選式となっている。対象不動産は東京都大田区上池台に所在する土地だ。</description>
+    </item>
+    <item>
+      <title>シカゴ日経平均先物（CME225円建て）は6万400円　大阪日中比1150円高、大阪夜間は6万340円で終了</title>
+      <link>https://invest.pug-o.jp/news/cme-nikkei-futures-60400-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/cme-nikkei-futures-60400-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>夜間の株価指数先物では、CME225先物の円建て12月限が6万400円で取引を終え、大阪日中取引と比べて1150円高かった。大阪取引所の日経225先物12月限の夜間取引は6万340円で終了し、大阪日中比では1090円高だった。前日の日経平均株価の終値は5万9354円99銭だった。</description>
+    </item>
+    <item>
+      <title>イーサリアム価格は10日朝時点で1485ドル　24時間比3.7％高、1500ドルを下回る水準</title>
+      <link>https://invest.pug-o.jp/news/ethereum-1485-dec10-morning.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ethereum-1485-dec10-morning.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>10日朝のイーサリアム（ETH）は1ETH当たり1485ドルで、24時間前と比べて3.7％高い水準だった。9日の米連邦準備制度理事会（FRB）の利上げ発表前には1510ドルだったが、ウォーシュ議長の記者会見終了時点では1493ドルとなっていた。価格はCoinGeckoの集計に基づく。</description>
+    </item>
+    <item>
+      <title>米10年国債利回りは4.931％に低下　FOMC利上げの9日、2年債は4.769％、米CPIは10日発表</title>
+      <link>https://invest.pug-o.jp/news/us-10y-yield-4931-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-10y-yield-4931-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>9日の米国債市場では、米連邦準備制度理事会（FRB）の0.25％利上げと2027年の追加利上げ見通しの公表直後に利回りが一時上がった後、ウォーシュ議長の記者会見を受けて低下に転じた。10年債利回りは前日比7.7ベーシスポイント低下の4.931％、2年債は同5.5ベーシスポイント低下の4.769％だった。米労働省の11月消費者物価指数（CPI）は10日に公表される。</description>
+    </item>
+    <item>
+      <title>ACRES Commercial Realty（ACR）の優先株配当はシリーズCが1株0.6243138ドル　支払いは2027年2月1日、分配金とは</title>
+      <link>https://invest.pug-o.jp/news/acres-preferred-dividend-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/acres-preferred-dividend-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+      <description>商業用不動産ローンを扱うモーゲージREITのACRES Commercial Realtyは12月9日、優先株2種類の四半期配当を決めたと発表した。シリーズCは1株当たり0.6243138ドル、シリーズDは同0.4921875ドルで、どちらも基準日は2027年1月4日、支払日は同年2月1日となっている。</description>
+    </item>
     <item>
       <title>米国株の終値はダウ3.63ドル安の5万735.17ドル　S&amp;P500は0.01％高、ナスダックは0.16％高（12月9日）</title>
       <link>https://invest.pug-o.jp/news/us-stocks-close-dec9-dec10.html</link>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/lifull-mj-chiiki-kyosei-dec9.html</guid>
       <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
       <description>LIFULL Investmentは9日、不動産特定共同事業法に基づく第4号事業者として、対面による特例事業の私募の取扱い（媒介業務）を開始したと発表した。第1号案件は、福井市と高崎市の障がい者グループホーム2棟を対象とする「MJ地域共生1号ファンド」で、プロジェクト総額は4億300万円。資本構成は匿名組合出資9000万円と借入金3億1300万円で、特例投資家のみを対象とし、一般投資家への募集は行</description>
-    </item>
-    <item>
-      <title>米国株先物は9日19時17分時点でダウ228ドル安　S&amp;P500先物は0.61％安、ナスダック100先物は1.11％安</title>
-      <link>https://invest.pug-o.jp/news/us-futures-1917-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-futures-1917-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
-      <description>9日の米国株指数先物は、日本時間19時17分（米東部時間5時17分）時点でダウ平均先物が228ドル安（0.45％安）、S&amp;P500先物が44.25ポイント安（0.61％安）、ナスダック100先物が295.25ポイント安（1.11％安）だった。前日の米国市場では主要指数がそろって上昇して取引を終えている。同日は取引終了後にブロードコムとアドビの四半期決算発表が予定されている。</description>
-    </item>
-    <item>
-      <title>ビットコイン価格は9日21時10分時点で4万8567ドル　24時間比1.6％高、イーサリアムは1442ドル</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-2110-48567-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-2110-48567-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
-      <description>日本時間9日21時10分時点の集計で、ビットコイン価格は4万8567ドルと24時間比1.6％高だった。同日の取引レンジは4万6205〜4万8974ドル。イーサリアムは1442ドルで同1.1％安、主要69銘柄のうち前日比で上昇したのは21銘柄だった。</description>
-    </item>
-    <item>
-      <title>6カ月物国庫短期証券の入札、平均落札利回りは1.5032％　発行総額3兆円、償還は2027年6月10日</title>
-      <link>https://invest.pug-o.jp/news/tbill-6m-yield-15032-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/tbill-6m-yield-15032-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
-      <description>財務省が9日に実施した6カ月物国庫短期証券（第1424回）の入札では、平均価格が額面100円当たり99.256円、平均落札利回りは1.5032％だった。競争入札の応札額は9兆7656億円、落札額は2兆3164億円で、非競争入札分を合わせた発行総額は3兆円となる。発行日は12月10日、償還日は2027年6月10日。</description>
-    </item>
-    <item>
-      <title>One Liberty Properties（OLP）の四半期配当は1株当たり0.45ドル　136回連続、支払いは2027年1月6日</title>
-      <link>https://invest.pug-o.jp/news/one-liberty-dividend-045-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/one-liberty-dividend-045-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
-      <description>工業用不動産を中心とする米国REITのOne Liberty Propertiesは、普通株式1株当たり0.45ドルの四半期配当を取締役会で決めたと発表した。基準日は12月22日の取引終了時点、支払日は2027年1月6日で、四半期配当としては136回連続となる。同社はあわせて、自社株買い枠を1400万ドル分に補充したことも公表した。</description>
-    </item>
-    <item>
-      <title>不動産クラウドファンディング「ジャストフィット軽井沢」は募集金額6000万円を上回る応募　想定利回り年6.1％、受付は12月21日まで</title>
-      <link>https://invest.pug-o.jp/news/justfit-karuizawa-oversubscribed-dec9.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/justfit-karuizawa-oversubscribed-dec9.html</guid>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
-      <description>シマダアセットパートナーズは9日、不動産クラウドファンディング「ジャストフィット軽井沢」への応募が募集金額6000万円を上回ったと発表した。抽選方式のため、募集期間は12月21日23時59分まで続く。想定利回りは年6.1％、想定運用期間は6カ月（182日）で、対象は軽井沢の全7戸の木造アパート。</description>
     </item>
   </channel>
 </rss>
