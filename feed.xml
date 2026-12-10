@@ -5,7 +5,42 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:13:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:12:00 +0900</lastBuildDate>
+    <item>
+      <title>iDeCoの拠出限度額とは　2026年12月改正で最大月7万5000円、企業年金のない会社員は月6万2000円</title>
+      <link>https://invest.pug-o.jp/news/ideco-limit-75000-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ideco-limit-75000-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0900</pubDate>
+      <description>個人型確定拠出年金iDeCoは2026年12月に制度改正され、掛金の拠出限度額が引き上げられた。自営業者などの第1号被保険者は月額6万8000円から7万5000円に、企業年金に加入していない会社員は月額2万3000円から6万2000円になった。加入可能年齢も、一定の要件を満たす場合に70歳未満まで広げられている。</description>
+    </item>
+    <item>
+      <title>Custodian Property Income REITの分配金とは　2026年9月中間期は1株3.0ペンス、通期目標は6.0ペンス以上</title>
+      <link>https://invest.pug-o.jp/news/custodian-reit-interim-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/custodian-reit-interim-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0900</pubDate>
+      <description>英国のCustodian Property Income REITは12月10日、2026年9月30日終了の中間期決算を発表した。EPRA1株当たり利益は3.0ペンスで、中間期の配当も1株当たり3.0ペンスとされた。2027年3月期については、四半期配当1.5ペンスを継続し、通期で6.0ペンス以上とする目標が示されている。</description>
+    </item>
+    <item>
+      <title>米現物ビットコインETFは3営業日連続の純流入　12月9日分は1億7710万ドル、FBTCは1億3010万ドル</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-etf-inflow-177m-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-etf-inflow-177m-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0900</pubDate>
+      <description>米国の現物ビットコインETFには、12月9日分として1億7710万ドルの純流入があり、3営業日連続の純流入となった。銘柄別ではフィデリティのFBTCに1億3010万ドル、ブラックロックのIBITに6090万ドルが流入した。集計はFarside Investorsの資金フロー表に基づくものとして伝えられている。</description>
+    </item>
+    <item>
+      <title>長期金利とは　新発10年国債利回りは12月10日に2.635％、債券先物は128円43銭で終了</title>
+      <link>https://invest.pug-o.jp/news/jgb-10y-2635-close-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jgb-10y-2635-close-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0900</pubDate>
+      <description>12月10日の国内債券市場では、指標となる新発10年物国債の利回りが前日比0.015％低い2.635％で推移した。長期国債先物2026年12月限は128円43銭で取引を終えた。年限別の利回りは2年が1.820％、5年が2.062％、20年が3.546％と伝えられている。</description>
+    </item>
+    <item>
+      <title>日経平均株価の終値は5万9814円04銭　前日比459円05銭高、TOPIXは3894.61（12月10日）</title>
+      <link>https://invest.pug-o.jp/news/nikkei-close-59814-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-close-59814-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0900</pubDate>
+      <description>12月10日の東京株式市場で、日経平均株価は前日比459円05銭（0.77％）高い5万9814円04銭で取引を終えた。東証株価指数（TOPIX）は23.72ポイント高い3894.61だった。出来高は約22億9288万株で、東証プライムの値上がり銘柄数は1091、値下がりは387だった。</description>
+    </item>
     <item>
       <title>B-Den第34号【東京・一棟収益マンション】は12月14日18時30分から募集予定　予定利回り年3.0％、募集額1億5000万円</title>
       <link>https://invest.pug-o.jp/news/b-den-34-dec10.html</link>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-59900-dec10.html</guid>
       <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
       <description>後場寄り付きの東京株式市場では、日経平均株価が前日比500円あまり高い5万9900円前後まで水準を切り上げる場面があった。アドバンテストやキオクシア、ソフトバンクグループなどAI・半導体関連銘柄に買いが入ったと伝えられている。12時45分時点の東証プライムの売買代金は概算4兆4499億円、売買高は12億2640万株だった。</description>
-    </item>
-    <item>
-      <title>SMART FUND167号（愛知県碧南市宮町C棟・第2期）の募集は12月10日19時まで　想定利回り年6.00％、募集金額6230万円</title>
-      <link>https://invest.pug-o.jp/news/smart-fund167-deadline-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/smart-fund167-deadline-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>不動産クラウドファンディングの「SMART FUND167号（愛知県碧南市宮町C棟＜第2期＞）」は、募集の受付が12月10日19時までとなっている。募集金額は6230万円、想定利回りは年6.00％、運用期間は10カ月と案内されている。記事投稿時点の応募率は57％と伝えられた。</description>
-    </item>
-    <item>
-      <title>BRT Apartments（BRT）の四半期配当は1株当たり0.25ドル　支払いは2027年1月6日、分配金とは</title>
-      <link>https://invest.pug-o.jp/news/brt-dividend-025-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/brt-dividend-025-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>集合住宅を保有・運営するREITのBRT Apartmentsは、四半期配当を1株当たり0.25ドルと発表した。基準日は2026年12月22日の取引終了時点、支払日は2027年1月6日に設定されている。あわせて、配当再投資プランを当面停止し、2027年1月支払い分から現金で支払う方針も示された。</description>
-    </item>
-    <item>
-      <title>ビットコイン価格は4万9800ドル　10日は一時5万435ドル、前日比5％高の水準</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-49800-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-49800-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>ビットコイン価格は10日、インドネシア西部時間8時時点で前日比5％高い4万9800ドルとなった。取引の途中では5万435ドルまで値を付けている。米連邦準備制度理事会（FRB）の利上げ決定を受けた動きとして伝えられた。</description>
-    </item>
-    <item>
-      <title>ドル円相場は10日12時時点で161円05〜06銭　前日比16銭のドル高・円安</title>
-      <link>https://invest.pug-o.jp/news/usdjpy-16105-1200-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-16105-1200-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>12時時点の外国為替市場では、1ドル＝161円05銭から161円06銭で取引され、前日比は16銭のドル高・円安となった。ユーロ円は1ユーロ＝175円22銭から175円23銭で、前日比11銭のユーロ安・円高である。前日のニューヨーク市場では一時161円68銭まで円安が進んでいた。</description>
-    </item>
-    <item>
-      <title>日経平均株価の前場終値は5万9636円77銭　前日比281円78銭高、TOPIXは3891.42</title>
-      <link>https://invest.pug-o.jp/news/nikkei-morning-close-59636-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-morning-close-59636-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0900</pubDate>
-      <description>10日午前の東京株式市場で、日経平均株価は前日比281円78銭高い5万9636円77銭で前場の取引を終えた。東証株価指数（TOPIX）の午前終値は3891.42で、前日比は20.53ポイントのプラスだった。朝方には一時6万円台に乗せる場面もあった。</description>
     </item>
   </channel>
 </rss>
