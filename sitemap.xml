@@ -14232,6 +14232,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-futures-59950-1900-dec10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-16119-2100-dec10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/binance-340526btc-transfer-dec10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jreit-overseas-funds-dec10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/a-funding-no10-deadline-dec10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.5</priority>
@@ -14533,6 +14558,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E6%97%A5%E7%B5%8C225%E5%85%88%E7%89%A9.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.5</priority>
   </url>
