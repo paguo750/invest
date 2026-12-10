@@ -5,7 +5,42 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:12:00 +0900</lastBuildDate>
+    <item>
+      <title>A funding「10号 六角橋2丁目プロジェクト」の募集は12月11日11時まで　想定分配利回り年10％、募集金額6000万円</title>
+      <link>https://invest.pug-o.jp/news/a-funding-no10-deadline-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/a-funding-no10-deadline-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 +0900</pubDate>
+      <description>不動産クラウドファンディング「A funding」の10号案件（六角橋2丁目プロジェクト）は、募集期間が12月11日11時までとなっている。対象は横浜市神奈川区六角橋2丁目の物件で、東急東横線「白楽」駅から徒歩12分と案内されている。優先出資の募集金額は6000万円、出資単位は1口1万円、想定分配利回りは年10％で、元本や分配が保証されるものではない。</description>
+    </item>
+    <item>
+      <title>J-REITと海外投資家とは　東証REIT指数は12月8日に1613.00、約6年半ぶりの水準</title>
+      <link>https://invest.pug-o.jp/news/jreit-overseas-funds-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jreit-overseas-funds-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 +0900</pubDate>
+      <description>日本経済新聞は12月10日、国内REIT市場における海外ファンドの売買動向を伝えた。2026年は海外ファンドの売りが相場の下落を主導したとされる一方、直近では日本への低い配分を戻そうとする動きも見られるとしている。東証REIT指数は12月8日に1613.00となり、およそ6年半ぶりの水準まで下落していた。</description>
+    </item>
+    <item>
+      <title>バイナンス、約34万526BTCを新アドレスへ移管　公開鍵の露出を抑える措置と説明</title>
+      <link>https://invest.pug-o.jp/news/binance-340526btc-transfer-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/binance-340526btc-transfer-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 +0900</pubDate>
+      <description>暗号資産取引所バイナンスは、コールドウォレットで保管する約34万526BTCを8つの新しいビットコインアドレスへ移した。移管額は約150億ドル相当と集計されており、同社は保管中の資産にひも付く公開鍵の露出を抑える予防措置だと説明している。利用者の残高や入出金には影響せず、利用者側の手続きも不要と案内された。</description>
+    </item>
+    <item>
+      <title>ドル円相場は10日21時時点で161円19〜20銭　ユーロ円は175円07〜09銭</title>
+      <link>https://invest.pug-o.jp/news/usdjpy-16119-2100-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-16119-2100-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 +0900</pubDate>
+      <description>12月10日21時現在の外国為替相場では、1ドルは161円19銭から161円20銭で取引されていた。前日比では2銭のドル高・円安だった。1ユーロは175円07銭から175円09銭で、前日比4銭のユーロ高・円安とされている。</description>
+    </item>
+    <item>
+      <title>日経225先物は10日19時時点で5万9950円　2027年3月限は前日比80円安、出来高1780枚</title>
+      <link>https://invest.pug-o.jp/news/nikkei-futures-59950-1900-dec10.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-futures-59950-1900-dec10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 +0900</pubDate>
+      <description>大阪取引所の日経225先物期近2027年3月限は、12月10日19時時点で前日比80円安の5万9950円で推移していた。同日の日経平均株価の現物終値5万9814円04銭に対しては、135円96銭高い水準だった。19時時点の出来高は1780枚と伝えられている。</description>
+    </item>
     <item>
       <title>iDeCoの拠出限度額とは　2026年12月改正で最大月7万5000円、企業年金のない会社員は月6万2000円</title>
       <link>https://invest.pug-o.jp/news/ideco-limit-75000-dec10.html</link>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-59843-1400-dec10.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:00:00 +0900</pubDate>
       <description>14時時点の東京株式市場では、日経平均株価が5万9843円03銭となり、前日終値と比べて488円04銭高い水準で推移した。東証株価指数（TOPIX）は前日比28.33ポイント高の3899.22だった。前場終値の5万9636円77銭から、日経平均は200円あまり水準を切り上げた形である。</description>
-    </item>
-    <item>
-      <title>Funds「RIZAPグループ ヘルスケアファンド#1」は先着募集を12月14日まで受付　予定利回り年3.00％、募集総額3億円</title>
-      <link>https://invest.pug-o.jp/news/funds-rizap-healthcare1-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/funds-rizap-healthcare1-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
-      <description>貸付投資のFundsでは、RIZAPグループを借り手企業とする「RIZAPグループ ヘルスケアファンド#1」の先着募集が12月9日から始まっている。募集総額は3億円（抽選募集2.9億円、先着募集0.1億円）、予定利回りは年率3.00％（税引前）、運用期間は約12カ月と案内された。先着募集の受付は12月14日までで、運用開始は12月25日の予定となっている。</description>
-    </item>
-    <item>
-      <title>H&amp;R REITの分配金とは　2026年12月分は1口当たり0.05カナダドル、特別分配金2.75カナダドルも発表</title>
-      <link>https://invest.pug-o.jp/news/hr-reit-distribution-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/hr-reit-distribution-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
-      <description>カナダのH&amp;R Real Estate Investment Trustは、2026年12月分の月次分配金を1口当たり0.05カナダドルと発表した。基準日は12月31日、分配日は2027年1月15日で、年換算では0.60カナダドルとなる。あわせて1口当たり2.75カナダドルの特別分配金も発表され、内訳は現金2.30カナダドルと口数による0.45カナダドル分とされた。</description>
-    </item>
-    <item>
-      <title>ビットコイン価格は10日11時30分時点で4万8875ドル　前日の同じ時間から3％高、5万ドル台回復後に押し戻し</title>
-      <link>https://invest.pug-o.jp/news/bitcoin-48875-1130-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-48875-1130-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
-      <description>11時30分時点のビットコイン価格は4万8875ドルで、前日の同じ時間と比べて3％高い水準となった。9日夜には5万ドル台を回復したが、10日4時の米連邦準備制度理事会（FRB）の利上げ決定後に押し戻されたと伝えられている。高値は5万1476ドル手前で止まった。</description>
-    </item>
-    <item>
-      <title>米消費者物価指数（CPI）11月分は12月10日22時30分発表　市場予想は前年比3.7％、コア前年比2.9％</title>
-      <link>https://invest.pug-o.jp/news/us-cpi-nov-schedule-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-cpi-nov-schedule-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
-      <description>11月分の米消費者物価指数（CPI）は、日本時間12月10日22時30分に発表が予定されている。市場予想は総合が前月比0.1％のマイナス、前年比3.7％のプラスで、食品とエネルギーを除くコア指数は前月比0.2％、前年比2.9％とされている。同じ時刻には前週分の米新規失業保険申請件数も公表される予定である。</description>
-    </item>
-    <item>
-      <title>日経平均株価は10日後場寄りに5万9900円前後　前日比500円あまり高、売買代金は4兆4499億円</title>
-      <link>https://invest.pug-o.jp/news/nikkei-afternoon-59900-dec10.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-59900-dec10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 +0900</pubDate>
-      <description>後場寄り付きの東京株式市場では、日経平均株価が前日比500円あまり高い5万9900円前後まで水準を切り上げる場面があった。アドバンテストやキオクシア、ソフトバンクグループなどAI・半導体関連銘柄に買いが入ったと伝えられている。12時45分時点の東証プライムの売買代金は概算4兆4499億円、売買高は12億2640万株だった。</description>
     </item>
   </channel>
 </rss>
