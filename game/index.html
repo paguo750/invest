@@ -965,7 +965,7 @@ goalAppliedFor: null, lastLog: []};
 }
 function rankIdx() { return rankIndex(G.housePoints);}
 // ---- GA4 計測（投資サイトと同一プロパティ。gtag が無い環境でもゲームは完全に動作する） ----
-function gaEvent(name, params) { try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {} }
+function gaEvent(name, params) { try { if (typeof gtag === 'function') { const o = { game_id: 'invest_life' }; if (params) for (const k in params) o[k] = params[k]; gtag('event', name, o); } } catch (e) {} }
 function assetBand(n) { if (n < 0) return 'minus'; if (n < 1000) return '0-999'; if (n < 3000) return '1000-2999'; if (n < 5000) return '3000-4999'; if (n < 10000) return '5000-9999'; return '10000+'; }
 function happyBand(h) { if (h < 50) return '0-49'; if (h < 100) return '50-99'; if (h < 150) return '100-149'; if (h < 300) return '150-299'; return '300+'; }
 // ---- GA4 共通ファネル（訪問→開始→5分→セーブ→翌日再訪） ----
@@ -1122,12 +1122,16 @@ if (play5Timer) { clearTimeout(play5Timer); play5Timer = null; }
 const id = lifeId;
 play5Timer = setTimeout(() => {
 play5Timer = null;
-if (G && G.life && G.life.id === id && !G.life.finished) gaEvent('play_5min', { generation: G.life.gen });
+if (G && G.life && (!id || G.life.id === id) && !G.life.finished) gaEvent('play_5min', { generation: G.life.gen });
 }, PLAY5MIN_MS);
 }
 function fmt(n) { return Math.round(n).toLocaleString('ja-JP');}
 function $(id) { return document.getElementById(id);}
 
+function gaSaveAikotoba() { // export click + copy used to double-count; once per tab session
+  try { if (sessionStorage.getItem('investLifeSaveCode')) return; sessionStorage.setItem('investLifeSaveCode', '1'); } catch (e) {}
+  gaEvent('save_done', { method: 'aikotoba' });
+}
 function saveGame(silent) {
 try {
 localStorage.setItem(SAVE_KEY, JSON.stringify(G));
@@ -1228,7 +1232,7 @@ G.life = st; G.pendingInheritance = 0; G.pendingJikka = false; G.lastLog = [{ ty
 const startMissionName = checkStartMissions(st);
 if (startMissionName) G.lastLog.unshift({ type: 'event', text: '🎉 今週の家系ミッション達成！「' + startMissionName + '」家の格 +3pt'});
 gaEvent('life_start', { generation: st.gen });
-gaEvent('game_start', { generation: st.gen });
+gaEvent('game_start', { generation: st.gen, trigger: 'life_start' });
 armPlay5min(st.id);
 if (st.gen >= 2) gaEvent('generation_start', { generation: st.gen });
 saveGame(true);
@@ -1553,6 +1557,13 @@ G = loadGame() || freshState();
 if (ensureMission()) saveGame(true);
 ensureTodayStamp();
 checkReturnVisit();
+// GA4 funnel reliability (2026-12-11): resuming an in-progress life also counts as a
+// session start and re-arms play_5min (previously only a brand-new life did).
+if (G && G.life && !G.life.finished) {
+  armPlay5min(G.life.id || null);
+  try { if (!sessionStorage.getItem('investLifeStart')) { sessionStorage.setItem('investLifeStart', '1');
+    gaEvent('game_start', { generation: G.life.gen, trigger: 'resume' }); } } catch (e) {}
+}
 $('startBtn').addEventListener('click', startLife);
 $('advanceBtn').addEventListener('click', advance);
 document.querySelectorAll('.presetBtn').forEach(b => b.addEventListener('click', () => {
@@ -1605,9 +1616,9 @@ document.querySelectorAll('.exportBtn').forEach(b => b.addEventListener('click',
 const code = encodeAikotoba();
 document.querySelectorAll('.aikotobaOut').forEach(t => { t.value = code;});
 showSaveMsg('あいことばを発行しました。', false);
-gaEvent('save_done', { method: 'aikotoba' });
+gaSaveAikotoba();
 }));
-document.querySelectorAll('.aikotobaOut').forEach(t => t.addEventListener('copy', () => gaEvent('save_done', { method: 'aikotoba' })));
+document.querySelectorAll('.aikotobaOut').forEach(t => t.addEventListener('copy', () => gaSaveAikotoba()));
 document.querySelectorAll('.importBtn').forEach(b => b.addEventListener('click', () => {
 const ta = b.closest('.aikotobaBox').querySelector('.aikotobaIn');
 try {
