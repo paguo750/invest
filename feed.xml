@@ -5,7 +5,35 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:12:00 +0900</lastBuildDate>
+    <item>
+      <title>ビットコイン価格とは　12月11日のスナップショットで4万7385ドル、安値は4万6693ドル</title>
+      <link>https://invest.pug-o.jp/news/btc-47385-snapshot-dec11.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/btc-47385-snapshot-dec11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0900</pubDate>
+      <description>12月11日の市場スナップショットでは、ビットコインは4万7385ドルで、24時間で4.69％下げていた。取引レンジの高値は4万9718ドル、安値は4万6693ドルだった。イーサリアムは安値1437ドルをつけた後、1465ドルで推移し、24時間で1.99％安と記録されている。</description>
+    </item>
+    <item>
+      <title>Agree Realtyの分配金とは　月次配当は1株0.271ドル、支払いは2027年1月15日</title>
+      <link>https://invest.pug-o.jp/news/agree-realty-dividend-0271-dec11.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/agree-realty-dividend-0271-dec11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0900</pubDate>
+      <description>米国の商業用不動産REITであるAgree Realty（NYSE: ADC）は、月次配当を1株当たり0.271ドルと発表した。金額は前回と同水準で、支払いは2027年1月15日、基準日と権利落ち日はいずれも2026年12月31日とされている。同社の優先株についても、シリーズA優先株の月次配当が1株0.0885ドルと発表された。</description>
+    </item>
+    <item>
+      <title>長期金利とは　新発10年国債利回りは12月11日に一時2.555％、約7カ月ぶりの低水準</title>
+      <link>https://invest.pug-o.jp/news/jgb-10y-2555-dec11.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/jgb-10y-2555-dec11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0900</pubDate>
+      <description>11日午前の国内債券市場で、長期金利の指標となる新発10年物国債の利回りは一時2.555％まで低下した。前日終値は2.635％で、前日比0.080％低い水準となり、5月12日以来およそ7カ月ぶりの低さとなった。国内外の株価下落を受け、相対的に安全な資産とされる債券への買いが優勢になったと報じられている。</description>
+    </item>
+    <item>
+      <title>日経平均株価の後場寄り付きとは　12月11日12時55分は5万7998円31銭、前日比1815円73銭安</title>
+      <link>https://invest.pug-o.jp/news/nikkei-afternoon-57998-dec11.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-afternoon-57998-dec11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0900</pubDate>
+      <description>後場寄り付きの東京株式市場では、日経平均株価が前日比1800円安前後で推移し、前場終値（5万7888円12銭）から下げ幅がやや縮小した。12時55分時点の値は5万7998円31銭で、前日比1815円73銭（3.03％）安だった。外国為替市場ではドル円が1ドル＝161円60銭近辺で推移していた。</description>
+    </item>
     <item>
       <title>ロイター短観とは　12月は製造業DIがプラス23、非製造業DIはプラス35で横ばい</title>
       <link>https://invest.pug-o.jp/news/reuters-tankan-dec-2026-dec11.html</link>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-below-47000-dec11.html</guid>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <description>12月11日8時45分時点のビットコインは4万6977ドル前後で取引され、4万7000ドルを下回る水準となった。CoinMarketCapの集計では、24時間前と比べて7.08％安とされている。前日の取引では5万1081ドルの高値をつけた後、4万8000ドルを割り込む場面があった。</description>
-    </item>
-    <item>
-      <title>ドル円相場とは　12月11日9時時点で161円57〜59銭、ユーロ円は173円86〜89銭</title>
-      <link>https://invest.pug-o.jp/news/usdjpy-16157-0900-dec11.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/usdjpy-16157-0900-dec11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <description>共同通信の為替相場では、12月11日9時時点で1ドル＝161円57〜59銭とされた。前日比は51銭のドル安・円高水準として示されている。1ユーロは173円86〜89銭で、前日比1円14銭のユーロ高・円安水準だった。</description>
-    </item>
-    <item>
-      <title>Beyont（674A）のIPO初値とは　12月11日に東証グロース上場、初値は2057円</title>
-      <link>https://invest.pug-o.jp/news/beyont-674a-ipo-2057-dec11.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/beyont-674a-ipo-2057-dec11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <description>東証グロース市場に新規上場したBeyontは12月11日午前9時、公開価格2050円を7円上回る2057円で初値をつけた。公開価格に対する初値の差は0.3％とされている。同社はAIソリューション事業などを手がける企業として上場承認を受けていた。</description>
-    </item>
-    <item>
-      <title>スバル興業（9632）のTOBとは　前田道路が1株7824円で12月11日から2027年2月2日まで実施</title>
-      <link>https://invest.pug-o.jp/news/subaru-kogyo-tob-7824-dec11.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/subaru-kogyo-tob-7824-dec11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <description>インフロニア・ホールディングスの子会社である前田道路は、スバル興業に対する公開買付け（TOB）を12月11日に開始した。買付価格は1株7824円で、期間は2027年2月2日までの33営業日とされている。スバル興業の取締役会はTOBへの賛同と応募推奨を決議しており、手続きを経て上場廃止となる予定だと開示された。</description>
-    </item>
-    <item>
-      <title>日経平均株価の寄り付きとは　12月11日は997円62銭安の5万8816円42銭、TOPIXは3838.27</title>
-      <link>https://invest.pug-o.jp/news/nikkei-open-58816-dec11.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/nikkei-open-58816-dec11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <description>11日午前の東京株式市場で、日経平均株価は前営業日比997円62銭安の5万8816円42銭で始まった。東証株価指数（TOPIX）の始値は56.34ポイント安の3838.27だった。下げ幅はその後、一時1600円を超えたと報じられている。</description>
     </item>
   </channel>
 </rss>
