@@ -14622,6 +14622,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/chiron-medical-portfolio-sale-12b-dec11.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/economic-calendar-dec14-18-tankan-boj.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/eth-staking-exit-queue-151m-dec11.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-final-close-48993-dec11.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tson-funding-400-funds-dec11.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/funvest-nsg-niigata-10-2-dec16.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.5</priority>
@@ -14673,6 +14703,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/FRB.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/Funvest.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.5</priority>
   </url>
