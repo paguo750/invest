@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="米国株式の通常取引時間（現地9時30分～16時）とサマータイムによる日本時間の切り替わり、約定日の翌営業日に受け渡すT+1決済、円貨決済と外貨決済における為替の扱いを、仮の株価と為替レートでの計算例とあわせて整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/beikoku-kabu-torihiki.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="米国株式の通常取引時間（現地9時30分～16時）とサマータイムによる日本時間の切り替わり、約定日の翌営業日に受け渡すT+1決済、円貨決済と外貨決済における為替の扱いを、仮の株価と為替レートでの計算例とあわせて整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/beikoku-kabu-torihiki.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="米国株式の通常取引時間（現地9時30分～16時）とサマータイムによる日本時間の切り替わり、約定日の翌営業日に受け渡すT+1決済、円貨決済と外貨決済における為替の扱いを、仮の株価と為替レートでの計算例とあわせて整理します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替", "item": "https://invest.pug-o.jp/learn/beikoku-kabu-torihiki.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替", "description": "米国株式の通常取引時間（現地9時30分～16時）とサマータイムによる日本時間の切り替わり、約定日の翌営業日に受け渡すT+1決済、円貨決済と外貨決済における為替の扱いを、仮の株価と為替レートでの計算例とあわせて整理します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/beikoku-kabu-torihiki.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">米国株の取引時間と決済のしくみ｜現地時間・サマータイム・T+1決済と為替</h1>
+<section class="post-summary">
+<p>米国株式の取引は、日本の夜から未明にかけて行われます。ニューヨーク証券取引所やナスダックの通常取引時間は現地時間（東部時間）の9時30分から16時までで、日本時間への換算は、米国がサマータイムを採用している期間かどうかで1時間ずれます。また、売買が成立した日と、代金や株式の受け渡しが完了する日は同じではなく、米国では原則として約定日の翌営業日に決済するT+1の仕組みが使われています。ここでは取引時間の換算、決済の流れ、円とドルの為替がどこで関わるかを確認します。</p>
+</section>
+<section>
+<h2>通常取引時間は現地9時30分～16時、日本時間は季節でずれる</h2>
+<p>ニューヨーク証券取引所（NYSE）とナスダック（Nasdaq）の通常取引時間は、現地の東部時間で9時30分から16時まで、昼休みなしの連続取引です。日本との時差は、米国が標準時間の期間は14時間、サマータイム（夏時間）の期間は13時間です。そのため日本時間では、標準時間の期間は23時30分から翌6時まで、サマータイムの期間は22時30分から翌5時までが通常取引時間となります。</p>
+<p>サマータイムは、原則として3月の第2日曜日から11月の第1日曜日まで適用されます。切り替わりの前後では、日本時間で見た取引の開始・終了時刻が1時間前後するため、注文の有効期限や決算発表の時刻を確認する際は、現地時間と日本時間のどちらで表示されているかを確認することが前提になります。米国の祝日は市場が休場し、感謝祭の翌日など、通常より早く取引が終わる半日休場の日もあります。</p>
+<p>通常取引時間の前後には、プレマーケットとアフターマーケットと呼ばれる時間外取引の時間帯があります。時間外取引では、参加者が通常時間より少なく、売買の気配の差（スプレッド）が広がりやすい性質があります。日本の証券会社経由で時間外取引が利用できるかどうか、注文方法に制限があるかどうかは、証券会社ごとに取扱いが異なります。注文受付時間そのものも証券会社のシステムごとに定められています。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>米国株の取引時間と決済の整理</caption>
+<thead><tr><th>項目</th><th>内容</th><th>日本時間・備考</th></tr></thead>
+<tbody>
+<tr><td>通常取引時間（現地）</td><td>東部時間9時30分～16時</td><td>昼休みなしの連続取引</td></tr>
+<tr><td>標準時間の期間</td><td>時差14時間</td><td>23時30分～翌6時</td></tr>
+<tr><td>サマータイムの期間</td><td>時差13時間（3月第2日曜～11月第1日曜が原則）</td><td>22時30分～翌5時</td></tr>
+<tr><td>時間外取引</td><td>プレマーケット／アフターマーケット</td><td>取扱いの有無と条件は証券会社による</td></tr>
+<tr><td>決済（受け渡し）</td><td>T+1（約定日の翌営業日）</td><td>2024年5月28日から米国の標準</td></tr>
+<tr><td>取引通貨</td><td>米ドル建て</td><td>円貨決済では為替換算が入る</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>決済はT+1、為替は「円貨決済か外貨決済か」で関わり方が変わる</h2>
+<p>株式の売買では、注文が成立した日（約定日）と、代金の支払いと株式の受け渡しが完了する日（受渡日）が分かれています。米国では2024年5月28日から、ほとんどの証券取引について、約定日の翌営業日に決済するT+1が標準となりました。たとえば月曜日に約定した取引は、火曜日が営業日であれば火曜日に決済されます。金曜日に約定した場合は、翌営業日の月曜日が受渡日になります。日本の株式の受渡しが原則として約定日の2営業日後（T+2）であることとは異なる点です。</p>
+<p>日本の証券会社で米国株を売買する場合、代金の決済方法として円貨決済と外貨決済が用意されていることが一般的です。円貨決済は、約定したドル建て金額を証券会社の定める為替レートで円に換算して受け渡す方法です。外貨決済は、あらかじめ用意した米ドルで代金を受け渡し、為替換算は自分で両替する時点で行う方法です。どちらの方法でも、株価の動きに加えて為替レートの動きが円建ての損益に影響する構造は共通しています。</p>
+<p>為替レートには、証券会社が定める換算レートに手数料相当分が含まれる場合があります。買付時と売却時で適用されるレートの決まり方（約定日のレートか、受渡日のレートか）は証券会社ごとに異なります。取引手数料も、約定代金に対する割合や最低手数料など、証券会社ごとに定められています。株価そのものの変動と、為替・手数料による差を分けて確認することが、円建ての結果を読み解く手順になります。</p>
+<div class="example-box">
+<h3>株価と為替の両方が動いた場合の円建て計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、株価100ドルの米国株を10株買い付け、取引手数料が10ドル、適用される為替レートが1ドル＝150円だとします。ドル建ての支払額は100ドル×10株＋10ドル＝1,010ドルで、円建てでは1,010ドル×150円＝151,500円です。</p>
+<p>その後、株価が110ドルに上がり、為替が1ドル＝140円の円高になった時点で10株すべてを売却し、手数料が同じく10ドルだとします。受け取り額は110ドル×10株－10ドル＝1,090ドルで、円建てでは1,090ドル×140円＝152,600円です。株価は10％上昇していますが、円建ての差額は152,600円－151,500円＝1,100円にとどまる計算になります。税金は含めていない単純計算であり、株価の変動と為替の変動が掛け算で重なることを示す例です。</p>
+</div>
+</section>
+<section>
+<h2>権利確定や配当では現地の日付が基準になる</h2>
+<p>配当の権利確定日や株式分割の基準日など、企業のコーポレートアクションの日付は、現地市場の営業日を基準に定められます。日本時間では日付がずれて見えるため、「権利付き最終日」が日本時間の何日の取引に当たるかは、現地の日付に換算して確認する必要があります。決済がT+1であることは、権利確定の判定にも関係します。</p>
+<p>米国株の配当には、現地での源泉徴収と日本での源泉徴収の両方が関係します。配当金は米ドルで支払われ、円貨決済を選んでいる場合は為替換算されて入金されます。支払日は現地の支払日から数日遅れて入金されるのが一般的で、入金のタイミングも証券会社ごとに異なります。配当の金額、税金、為替換算の3つが手取りを決める要素です。</p>
+<p>取引単位は原則として1株からで、日本の単元株制度のような100株単位の制約はありません。一方で、注文方法は指値・成行などの基本形に加え、証券会社によって利用できる注文方法が異なります。サーキットブレーカーと呼ばれる、市場全体の下落幅に応じて取引を一時停止する仕組みも米国市場には用意されています。取引時間、決済、為替、権利関係の日付という4つの時計を分けて確認することが、米国株の仕組みの読み方です。</p>
+<p>決済のT+1化は、約定から受け渡しまでの期間を短くすることで、取引相手が決済できなくなるリスクや、資金が拘束される期間を減らす目的で導入されました。日本から米国株を取引する場合、約定日は現地の営業日で判定され、日本の祝日と現地の営業日がずれる場面では、代金の受け渡しや売却代金の出金可能日が日本の感覚と異なる場合があります。約定日、受渡日、出金可能日という3つの日付は、証券会社の取引明細や入出金画面で分けて確認できる項目です。為替レートの表示も、買付時と売却時で適用される換算レートの決まり方を確認する前提になります。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>米国株の取引は現地時間で進み、日本時間への換算はサマータイムの有無で1時間変わります。決済は約定日の翌営業日のT+1が標準で、代金は米ドル建てのため、円建ての結果には株価と為替の両方の変動が掛かります。</p>
+<p>本ページは取引の仕組みの一般的な説明であり、特定の銘柄への投資を示すものではありません。取引時間や注文受付時間、為替換算の方法、手数料は証券会社ごとに異なるため、利用する証券会社の公表情報と、NYSEやナスダック、米国証券取引委員会（SEC）の公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>通常取引時間は現地東部時間9時30分～16時で、日本時間では標準時間23時30分～翌6時、サマータイム22時30分～翌5時です。</li>
+<li>サマータイムは原則3月第2日曜日から11月第1日曜日まで適用され、日本時間の換算が1時間ずれます。</li>
+<li>決済は2024年5月28日からT+1（約定日の翌営業日）が米国の標準です。</li>
+<li>円貨決済では約定金額が為替換算され、外貨決済では米ドルのまま受け渡されます。</li>
+<li>円建ての損益は、株価の変動と為替の変動が掛け算で重なって決まります。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.sec.gov/" target="_blank" rel="noopener">米国証券取引委員会（SEC）公式サイト</a></li>
+<li><a href="https://www.nyse.com/" target="_blank" rel="noopener">ニューヨーク証券取引所（NYSE）公式サイト</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/gaikoku-kabu-zeikin.html"><span class="card-body"><span class="article-headline">外国株式の配当と税金のしくみ｜現地源泉徴収と外国税額控除</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+<a class="article-card" href="/learn/kawase-yoin.html"><span class="card-body"><span class="article-headline">為替レートが動く要因</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
