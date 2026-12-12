@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTS・夜間取引のしくみ｜私設取引システムと取引所との違い｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="PTS（私設取引システム）が証券取引所を介さずに上場株式等を売買する仕組みであること、取引時間・取扱銘柄・注文方法が取引所や取次証券会社によって異なること、夜間取引の価格が翌日の取引所の価格と一致しない理由を、仮の株価での計算例とあわせて整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kabu-pts-yakan.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="PTS・夜間取引のしくみ｜私設取引システムと取引所との違い｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="PTS（私設取引システム）が証券取引所を介さずに上場株式等を売買する仕組みであること、取引時間・取扱銘柄・注文方法が取引所や取次証券会社によって異なること、夜間取引の価格が翌日の取引所の価格と一致しない理由を、仮の株価での計算例とあわせて整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kabu-pts-yakan.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PTS・夜間取引のしくみ｜私設取引システムと取引所との違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PTS・夜間取引のしくみ｜私設取引システムと取引所との違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="PTS（私設取引システム）が証券取引所を介さずに上場株式等を売買する仕組みであること、取引時間・取扱銘柄・注文方法が取引所や取次証券会社によって異なること、夜間取引の価格が翌日の取引所の価格と一致しない理由を、仮の株価での計算例とあわせて整理します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="PTS・夜間取引のしくみ｜私設取引システムと取引所との違い｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "PTS・夜間取引のしくみ｜私設取引システムと取引所との違い", "item": "https://invest.pug-o.jp/learn/kabu-pts-yakan.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PTS・夜間取引のしくみ｜私設取引システムと取引所との違い", "description": "PTS（私設取引システム）が証券取引所を介さずに上場株式等を売買する仕組みであること、取引時間・取扱銘柄・注文方法が取引所や取次証券会社によって異なること、夜間取引の価格が翌日の取引所の価格と一致しない理由を、仮の株価での計算例とあわせて整理します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-pts-yakan.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ PTS・夜間取引のしくみ｜私設取引システムと取引所との違い</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">PTS・夜間取引のしくみ｜私設取引システムと取引所との違い</h1>
+<section class="post-summary">
+<p>上場株式の売買は東京証券取引所などの金融商品取引所で行われるのが基本ですが、取引所を介さずに売買を成立させる電子取引システムも存在します。それがPTS（Proprietary Trading System、私設取引システム）です。PTSは証券会社が内閣総理大臣の認可を受けて運営する取引の場で、取引所の取引時間外である夜間にも売買できる場合があります。ここではPTSと取引所の違い、夜間取引の時間帯と価格の性質を確認します。運営会社や取次証券会社によって条件が異なるため、個別の確認が必要です。</p>
+</section>
+<section>
+<h2>PTSは取引所の外にある、認可を受けた売買の場</h2>
+<p>PTSは、金融商品取引法に基づいて認可を受けた私設取引システム運営業務として、証券会社が運営する電子的な売買の場です。投資家は、PTSへの取次ぎを行う証券会社に注文を出し、その注文がPTS上で他の注文と合致すれば売買が成立します。売買の相手方はPTSに参加する他の投資家や証券会社であり、取引所の立会市場とは別の注文の集まりの中で価格が形成されます。</p>
+<p>取引所との違いは、まず運営主体と取引時間にあります。東京証券取引所の立会時間は9時から11時30分までの前場と、12時30分から15時30分までの後場です。これに対しPTSは、運営会社ごとに日中のセッションと夜間のセッションが設定されています。たとえばジャパンネクスト証券のPTSでは、日中セッションと、17時から翌朝6時までの夜間セッションが公表されています。ただし、個人投資家が実際に注文できる時間帯は、取次証券会社ごとに受付時間が定められており、PTSの運営時間よりも短い場合があります。</p>
+<p>取扱銘柄もPTSごとに指定されます。取引所に上場している銘柄のすべてがPTSで売買できるわけではなく、運営会社が指定した銘柄に限られます。注文方法についても、指値注文のみで成行注文が使えない場合や、信用取引の取扱いが現物取引と異なる場合など、取引所のルールとは別の条件が定められています。呼値の単位（価格の刻み幅）が取引所より細かく設定されているPTSもあります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>取引所とPTSの違いの整理</caption>
+<thead><tr><th>項目</th><th>金融商品取引所（東証の例）</th><th>PTS（私設取引システム）</th></tr></thead>
+<tbody>
+<tr><td>運営主体</td><td>取引所（日本取引所グループ傘下）</td><td>認可を受けた証券会社</td></tr>
+<tr><td>取引時間</td><td>前場9時～11時30分、後場12時30分～15時30分</td><td>運営会社ごとに日中・夜間セッションを設定</td></tr>
+<tr><td>夜間取引</td><td>立会市場はなし</td><td>夜間セッションがあるPTSでは可能（受付時間は取次証券会社による）</td></tr>
+<tr><td>取扱銘柄</td><td>上場銘柄</td><td>運営会社が指定した銘柄</td></tr>
+<tr><td>注文方法</td><td>指値・成行など取引所のルール</td><td>指値のみ等、PTSと取次証券会社の条件による</td></tr>
+<tr><td>決済・保管</td><td>日本証券クリアリング機構等を通じて決済</td><td>PTSの約定も清算機関・証券保管振替機構を通じて決済される場合がある</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>夜間取引の価格は、翌日の取引所の価格とは別に形成される</h2>
+<p>夜間取引では、その日の取引所の終値が確定した後も、海外市場の動きや企業の発表などを受けて売買が行われます。夜間に成立した価格は、その時点のPTS参加者の注文で形成された価格であり、翌日の取引所の始値がその価格と一致する保証はありません。翌朝の取引所では、板寄せの仕組みで始値が決まり、夜間のPTS価格とは異なる水準から取引が始まる場合があります。</p>
+<p>PTSの参加者は取引所全体の参加者よりも限られるため、銘柄によっては売買の注文が少なく、買気配と売気配の差（スプレッド）が取引所よりも広い場合があります。注文数量に対して板の数量が少ない場合は、希望する価格で希望する数量が成立しないこともあります。価格制限については、取引所の制限値幅の考え方を参照する形で、PTSごとに上限・下限のルールが定められています。</p>
+<p>決済の面では、PTSで成立した売買も、清算機関や証券保管振替機構を通じた受け渡しの仕組みに乗る形が一般的です。国内株式の受渡しは原則として約定日の2営業日後ですが、夜間取引の約定がどの営業日の約定として扱われるかは、取次証券会社の取扱いで確認する事項です。権利確定日に関わる売買では、夜間取引の約定日判定が権利の有無に関わる場合があるため、注意が必要です。</p>
+<div class="example-box">
+<h3>取引所の終値とPTS夜間価格が異なる場合の計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、ある銘柄のその日の取引所の終値が1,000円で、夜間のPTSで1,020円の売り注文に対して100株の買い注文が成立したとします。約定代金は1,020円×100株＝102,000円で、終値で計算した場合の100,000円との差は2,000円です。手数料は含めていません。</p>
+<p>この2,000円の差は、夜間の時点で形成された価格と、その日の取引所の終値との差を示すものです。翌日の取引所の始値が1,020円になるとは限らず、1,000円付近から始まる場合も、1,020円より高い水準から始まる場合もあり得ます。夜間価格は翌日の価格の先行指標として参照される場面もありますが、参加者の範囲が限られるため、取引所の価格形成とは別の数字として読む必要があります。</p>
+</div>
+</section>
+<section>
+<h2>最良執行と、証券会社の取次ぎの仕組み</h2>
+<p>証券会社には、顧客の注文を最良の条件で執行するよう努める最良執行の義務があります。複数の取引の場がある銘柄では、注文を取引所に出すかPTSに出すかを、価格や約定の可能性などの条件で振り分けるSOR（スマート・オーダー・ルーティング）と呼ばれる仕組みを使う証券会社もあります。投資家が取引の場を指定できる場合と、証券会社の執行方針に基づいて振り分けられる場合があります。</p>
+<p>PTS取引を利用するには、取次ぎを行う証券会社に口座があり、PTS取引に関する説明書の交付や同意などの手続きを経ていることが前提になります。手数料は取引所での売買と同じ体系の場合も、PTS取引専用の体系の場合もあり、証券会社ごとに異なります。取引報告書には、約定した取引の場が記載されます。</p>
+<p>PTSは取引所の補完として、取引時間の延長や価格の刻み幅の細分化といった形で競争が行われてきた経緯があります。運営会社の参入や撤退によって、利用できるPTSや時間帯は変化します。現在の取扱いは、日本証券業協会や各運営会社、取次証券会社の公表情報で確認することが前提になります。仕組みとしては、同じ上場株式でも、売買が成立する場が複数存在し、場ごとに時間・銘柄・注文条件が異なる、という点が核心です。</p>
+<p>取引の場が複数あることは、同じ銘柄でも場ごとに価格が形成されることを意味します。取引所の価格、PTSの日中価格、PTSの夜間価格は、それぞれの場に参加する注文で決まるため、同じ時刻でもわずかに異なる場合があります。価格情報の表示では、どの場で成立した価格なのかが区別される場合があります。夜間取引の価格を見る際は、成立した数量や時刻とあわせて確認することで、その価格がどれだけの売買で形成されたものかという文脈も読み取れます。注文の有効期限についても、PTSのセッションをまたいで注文が引き継がれるかどうかは取次証券会社の条件で定められており、日中の注文が夜間セッションに残るかどうかは個別に確認する事項です。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>PTSは取引所の外にある認可を受けた売買の場で、夜間セッションを持つPTSでは取引所の立会時間外にも売買が成立します。価格はPTS参加者の注文で形成され、翌日の取引所の価格と一致するとは限りません。</p>
+<p>本ページは取引の仕組みの一般的な説明であり、特定の取引方法を示すものではありません。取扱銘柄、注文受付時間、注文方法、手数料は運営会社と取次証券会社ごとに異なるため、日本証券業協会や各社の公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>PTS（私設取引システム）は、認可を受けた証券会社が運営する、取引所を介さない電子的な売買の場です。</li>
+<li>夜間セッションがあるPTSでは、取引所の立会時間外にも売買が成立しますが、注文受付時間は取次証券会社ごとに定められています。</li>
+<li>取扱銘柄は運営会社が指定した銘柄に限られ、注文方法や呼値の単位も取引所と異なる場合があります。</li>
+<li>夜間に形成された価格は翌日の取引所の始値と一致するとは限らず、参加者が限られるため気配の差が広い場合があります。</li>
+<li>証券会社には最良執行の義務があり、注文の振り分け方法は執行方針として公表されています。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/shinyou-torihiki.html"><span class="card-body"><span class="article-headline">信用取引のしくみ｜買いと空売り、保証金と追証、現物取引との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/tokutei-koza.html"><span class="card-body"><span class="article-headline">特定口座と源泉徴収のしくみ｜一般口座との違いと、確定申告が要る場合・要らない場合</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
