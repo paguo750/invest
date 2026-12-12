@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="リバランスとは何かを、資産配分のずれが生じる理由、売買で元の比率に戻す手順、時期やずれ幅で実施する方式の違いから解説。株式60％・債券40％が値動きでどうずれ、いくら売買すれば戻るかを仮の数値例で検算します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/rebalance-shikumi.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="リバランスとは何かを、資産配分のずれが生じる理由、売買で元の比率に戻す手順、時期やずれ幅で実施する方式の違いから解説。株式60％・債券40％が値動きでどうずれ、いくら売買すれば戻るかを仮の数値例で検算します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/rebalance-shikumi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="リバランスとは何かを、資産配分のずれが生じる理由、売買で元の比率に戻す手順、時期やずれ幅で実施する方式の違いから解説。株式60％・債券40％が値動きでどうずれ、いくら売買すれば戻るかを仮の数値例で検算します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法", "item": "https://invest.pug-o.jp/learn/rebalance-shikumi.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法", "description": "リバランスとは何かを、資産配分のずれが生じる理由、売買で元の比率に戻す手順、時期やずれ幅で実施する方式の違いから解説。株式60％・債券40％が値動きでどうずれ、いくら売買すれば戻るかを仮の数値例で検算します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/rebalance-shikumi.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：投資信託</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">リバランスとは｜ずれた資産配分を元に戻すしくみと計算方法</h1>
+<section class="post-summary">
+<p>リバランスとは、複数の資産に分けて保有する際、値動きによって当初決めた配分比率からずれた状態を、売買によって元の比率へ戻す手続きです。値上がりした資産の比率は自然に増え、値下がりした資産の比率は減ります。ここでは、ずれが起きる計算上の理由と、戻すために必要な売買額の求め方を整理します。実施のきっかけや費用の扱いも含めて、順に確認していきます。</p>
+</section>
+<section>
+<h2>配分比率は値動きだけでずれていく</h2>
+<p>資産配分（アセットアロケーション）とは、株式・債券・不動産など、値動きの異なる資産に資金をどの比率で分けるかを決めることです。全体の値動きは、各資産の値動きを配分比率で加重平均したものになるため、配分比率そのものが、全体の変動の大きさを左右する設計図の役割を持ちます。</p>
+<p>ただし、決めた比率はそのまま維持されません。売買を一切しなくても、資産ごとに値動きが異なれば金額の構成比は変わります。値上がりした資産は全体に占める割合が増え、値下がりした資産は割合が減ります。つまり、放置するほど、当初想定していた変動の性質とは少しずつ異なる組み合わせになっていくのが、複数資産を保有する場合の計算上の性質です。</p>
+<p>このずれを当初の比率に戻す作業がリバランスです。具体的には、比率が増えた資産の一部を売却し、その資金で比率が減った資産を買い増します。資産の総額そのものを増減させるのではなく、内訳の比率を整える点が、通常の買い増しや売却と異なる特徴です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>リバランスで起きていることの整理</caption>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>ずれの原因</td><td>資産ごとの値動きの違いにより、金額の構成比が変わること</td></tr>
+<tr><td>行う売買</td><td>比率が増えた資産を売り、比率が減った資産を買い増す</td></tr>
+<tr><td>戻す対象</td><td>当初決めた資産配分の比率</td></tr>
+<tr><td>総額への影響</td><td>売買の組み替えが中心で、総額自体は原則として変わらない（手数料・税金を除く）</td></tr>
+<tr><td>実施のきっかけ</td><td>決めた時期が来たとき、またはずれ幅が基準を超えたとき</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>戻すための売買額は「目標金額との差」で求める</h2>
+<p>リバランスの計算は、現在の総額に目標比率を掛けて資産ごとの目標金額を求め、現在の金額との差額を売買するという手順です。比率の差そのものではなく、金額の差で計算するのが基本になります。</p>
+<p>たとえば総額が増えている場合でも、目標比率に戻すためには、値上がりした資産を売る金額と、値下がりした資産を買う金額が等しくなります。売買の両側が同額になるのは、総額を変えずに内訳だけを組み替えるからです。</p>
+<div class="example-box">
+<h3>株式60％・債券40％に戻す計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、株式60万円・債券40万円の合計100万円（60％・40％）から始め、株式だけが25％値上がりして75万円、債券は40万円のままだとします。総額は115万円となり、比率は株式が75万円÷115万円＝約65.2％、債券が40万円÷115万円＝約34.8％へずれます。</p>
+<p>元の60％・40％に戻す場合、目標金額は株式が115万円×60％＝69万円、債券が115万円×40％＝46万円です。したがって株式を75万円−69万円＝6万円分売却し、債券を46万円−40万円＝6万円分買い増すと、69万円・46万円となり比率が元に戻ります。売買額が同額になることが、この計算の検算にもなります。</p>
+</div>
+</section>
+<section>
+<h2>実施のしかたには「時期」と「ずれ幅」の方式がある</h2>
+<p>リバランスの実施方法は、運用方針によって異なります。代表的なのは、半年ごと・1年ごとなど時期を決めて行う方法と、目標比率からのずれが一定の幅（たとえば5ポイント）を超えたときに行う方法です。年金基金のような機関投資家の運用でも、基本ポートフォリオと許容される乖離幅を定めて管理する枠組みが使われています。</p>
+<p>投資信託の中には、1つの商品の中で複数の資産に配分し、運用会社が定期的に比率を整える「バランス型」と呼ばれるものがあります。この場合、リバランスの売買はファンドの内部で行われ、保有者は商品を持つだけで配分が維持される設計です。一方、資産ごとに別々の商品を保有する場合は、比率の確認と売買を保有者自身が行う形になります。</p>
+<p>なお、新たに資金を追加する積立の場面では、比率が減っている資産を優先して買い増すことで、売却を伴わずに比率へ近づける方法もあります。これは売買の組み替えではなく、追加資金の配分先で調整する形です。</p>
+</section>
+<section>
+<h2>費用と税金がかかる場面がある</h2>
+<p>リバランスの売買には、商品によって購入時手数料や信託財産留保額などの費用がかかる場合があります。また、課税口座で利益の出ている資産を売却すれば、その利益に対して税金がかかります。頻繁に実施するほど、これらの費用が積み重なる計算になるため、実施の頻度や基準は費用も含めて運用方針の中で定められます。</p>
+<p>リバランスは、比率を元に戻す手続きの説明であり、その売買によって利益が増えることを約束する仕組みではありません。値上がりした資産を売って値下がりした資産を買う形になるため、その後の値動きによっては、実施しなかった場合より総額が小さくなることも、大きくなることもあります。仕組みとして押さえるべきなのは、結果の良し悪しではなく「当初の配分の性質を維持するための調整」という役割です。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>配分比率は、売買しなくても資産ごとの値動きの違いでずれていきます。</li>
+<li>リバランスは、比率が増えた資産を売り、減った資産を買い増して当初の比率に戻す手続きです。</li>
+<li>売買額は「現在の総額×目標比率」で求めた目標金額と、現在の金額との差で計算します。</li>
+<li>実施のきっかけには、時期を決める方法と、ずれ幅の基準を超えたときに行う方法があります。</li>
+<li>売買には手数料や税金がかかる場合があり、利益の増加を約束する仕組みではありません。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.gpif.go.jp/" target="_blank" rel="noopener">年金積立金管理運用独立行政法人（GPIF）公式サイト</a></li>
+<li><a href="https://www.toushin.or.jp/" target="_blank" rel="noopener">一般社団法人投資信託協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/bunsan-shikumi.html"><span class="card-body"><span class="article-headline">分散投資と資産配分のしくみ｜値動きの違う資産を組み合わせると全体はどうなるか</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/nenkin-gpif.html"><span class="card-body"><span class="article-headline">公的年金とGPIFのしくみ｜保険料と税金で支える給付と、積立金を市場で運用する枠組み</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
