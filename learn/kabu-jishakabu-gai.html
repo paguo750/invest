@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="会社が自社の株式を買い戻す自社株買い（自己株式の取得）について、市場買い付けと公開買付けなどの方法、取得した自己株式に議決権と配当がないこと、EPSとROEの分母が小さくなる計算、取得後の消却と保有・処分の違いを仮の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kabu-jishakabu-gai.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="会社が自社の株式を買い戻す自社株買い（自己株式の取得）について、市場買い付けと公開買付けなどの方法、取得した自己株式に議決権と配当がないこと、EPSとROEの分母が小さくなる計算、取得後の消却と保有・処分の違いを仮の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kabu-jishakabu-gai.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="会社が自社の株式を買い戻す自社株買い（自己株式の取得）について、市場買い付けと公開買付けなどの方法、取得した自己株式に議決権と配当がないこと、EPSとROEの分母が小さくなる計算、取得後の消却と保有・処分の違いを仮の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い", "item": "https://invest.pug-o.jp/learn/kabu-jishakabu-gai.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い", "description": "会社が自社の株式を買い戻す自社株買い（自己株式の取得）について、市場買い付けと公開買付けなどの方法、取得した自己株式に議決権と配当がないこと、EPSとROEの分母が小さくなる計算、取得後の消却と保有・処分の違いを仮の数値例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-jishakabu-gai.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">自社株買いのしくみ｜自己株式の取得でEPSとROEの分母が変わる計算と、消却・保有の違い</h1>
+<section class="post-summary">
+<p>自社株買いは、会社がすでに発行している自社の株式を、市場や株主から買い戻す手続きです。買い戻された株式は「自己株式」となり、議決権や配当の対象から外れます。利益の金額そのものが変わらなくても、1株当たりの指標の分母が小さくなるため、EPS（1株当たり純利益）などの数字が変わります。ここでは取得の方法と、指標への影響の計算を確認します。制度内容は2026年12月13日に確認した時点のものです。</p>
+</section>
+<section>
+<h2>取得の方法と、自己株式には議決権・配当がないこと</h2>
+<p>上場会社の自社株買いの主な方法は、証券取引所を通じて買い付ける市場買い付けと、期間・価格・株数を公表して株主から買い付ける公開買付け（TOB）です。取得できる株数と金額の上限（取得枠）は取締役会や株主総会の決議で定められますが、枠の全量を買い付ける義務があるわけではなく、実際の取得数量は期間中の状況で変わります。取得の状況は、会社から定期的に開示されます。</p>
+<p>取得した自己株式には議決権がなく、配当も支払われません。発行済株式総数に自己株式は含まれますが、EPSの計算に使う期中平均株式数や、配当の対象株数からは除かれます。会社が自己株式を保有している間は、その分だけ市場に流通する株式数も少なくなります。</p>
+<p>自社株買いと新株発行は、株式数を増やすか減らすかという点で逆向きの手続きです。新株発行では会社に資金が入り株式数が増えるため、1株当たりの指標の分母は大きくなります。自社株買いでは会社の資金が出ていき、自己株式を除いた株式数が減るため、分母は小さくなります。どちらも資本政策の一環として開示され、目的や条件は決議内容で確認できます。株式分割は株式数と株価が比例して変わる手続きであり、資金の出入りがない点で自社株買いとは異なります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>自社株買いの整理（2026年12月13日確認時点）</caption>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>主な取得方法</td><td>市場買い付け、公開買付け（TOB）など</td></tr>
+<tr><td>取得枠</td><td>決議で上限を定める（全量取得の義務はない）</td></tr>
+<tr><td>自己株式の議決権・配当</td><td>なし</td></tr>
+<tr><td>EPSの分母</td><td>自己株式を除いた期中平均株式数</td></tr>
+<tr><td>取得後の扱い</td><td>消却、または保有して将来処分（株式交換・役員報酬など）</td></tr>
+<tr><td>資金の出どころ</td><td>会社の現金など（分配可能額の範囲内）</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>EPSとROEは分母が小さくなって数字が変わる</h2>
+<p>自社株買いで指標が変わるのは、分子の利益ではなく分母が変わるためです。EPSは当期純利益を期中平均株式数で割った値であり、自己株式が増えると分母が小さくなります。ROE（自己資本利益率）は当期純利益を自己資本で割った値であり、自社株買いに使った金額の分だけ自己資本が減少するため、こちらも分母が小さくなります。取得の時期が期の途中である場合は、期中平均への反映も期間に応じて按分されます。</p>
+<div class="example-box">
+<h3>EPSとROEの分母が変わる計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、当期純利益100億円、期中平均株式数1億株の会社では、EPSは100億円÷1億株＝100円です。この会社が株価2,000円で500万株の自社株買いを行うと、取得金額は2,000円×500万株＝100億円で、株式数は9,500万株になります。利益が同じ100億円であれば、EPSは100億円÷9,500万株＝約105.3円となり、利益の増加なしにEPSの数字が大きくなります。</p>
+<p>ROEの仮の数値例として、自己資本1,000億円、純利益100億円ではROEは10％です。100億円の自社株買いで自己資本が900億円になると、ROEは100億円÷900億円＝約11.1％になります。同時に会社の現金も100億円減少しているため、指標の変化とあわせて、貸借対照表の現金と自己資本の減少も確認する事項です。取得時期の按分は含めていない単純計算です。</p>
+</div>
+</section>
+<section>
+<h2>取得後の消却と保有・処分で、株式数の戻り方が違う</h2>
+<p>取得した自己株式の扱いは大きく二つあります。「消却」は自己株式を消滅させ、発行済株式総数そのものを減らす手続きです。EPSの分母は取得した時点で既に除かれているため、消却したこと自体でEPSがさらに変わるわけではありませんが、将来その株式が市場に戻ることはなくなります。「保有」は自己株式を持ち続ける形で、将来、株式交換の対価や役員・従業員への報酬、市場での売却などに使われる場合があります。処分されれば、流通する株式数とEPSの分母は再び増えます。</p>
+<p>自社株買いは配当と並ぶ株主還元の方法として説明されることがありますが、形は異なります。配当は保有株数に応じて現金が支払われますが、自社株買いで現金を受け取るのは株式を売却した株主であり、保有を続ける株主には現金は支払われません。保有を続ける株主にとっての変化は、1株当たりの指標と持分割合の変化として現れます。</p>
+<p>自社株買いの発表内容を読む際は、取得枠の株数と金額、発行済株式数に対する割合、取得期間、取得方法、取得後の方針（消却の予定の有無）という項目が開示されます。枠に対する実際の取得の進み具合は、その後の開示で確認できます。株価への影響は、発表時点で織り込まれていたかどうかなど、状況によって異なるため、仕組みの説明からは一方向には決まりません。</p>
+<p>自社株買いの資金は、会社の現金や借入金などから支出され、会社法の分配可能額の範囲内で行う必要があります。分配可能額は剰余金をもとに計算されるため、利益の蓄積が少ない会社では、取得できる金額に上限があります。取得の決議では、取得する株式の種類、数、取得価額の総額、取得期間が定められます。</p>
+<p>開示の読み方としては、発表時の取得枠だけでなく、その後の取得状況の開示で、実際に何株をいくらで取得したかが確認できます。取得枠に対する進捗が小さいまま期間が終了する場合もあり、枠の大きさと実際の取得数量は分けて確認する事項です。また、自己株式の取得は貸借対照表では自己資本の控除項目として表示され、純資産の金額がその分小さくなります。</p>
+<p>取得枠の発表から実際の取得、消却や処分の開示までを時系列で追うことで、株式数がどの段階でどう変わったかを確認できます。自己株式の残高は決算短信や有価証券報告書でも開示され、発行済株式総数との差として確認できる項目です。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>自社株買いは会社が自社の株式を買い戻す手続きで、自己株式には議決権と配当がありません。EPSとROEは、利益が同じでも分母が小さくなることで数字が変わります。取得後は消却と保有・処分で、株式数が将来戻るかどうかが異なります。</p>
+<p>本ページは2026年12月13日確認時点の一般的な説明であり、特定の銘柄や還元方法を示すものではありません。取得枠や進捗は、発行会社の開示資料で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>自社株買いの方法は市場買い付けと公開買付けが主で、取得枠の全量取得の義務はありません。</li>
+<li>自己株式には議決権と配当がなく、EPSの分母から除かれます。</li>
+<li>EPSとROEは分母が小さくなることで、利益が同じでも数字が大きくなります。</li>
+<li>消却すれば発行済株式総数が減り、保有すれば将来の処分で株式数が戻る場合があります。</li>
+<li>現金を受け取るのは売却した株主であり、保有を続ける株主への変化は1株当たり指標に現れます。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kabuka-shihyo.html"><span class="card-body"><span class="article-headline">PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/haitou-rimawari.html"><span class="card-body"><span class="article-headline">配当利回りの見方｜計算方法と数字が動く理由</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
