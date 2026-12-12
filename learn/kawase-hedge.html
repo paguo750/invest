@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="為替ヘッジあり・なしの違いを解説。外貨建て資産の円建て評価額が「資産価格×為替レート」で決まる計算、為替予約で将来の交換レートを固定する仕組み、ヘッジコストが金利差で生じる理由を仮の数値例で整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kawase-hedge.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="為替ヘッジあり・なしの違いを解説。外貨建て資産の円建て評価額が「資産価格×為替レート」で決まる計算、為替予約で将来の交換レートを固定する仕組み、ヘッジコストが金利差で生じる理由を仮の数値例で整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kawase-hedge.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="為替ヘッジあり・なしの違いを解説。外貨建て資産の円建て評価額が「資産価格×為替レート」で決まる計算、為替予約で将来の交換レートを固定する仕組み、ヘッジコストが金利差で生じる理由を仮の数値例で整理します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか", "item": "https://invest.pug-o.jp/learn/kawase-hedge.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか", "description": "為替ヘッジあり・なしの違いを解説。外貨建て資産の円建て評価額が「資産価格×為替レート」で決まる計算、為替予約で将来の交換レートを固定する仕組み、ヘッジコストが金利差で生じる理由を仮の数値例で整理します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kawase-hedge.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：為替</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">為替ヘッジあり・なしの違い｜円建ての値動きがどう変わるか</h1>
+<section class="post-summary">
+<p>外貨建ての資産を円で評価すると、その金額は「資産そのものの価格」と「為替レート」の2つの変動を受けます。為替ヘッジとは、このうち為替レートの変動の影響を、あらかじめ将来の交換レートを約束する取引で打ち消そうとする仕組みです。ここでは、ヘッジあり・なしで円建ての値動きがどう変わるかを、計算の形で整理します。</p>
+</section>
+<section>
+<h2>円建ての評価額は「価格×為替レート」の掛け算で決まる</h2>
+<p>米ドル建ての資産を保有している場合、円建ての評価額は「ドル建ての価格×ドル円レート」で計算されます。ドル建ての価格が変わらなくても、円高（1ドル当たりの円が少なくなる方向）に動けば円建ての評価額は減り、円安に動けば増えます。外貨建て資産の円建ての値動きは、資産そのものの変動と為替の変動が掛け合わさった結果です。</p>
+<p>為替ヘッジなしの商品は、この掛け算をそのまま受け取ります。為替ヘッジありの商品は、為替の変動分を相殺する取引を組み合わせることで、円建ての値動きを、資産そのものの値動きに近づける設計です。どちらが優れているという話ではなく、為替変動の影響を受けるかどうかという設計の違いです。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>為替ヘッジあり・なしの仕組みの違い</caption>
+<thead><tr><th>比べる点</th><th>ヘッジなし</th><th>ヘッジあり</th></tr></thead>
+<tbody>
+<tr><td>円建て評価額の決まり方</td><td>資産価格×その時点の為替レート</td><td>資産価格×予約した交換レートに近づく設計</td></tr>
+<tr><td>円高になったとき</td><td>円建て評価額が減る方向に働く</td><td>為替変動の影響が相殺される方向に働く</td></tr>
+<tr><td>円安になったとき</td><td>円建て評価額が増える方向に働く</td><td>為替変動による増加も相殺される</td></tr>
+<tr><td>ヘッジコスト</td><td>かからない</td><td>金利差などに応じたコストが生じる場合がある</td></tr>
+<tr><td>値動きの中心</td><td>資産価格と為替の両方</td><td>主に資産価格そのもの</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>ヘッジの道具は「将来の交換レートを今約束する」為替予約</h2>
+<p>為替ヘッジに使われる代表的な取引が為替予約（フォワード取引）です。将来の決めた日に、決めたレートで外貨を円に交換することを、あらかじめ約束する契約です。将来実際に円高になっても、約束したレートで交換できるため、為替変動の影響が打ち消されます。逆に円安になっても、約束したレートで交換するため、為替変動による増加分は受け取れません。</p>
+<p>投資信託の為替ヘッジありコースでは、ファンドの中でこの為替予約を組み合わせ、満期が来るたびに新たな予約へ乗り換える運用が行われます。保有者が自分で為替予約を行うわけではなく、商品の設計として組み込まれている形です。</p>
+<div class="example-box">
+<h3>円高になった場合の、ヘッジあり・なしの計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、1万ドル分の資産を、1ドル＝150円のときに保有し、円建て評価額が150万円だとします。資産のドル建て価格は変わらず、為替だけが1ドル＝140円の円高に動いた場合、ヘッジなしの円建て評価額は1万ドル×140円＝140万円となり、150万円から10万円（約6.7％）減ります。</p>
+<p>同じ場面で、将来の交換レートを1ドル＝145.5円で予約していた場合、交換できる金額は1万ドル×145.5円＝145万5,000円です。ヘッジなしの140万円よりは減り幅が小さくなりますが、当初の150万円からは4万5,000円（3.0％）減っています。この差が、次に説明するヘッジコストの表れ方の一例です。予約レートが当初のレートと一致するわけではない点が、計算上の要点です。</p>
+</div>
+</section>
+<section>
+<h2>ヘッジコストは、通貨間の金利差から生じる</h2>
+<p>為替予約のレートは、現在の為替レートに、2つの通貨の金利差を反映して決まります。一般に、金利の高い通貨を将来売る予約では、予約レートは現在のレートより、その通貨が安い方向（円高方向）に設定されます。これは、金利の高い通貨で運用して得られる利息分と、予約レートの差が釣り合うように価格が決まるためです。</p>
+<p>このため、米ドルの金利が円の金利より高い局面では、ドルを円に交換するヘッジには、金利差に応じたコストが継続的にかかる計算になります。金利差の大きさが変わればヘッジコストも変わり、金利差が逆転すれば、コストではなく受け取る側に回る場合もあります。ヘッジコストは固定の手数料ではなく、金利情勢で変動する金額です。</p>
+</section>
+<section>
+<h2>「あり・なし」は為替変動を受け取るかどうかの選択</h2>
+<p>為替ヘッジありは、為替変動の影響を抑える代わりに、ヘッジコストを負担し、円安による増加分も受け取らない設計です。ヘッジなしは、コストがかからない代わりに、円高・円安の両方向の影響をそのまま受け取ります。どちらが結果として大きくなるかは、その後の為替レートと金利差の動きによって決まるため、仕組みの説明からは一概に言えません。</p>
+<p>商品名に「為替ヘッジあり」「為替ヘッジなし」と付いている場合、それは運用の中身の違いを示す表示です。同じ指数に連動する商品でも、この表示が異なれば円建ての値動きの性質は異なります。目論見書では、ヘッジの方針（原則として行うかどうか、対象通貨など）が記載されています。</p>
+<p>なお、ヘッジの対象は通貨ペアごとに設定されます。複数の通貨の資産を持つ商品では、通貨ごとに為替予約を組み合わせるため、ヘッジコストも通貨ごとの金利差に応じて別々に生じます。商品全体のコストは、それらを合算した結果として表れます。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>円建て評価額は「外貨建て価格×為替レート」で決まり、価格と為替の両方の変動を受けます。</li>
+<li>為替ヘッジは、為替予約で将来の交換レートを約束し、為替変動の影響を相殺する仕組みです。</li>
+<li>ヘッジありでは、円高の影響が抑えられる一方、円安による増加分も受け取りません。</li>
+<li>ヘッジコストは主に通貨間の金利差から生じ、金利情勢によって大きさが変わります。</li>
+<li>「あり・なし」は優劣ではなく、為替変動の影響を受けるかどうかという設計の違いです。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.boj.or.jp/" target="_blank" rel="noopener">日本銀行（公式サイト）</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.toushin.or.jp/" target="_blank" rel="noopener">一般社団法人投資信託協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kawase-yoin.html"><span class="card-body"><span class="article-headline">為替レートが動く要因</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/gaika-yokin.html"><span class="card-body"><span class="article-headline">外貨預金のしくみ｜利息と為替差益、二つの収益の出どころと為替手数料の計算</span><span class="article-meta">しくみ解説｜テーマ：為替</span></span></a>
+<a class="article-card" href="/learn/index-shurui.html"><span class="card-body"><span class="article-headline">指数（インデックス）とは何か・代表的な指数の違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
