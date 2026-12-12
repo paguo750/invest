@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="債券の利回りと価格の関係を解説。表面利率（クーポン）と利回りの違い、価格が額面より安い・高いときに利回りがどう計算されるか、市場金利の変化で既発債の価格が調整される仕組みを、満期1年の仮の数値例で検算します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/saiken-rimawari.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="債券の利回りと価格の関係を解説。表面利率（クーポン）と利回りの違い、価格が額面より安い・高いときに利回りがどう計算されるか、市場金利の変化で既発債の価格が調整される仕組みを、満期1年の仮の数値例で検算します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/saiken-rimawari.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="債券の利回りと価格の関係を解説。表面利率（クーポン）と利回りの違い、価格が額面より安い・高いときに利回りがどう計算されるか、市場金利の変化で既発債の価格が調整される仕組みを、満期1年の仮の数値例で検算します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由", "item": "https://invest.pug-o.jp/learn/saiken-rimawari.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由", "description": "債券の利回りと価格の関係を解説。表面利率（クーポン）と利回りの違い、価格が額面より安い・高いときに利回りがどう計算されるか、市場金利の変化で既発債の価格が調整される仕組みを、満期1年の仮の数値例で検算します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/saiken-rimawari.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：金利・経済指標</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由</h1>
+<section class="post-summary">
+<p>債券の価格と利回りは、逆の方向に動く関係にあります。すでに発行された債券の利率は固定されているため、市場金利が変化すると、価格の側が調整されることで利回りのつり合いが取れるからです。ここでは、表面利率と利回りの違いから、この逆向きの関係が生まれる計算の仕組みを整理します。表面利率との違い、価格が額面より安い場合と高い場合の計算、そして市場金利が変化したときに既発債の価格が調整される流れまでを順に追います。</p>
+</section>
+<section>
+<h2>表面利率と利回りは別の数字</h2>
+<p>債券には、額面金額に対して毎年支払われる利息の割合である表面利率（クーポンレート）が、発行時に決められています。額面100円・表面利率2％の債券なら、利息は年2円で、満期には額面の100円が償還されます。この条件は、発行後に市場環境が変わっても変わりません。</p>
+<p>一方、利回りは、債券を購入する価格を分母にして計算される、保有期間全体の収益の割合です。購入価格が額面と一致すれば利回りは表面利率と等しくなりますが、価格が額面より安ければ、利息に加えて償還時の差額（額面−購入価格）も収益になるため、利回りは表面利率より高くなります。逆に価格が額面より高ければ、償還時に差額の損失が出るため、利回りは表面利率より低くなります。</p>
+<p>つまり利回りは「利息」と「価格と額面の差」の両方を含んだ数字であり、価格が動けば利回りも連動して変わります。債券のニュースで「金利（利回り）が上がった」と報じられる場面は、多くの場合、債券価格が下がったことと表裏一体の出来事です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>債券の価格と利回りの関係（満期まで保有する場合の整理）</caption>
+<thead><tr><th>購入価格</th><th>利息</th><th>償還時の差額</th><th>利回りと表面利率の関係</th></tr></thead>
+<tbody>
+<tr><td>額面より安い</td><td>表面利率どおり受け取る</td><td>額面−価格の差が利益になる</td><td>利回りは表面利率より高い</td></tr>
+<tr><td>額面と等しい</td><td>表面利率どおり受け取る</td><td>差額なし</td><td>利回りは表面利率と等しい</td></tr>
+<tr><td>額面より高い</td><td>表面利率どおり受け取る</td><td>価格−額面の差が損失になる</td><td>利回りは表面利率より低い</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>価格が変わると利回りがどう変わるか</h2>
+<p>利回りの計算は、受け取る金額の合計と購入価格の関係で表せます。満期までの期間が短い債券では、単純な割り算で仕組みを確認できます。期間が長い債券では、利息を受け取る時期の違いも含めた複利の計算（最終利回り）で表示されるのが一般的ですが、「価格が下がれば利回りが上がる」という方向の関係は同じです。</p>
+<p>この関係は、受け取る金額が契約で決まっている債券だからこそ成り立つ計算です。将来受け取る利息と償還金の合計が固定されている以上、購入価格が変われば、その差し引きで決まる収益の割合は逆方向に動かざるを得ません。価格と利回りの逆向きの関係は、市場の慣行ではなく、割り算の構造から生まれています。</p>
+<div class="example-box">
+<h3>満期まで1年の債券での利回り計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、額面100円・表面利率2％・満期まで1年の債券を考えます。1年後に受け取る金額は、利息2円＋償還100円＝102円です。購入価格が100円なら、利回りは102円÷100円−1＝2.0％で、表面利率と一致します。</p>
+<p>購入価格が95円に下がれば、利回りは102円÷95円−1＝約7.4％に上がります。逆に購入価格が105円に上がれば、利回りは102円÷105円−1＝約−2.9％となり、満期まで保有すると購入価格を下回る金額しか受け取れない計算です。受け取る102円は固定されているため、価格が動くほど利回りが逆方向に動くことが、この割り算から読み取れます。</p>
+</div>
+</section>
+<section>
+<h2>市場金利が動くと、既発債の価格が調整される</h2>
+<p>市場金利が上昇すると、新しく発行される債券の表面利率は高い水準に設定されます。すると、低い表面利率のまま発行済みの債券は、相対的に見劣りするため、価格が下がることで利回りが新しい水準につり合う形に調整されます。逆に市場金利が低下すると、新規発行の表面利率は低くなり、高い表面利率の既発債は価格が上がって利回りが下がる方向に調整されます。</p>
+<p>この調整の大きさは、満期までの期間が長い債券ほど大きくなります。表面利率と市場金利の差が、残りの期間にわたって毎年積み重なるためです。期間の長さと価格変動の大きさの関係は、債券の価格変動リスクを測る指標（デュレーション）として整理されています。</p>
+<p>長期金利の代表例である10年物国債の利回りは、この仕組みで日々形成されています。利回りの上昇は国債価格の下落と同時に起きており、どちらか一方だけが独立に動くわけではありません。</p>
+</section>
+<section>
+<h2>利回りを見るときの前提</h2>
+<p>表示される利回りは、満期まで保有し、利息と償還金が約束どおり支払われることを前提にした計算です。発行体の信用状態が悪化すれば、支払いが滞る可能性が価格に織り込まれ、利回りの数字は高く表示されます。利回りの高さには、市場金利の水準による部分と、発行体の信用に対する評価の部分が混ざっています。</p>
+<p>また、満期前に売却する場合は、売却時点の価格で損益が決まります。購入時に計算された利回りは、満期まで保有した場合の数字であり、途中で売却した場合の結果とは別物です。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>表面利率は発行時に固定され、利回りは購入価格に応じて変わる数字です。</li>
+<li>価格が額面より安ければ利回りは表面利率より高く、高ければ低くなります。</li>
+<li>市場金利が上昇すると既発債の価格は下がり、利回りが上がる方向に調整されます。</li>
+<li>満期までの期間が長い債券ほど、金利変化に対する価格の変動は大きくなります。</li>
+<li>表示利回りは満期まで保有し、約束どおり支払われることを前提にした計算です。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.boj.or.jp/" target="_blank" rel="noopener">日本銀行（公式サイト）</a></li>
+<li><a href="https://www.mof.go.jp/" target="_blank" rel="noopener">財務省（公式サイト）</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/usdjpy.html"><span class="card-body"><span class="article-headline">ドル円（米ドル／円）</span><span class="article-meta">為替　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/mufg.html"><span class="card-body"><span class="article-headline">三菱UFJフィナンシャル・グループ（8306）</span><span class="article-meta">株式　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/saiken-shikumi.html"><span class="card-body"><span class="article-headline">債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/fukuri-shikumi.html"><span class="card-body"><span class="article-headline">複利のしくみ｜利息にも利息がつく計算と、単利との違い</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
