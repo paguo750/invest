@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="暗号資産の保管のしくみを、ウォレット・秘密鍵・シードフレーズの役割、ホットウォレットとコールドウォレットの違い、取引所に置く場合の分別管理と自己管理の場合の責任の違いから整理します。送付手数料の計算例と、鍵を紛失した際の扱いも含めて確認します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/crypto-hokan.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="暗号資産の保管のしくみを、ウォレット・秘密鍵・シードフレーズの役割、ホットウォレットとコールドウォレットの違い、取引所に置く場合の分別管理と自己管理の場合の責任の違いから整理します。送付手数料の計算例と、鍵を紛失した際の扱いも含めて確認します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/crypto-hokan.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="暗号資産の保管のしくみを、ウォレット・秘密鍵・シードフレーズの役割、ホットウォレットとコールドウォレットの違い、取引所に置く場合の分別管理と自己管理の場合の責任の違いから整理します。送付手数料の計算例と、鍵を紛失した際の扱いも含めて確認します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い", "item": "https://invest.pug-o.jp/learn/crypto-hokan.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い", "description": "暗号資産の保管のしくみを、ウォレット・秘密鍵・シードフレーズの役割、ホットウォレットとコールドウォレットの違い、取引所に置く場合の分別管理と自己管理の場合の責任の違いから整理します。送付手数料の計算例と、鍵を紛失した際の扱いも含めて確認します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/crypto-hokan.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：仮想通貨</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">暗号資産の保管のしくみ｜ウォレットと秘密鍵、取引所に置く場合との違い</h1>
+<section class="post-summary">
+<p>暗号資産は、紙幣や硬貨のように手元に置く物ではなく、ブロックチェーン上に記録された残高を、秘密鍵で動かせるかどうかで管理する資産です。保管の方法は、取引所などの事業者に預ける形と、自分のウォレットで秘密鍵を管理する形に大きく分かれ、それぞれ守り方も、失う原因も異なります。ここでは、ウォレットと秘密鍵の役割から、取引所に置く場合との違いまでを順に整理します。どちらか一方だけが安全という話ではなく、管理の主体がどこにあるかを確認するための説明です。送付手数料の計算と、偽サイトへの誘導への注意点もあわせて確認します。</p>
+</section>
+<section>
+<h2>ウォレットは「資産そのもの」ではなく「鍵の管理道具」</h2>
+<p>暗号資産の残高は、ブロックチェーンと呼ばれる取引記録の台帳上にアドレスごとに記録されています。ウォレット（財布）と呼ばれるアプリや機器は、その残高自体を中に入れているのではなく、残高を送付するために必要な秘密鍵を保管し、送付の指示に署名するための道具です。銀行口座の残高が銀行のシステムに記録されるのと似て、記録の場所と操作の手段は別々に考えると理解しやすくなります。</p>
+<p>秘密鍵は、対応するアドレスの暗号資産を動かす権限そのものです。秘密鍵を知っている人は、そのアドレスから送付を行うことができます。逆に、秘密鍵を失い、復元用の情報もなければ、残高が台帳上に残っていても動かす手段がなくなります。多くのウォレットでは、秘密鍵を復元するための単語の並びであるシードフレーズ（リカバリーフレーズ）が発行され、これを知ることも秘密鍵を知ることと同じ意味を持ちます。</p>
+<p>アドレスは、受け取りのために相手へ伝える文字列です。アドレスを公開しても送付はできませんが、秘密鍵やシードフレーズを他人に渡すと、資産を動かす権限まで渡すことになります。この「見せてよい情報」と「絶対に見せてはいけない情報」の区別が、自己管理の出発点です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>保管まわりの用語の整理</caption>
+<thead><tr><th>用語</th><th>役割</th><th>扱いの注意</th></tr></thead>
+<tbody>
+<tr><td>アドレス</td><td>受け取り先を示す文字列</td><td>相手へ伝えてよい</td></tr>
+<tr><td>秘密鍵</td><td>送付に署名し、資産を動かす権限</td><td>他人に知られると資産を動かされる</td></tr>
+<tr><td>シードフレーズ</td><td>秘密鍵を復元するための単語の並び</td><td>秘密鍵と同じ扱いが必要</td></tr>
+<tr><td>ホットウォレット</td><td>インターネットに接続された状態で鍵を管理</td><td>利便性が高い一方、接続経由の攻撃対象になる</td></tr>
+<tr><td>コールドウォレット</td><td>インターネットから切り離して鍵を管理</td><td>接続経由の攻撃を受けにくい一方、紛失時の復旧が課題になる</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>取引所に置く場合と、自分のウォレットで管理する場合</h2>
+<p>暗号資産交換業者（取引所）に置く場合、秘密鍵の管理は事業者側が行い、利用者はID・パスワードや二段階認証で口座にログインして売買や送付を指示します。国内の登録業者には、利用者の金銭や暗号資産を自社の資産と分けて管理する分別管理などの規制が課されています。ただし、暗号資産は預金ではなく預金保険の対象ではないため、分別管理があることと、価格下落や事業者の破綻などのあらゆる損失が補償されることは別の話です。</p>
+<p>自分のウォレットで管理する場合は、事業者を介さずに送付できますが、秘密鍵やシードフレーズの保管、送付先アドレスの確認、機器の故障や紛失への備えまで、すべて自分で担います。送付先を誤ったり、偽のサイトにシードフレーズを入力したりした場合、原則として取引を取り消す窓口はありません。管理の主体が事業者か自分かで、起こり得る事故の種類が入れ替わる点が、両者の本質的な違いです。</p>
+<div class="example-box">
+<h3>保管先を分けても総量は変わらない計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、ある暗号資産を1.000単位保有し、そのうち0.300単位を取引所に置き、0.700単位を自分のウォレットへ送付するとします。送付手数料が0.001単位差し引かれる場合、ウォレットに届くのは0.700−0.001＝0.699単位です。</p>
+<p>このとき保有総量は、取引所の0.300単位とウォレットの0.699単位を合わせて0.999単位となり、当初の1.000単位から手数料分だけ減ります。保管先を分ける行為自体は資産を増やす仕組みではなく、管理の主体と手数料の有無が変わるだけであることが、この単純な足し算から確認できます。</p>
+</div>
+</section>
+<section>
+<h2>ホットとコールドは「接続しているかどうか」の区別</h2>
+<p>ホットウォレットは、スマートフォンやパソコンのアプリなど、インターネットに接続された環境で秘密鍵を扱う方式です。送付の操作が手軽な反面、端末のマルウェア感染や偽サイトへの誘導など、接続を経由した攻撃の対象になり得ます。取引所でも、送付業務に必要な範囲はホットウォレットで管理され、それ以外はコールドウォレット等で管理する体制が規制上求められています。</p>
+<p>コールドウォレットは、専用機器（ハードウェアウォレット）や紙に記録する方法など、秘密鍵をインターネットから切り離して保管する方式です。接続経由で鍵を盗まれる経路は細くなりますが、機器や記録そのものを紛失・破損し、シードフレーズも失えば復旧できません。保管方法の選択は、攻撃への強さと、紛失への備えの両方を並べて考える必要があります。</p>
+<p>いずれの方式でも、パスワードの使い回しを避けること、二段階認証を設定すること、公式アプリやブックマークからアクセスして偽サイトを避けることは、金融庁や業界団体が繰り返し注意喚起している基本事項です。「サポート」を名乗る相手にシードフレーズを聞かれる場面は、正規の手続きでは想定されません。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>保管の仕組みを理解するうえでは、「残高の記録」「秘密鍵という権限」「管理の主体」の3つを分けて考えることが役立ちます。取引所に置く場合は事業者の管理体制と口座の認証が守りの中心になり、自分のウォレットでは秘密鍵とシードフレーズの保管が守りの中心になります。</p>
+<p>本ページは保管の仕組みの一般的な説明であり、特定の保管方法や事業者を推奨するものではありません。利用する事業者が金融庁の登録業者かどうか、分別管理や送付手数料の条件は、各事業者の公表情報と金融庁の登録一覧で確認できます。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>ウォレットは資産そのものではなく、秘密鍵を管理して送付に署名するための道具です。</li>
+<li>秘密鍵やシードフレーズを知ることは、資産を動かす権限を持つことと同じです。</li>
+<li>取引所に置く場合は分別管理などの規制がありますが、暗号資産は預金保険の対象ではありません。</li>
+<li>自己管理では送付先の誤りや鍵の紛失を取り消す窓口が原則としてありません。</li>
+<li>ホットとコールドの区別は、秘密鍵がインターネットに接続された環境にあるかどうかです。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.caa.go.jp/" target="_blank" rel="noopener">消費者庁（公式サイト）</a></li>
+<li><a href="https://www.npa.go.jp/" target="_blank" rel="noopener">警察庁（公式サイト）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/bitcoin.html"><span class="card-body"><span class="article-headline">ビットコイン（BTC）（BTC）</span><span class="article-meta">仮想通貨　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/ethereum.html"><span class="card-body"><span class="article-headline">イーサリアム（ETH）（ETH）</span><span class="article-meta">仮想通貨　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/crypto-kiso.html"><span class="card-body"><span class="article-headline">仮想通貨（暗号資産）の基礎｜記録のしくみと取引の流れ</span><span class="article-meta">しくみ解説｜テーマ：仮想通貨</span></span></a>
+<a class="article-card" href="/learn/crypto-zeikin.html"><span class="card-body"><span class="article-headline">暗号資産の税金のしくみ｜雑所得としての計算方法と、株式の譲渡益との違い</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
