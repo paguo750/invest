@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="投資信託の信託報酬・購入時手数料・信託財産留保額のしくみを解説。信託報酬が基準価額から日々差し引かれる計算、コストの種類ごとの支払い先とタイミング、年率の差が長期で積み重なる数値例を整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/toushin-cost.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="投資信託の信託報酬・購入時手数料・信託財産留保額のしくみを解説。信託報酬が基準価額から日々差し引かれる計算、コストの種類ごとの支払い先とタイミング、年率の差が長期で積み重なる数値例を整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/toushin-cost.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="投資信託の信託報酬・購入時手数料・信託財産留保額のしくみを解説。信託報酬が基準価額から日々差し引かれる計算、コストの種類ごとの支払い先とタイミング、年率の差が長期で積み重なる数値例を整理します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか", "item": "https://invest.pug-o.jp/learn/toushin-cost.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか", "description": "投資信託の信託報酬・購入時手数料・信託財産留保額のしくみを解説。信託報酬が基準価額から日々差し引かれる計算、コストの種類ごとの支払い先とタイミング、年率の差が長期で積み重なる数値例を整理します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/toushin-cost.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：投資信託</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">信託報酬・手数料のしくみ｜投資信託のコストはどこで引かれるか</h1>
+<section class="post-summary">
+<p>投資信託のコストには、購入時にかかるもの、保有している間ずっとかかるもの、売却時にかかるものがあります。中心となる信託報酬は、請求書が届く形ではなく、基準価額の計算の中で日々差し引かれるため、引かれている実感を持ちにくい費用です。ここでは、コストの種類と差し引かれ方を、計算が見える形で整理します。商品を比べる際の前提もあわせて確認します。</p>
+</section>
+<section>
+<h2>コストは「購入時・保有中・売却時」の3つに分かれる</h2>
+<p>投資信託のコストは、かかるタイミングで大きく3つに分けられます。購入時には販売会社に支払う購入時手数料（申込手数料）がかかる場合があります。保有中は、運用や管理の対価である信託報酬が継続的にかかります。売却時（解約時）には、信託財産留保額が差し引かれる商品があります。</p>
+<p>購入時手数料は、購入代金とは別に、または購入代金の中から差し引かれる形で支払われます。同じ投資信託でも販売会社によって手数料率が異なる場合があり、購入時手数料がかからない「ノーロード」と呼ばれる商品・販売形態もあります。</p>
+<p>信託財産留保額は、解約する受益者が、解約に伴う換金コストなどをファンドに残していく仕組みの金額です。販売会社の収入になるのではなく、ファンドの財産に組み入れられ、残っている受益者のために使われる点が、手数料とは性質の異なる部分です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>投資信託の主なコストの整理</caption>
+<thead><tr><th>コスト</th><th>かかるタイミング</th><th>支払い先・行き先</th><th>表示のしかた</th></tr></thead>
+<tbody>
+<tr><td>購入時手数料</td><td>購入時</td><td>販売会社</td><td>購入代金に対する割合（税込）など</td></tr>
+<tr><td>信託報酬</td><td>保有中ずっと</td><td>運用会社・販売会社・信託銀行で配分</td><td>年率（純資産総額に対する割合）</td></tr>
+<tr><td>信託財産留保額</td><td>解約時</td><td>ファンドの財産に組み入れ</td><td>解約時の基準価額に対する割合</td></tr>
+<tr><td>その他費用</td><td>保有中</td><td>監査費用・売買委託手数料など実費</td><td>運用報告書で実績が開示される</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>信託報酬は基準価額の中で日々引かれている</h2>
+<p>信託報酬は、投資信託の運用・管理に対する報酬で、年率何％という形で表示されます。実際には、ファンドの純資産総額に対して日割りで計算され、毎日、基準価額を算出する過程で差し引かれています。保有者へ別途請求されることはなく、基準価額の動きの中にすでに織り込まれている費用です。</p>
+<p>信託報酬の配分先は、運用を担う運用会社（委託会社）、販売と保有者対応を担う販売会社、資産の保管を担う信託銀行（受託会社）の3者です。目論見書には、信託報酬の年率と、その内訳の割合が記載されています。</p>
+<p>信託報酬以外にも、ファンドの運用に伴う費用があります。組み入れた株式や債券の売買にかかる委託手数料、監査法人への監査費用などです。これらは事前に年率で確定しているものではなく、実際に生じた金額が運用報告書で開示されます。信託報酬の年率だけでは、保有中にかかる費用の全体像は分からない、という点が仕組み上の注意点です。</p>
+</section>
+<section>
+<h2>年率の差は、期間が長いほど金額の差になる</h2>
+<p>信託報酬は資産の残高に対する割合でかかるため、保有期間が長いほど、差し引かれる金額の累計は大きくなります。値動きが同じ2つの商品でも、信託報酬の年率が異なれば、基準価額の伸びにはその差が積み重なって表れます。</p>
+<p>費用の影響は、運用の成果が大きい年も小さい年も、残高に対する割合として差し引かれる点に特徴があります。値上がりした年は増えた残高に対して、値下がりした年は減った残高に対して割合が掛かるため、差し引かれる金額自体は残高の水準に応じて変動します。表示される年率は割合の固定であり、金額の固定ではないことが、信託報酬の計算の基本です。</p>
+<div class="example-box">
+<h3>信託報酬の年率の差が10年でどう積み重なるか</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、100万円を保有し、値動きそのものは0％（横ばい）で、信託報酬だけが差し引かれる単純な計算をします。年率0.5％の場合は1年で100万円×0.5％＝5,000円、年率0.1％の場合は100万円×0.1％＝1,000円が差し引かれ、1年間の差は4,000円です。</p>
+<p>同じ計算を10年間続けると、残高は年率0.5％の場合が100万円×（1−0.005）の10乗＝約95万1,100円、年率0.1％の場合が100万円×（1−0.001）の10乗＝約99万円となります。差は約3万8,900円です。実際の基準価額は日々の値動きと費用が組み合わさって決まるため、この例は費用だけを取り出した計算の仕組みを示すものです。</p>
+</div>
+</section>
+<section>
+<h2>コストの確認先と、比べるときの前提</h2>
+<p>コストの情報は、投資信託の目論見書（交付目論見書）にまとめられています。購入時手数料の上限、信託報酬の年率と内訳、信託財産留保額の有無が記載され、運用報告書では実際に生じた費用の実績が確認できます。商品を比べる際は、同じ種類の費用同士を比べることが前提になります。</p>
+<p>コストの低さだけが商品の性質を決めるわけではありません。組み入れる資産や地域、指数に連動させる設計かどうかなど、運用の中身が異なれば、値動きの性質も異なります。コストは「保有している間に確実に差し引かれる割合」として、運用の中身とは分けて確認する項目です。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>コストは購入時手数料・信託報酬・信託財産留保額など、タイミングの異なる複数の種類があります。</li>
+<li>信託報酬は年率表示で、基準価額の計算の中で日々差し引かれており、別途請求されません。</li>
+<li>信託報酬の配分先は運用会社・販売会社・信託銀行の3者で、内訳は目論見書に記載されます。</li>
+<li>売買委託手数料や監査費用など、信託報酬以外の実費も保有中に生じ、運用報告書で開示されます。</li>
+<li>信託財産留保額は販売会社の収入ではなく、ファンドの財産に組み入れられる金額です。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.toushin.or.jp/" target="_blank" rel="noopener">一般社団法人投資信託協会 公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" href="/zukan/sp500.html"><span class="card-body"><span class="article-headline">S&amp;P500</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/etf-shikumi.html"><span class="card-body"><span class="article-headline">ETFのしくみ｜上場している投資信託と、ふつうの投資信託との違い</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/index-shurui.html"><span class="card-body"><span class="article-headline">指数（インデックス）とは何か・代表的な指数の違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
