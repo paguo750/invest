@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="制度信用取引で貸株が不足したときに発生する逆日歩（品貸料）の決まり方、買い方の金利や貸株料との違い、空売り保有日数に応じてコストが積み上がる計算を、仮の株価と料率での数値例とあわせて整理します。信用取引は元本を上回る損失が生じ得る取引です。制度は2026年12月13日確認時点の内容です。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kabu-gyakuhibu.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="制度信用取引で貸株が不足したときに発生する逆日歩（品貸料）の決まり方、買い方の金利や貸株料との違い、空売り保有日数に応じてコストが積み上がる計算を、仮の株価と料率での数値例とあわせて整理します。信用取引は元本を上回る損失が生じ得る取引です。制度は2026年12月13日確認時点の内容です。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kabu-gyakuhibu.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="制度信用取引で貸株が不足したときに発生する逆日歩（品貸料）の決まり方、買い方の金利や貸株料との違い、空売り保有日数に応じてコストが積み上がる計算を、仮の株価と料率での数値例とあわせて整理します。信用取引は元本を上回る損失が生じ得る取引です。制度は2026年12月13日確認時点の内容です。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク", "item": "https://invest.pug-o.jp/learn/kabu-gyakuhibu.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク", "description": "制度信用取引で貸株が不足したときに発生する逆日歩（品貸料）の決まり方、買い方の金利や貸株料との違い、空売り保有日数に応じてコストが積み上がる計算を、仮の株価と料率での数値例とあわせて整理します。信用取引は元本を上回る損失が生じ得る取引です。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-gyakuhibu.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク</h1>
+<section class="post-summary">
+<p>信用取引の空売り（売り建て）では、借りた株式を売るため、株式を貸す側への対価が発生する場合があります。制度信用取引では、貸株の需要が供給を上回って株不足になると、逆日歩（ぎゃくひぶ、品貸料）と呼ばれるコストが売り方に課されます。逆日歩は日ごとに料率が決まり、保有日数分だけ積み上がるため、空売りの損益計算では株価の動きとは別に確認が必要な項目です。ここでは逆日歩が発生する仕組み、買い方の金利との違い、コストの計算方法を確認します。信用取引は預けた保証金を上回る損失が生じ得る取引であり、仕組みの理解が前提になります。制度内容は2026年12月13日に確認した時点のものです。</p>
+</section>
+<section>
+<h2>逆日歩は「貸株が不足したとき」に売り方へ課される品貸料</h2>
+<p>制度信用取引では、証券会社が顧客の売買を、証券金融会社（日本証券金融など）からの融資（買い方への資金）や貸株（売り方への株式）によってまかなう仕組みがあります。売り建てが増えて貸し出せる株式が不足すると、証券金融会社は機関投資家などから株式を調達します。この調達に要する対価が品貸料であり、売り方が負担する分を逆日歩と呼びます。逆日歩は、株不足が発生した銘柄について、日ごとに1株当たりの金額として決まります。</p>
+<p>逆日歩の料率には、株価に応じて定められた最高料率の上限があります。料率は貸株の需給によって日々変動し、株不足が解消すれば逆日歩は発生しなくなります。逆日歩が発生しているかどうか、料率がいくらかは、日本証券金融などの公表情報で銘柄ごとに確認できます。なお、一般信用取引では証券会社が自社で株式を調達するため、逆日歩という形ではなく、貸株料として証券会社ごとの条件で定められる場合があります。</p>
+<p>買い建て（融資を受けて買う取引）では、借りた資金に対する金利が発生します。金利は年率で定められ、保有日数に応じて日割りで計算されます。売り建てでは、借りた株式に対する貸株料が関係し、制度信用取引で株不足になれば逆日歩が加わります。つまり信用取引のコストは、売買手数料に加えて、買い方では金利、売り方では貸株料と逆日歩という形で、保有期間に比例して積み上がる構造になっています。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>信用取引のコスト項目の整理（2026年12月13日確認時点）</caption>
+<thead><tr><th>項目</th><th>買い建て（融資）</th><th>売り建て（貸株）</th></tr></thead>
+<tbody>
+<tr><td>借りるもの</td><td>資金</td><td>株式</td></tr>
+<tr><td>基本のコスト</td><td>金利（年率、日割り計算）</td><td>貸株料（証券会社・取引区分による）</td></tr>
+<tr><td>株不足時の追加コスト</td><td>―</td><td>逆日歩（品貸料、1株当たり日額）</td></tr>
+<tr><td>料率の決まり方</td><td>証券会社ごとに定められる</td><td>貸株の需給で日ごとに決まり、最高料率の上限がある</td></tr>
+<tr><td>積み上がり方</td><td>保有日数に比例</td><td>保有日数に比例（料率自体も日々変動）</td></tr>
+<tr><td>配当・権利の扱い</td><td>配当金相当額を受け取る場合がある</td><td>配当金相当額を支払う場合がある</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>逆日歩と金利の計算例</h2>
+<p>逆日歩の負担額は「1株当たりの逆日歩×株数×対象日数」で計算されます。対象日数は、売り建てを保有していた期間に応じて数えられます。料率が日ごとに変わるため、実際の負担額は日々の料率の合計で決まります。株価が下がって空売りの含み益が出ていても、逆日歩の積み上がりがその利益を上回る場合があることが、計算から確認できます。</p>
+<p>買い方の金利は「借入金額×年率×日数÷365日」という日割り計算が基本です。金利や貸株料の水準は証券会社や取引区分によって異なります。信用取引ではこのほかに、売買手数料、権利確定日をまたいだ場合の配当金相当額の受け払いなどが損益に関係します。</p>
+<div class="example-box">
+<h3>空売り1,000株の逆日歩と、買い建ての金利の計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、株価1,000円の銘柄を1,000株空売りし、逆日歩が1株当たり1日2円で5日間発生したとします。逆日歩の負担額は2円×1,000株×5日＝10,000円です。その間に株価が50円下がって950円で買い戻した場合、株価の動きによる利益は50円×1,000株＝50,000円ですが、逆日歩10,000円を差し引くと40,000円となり、さらに売買手数料などが差し引かれる計算です。逆に株価が上がった場合は、株価の動きによる損失に逆日歩の負担が上乗せされます。</p>
+<p>買い建ての金利の仮の数値例として、100万円分の株式を信用取引で買い建て、金利が年率3％、保有期間が30日だとします。金利の負担額は1,000,000円×3％×30日÷365日＝約2,466円です。保有期間が長くなるほど金利の負担は比例して増え、株価が変わらなくても損益は金利分だけ悪化する計算になります。実際の金利や貸株料の水準は証券会社ごとに定められており、この数値は計算方法を示すための仮の設定です。</p>
+</div>
+</section>
+<section>
+<h2>信用取引のリスクと、逆日歩が示す需給の情報</h2>
+<p>信用取引は、預けた保証金（委託保証金）の金額を上回る取引ができる仕組みであり、株価が不利な方向に動くと、損失が保証金の金額を超える場合があります。保証金の維持率が一定水準を下回ると、追加の保証金（追証）の差し入れが求められ、期限までに差し入れられない場合は建玉が強制的に決済される場合があります。空売りでは株価の上昇に上限がないため、損失の大きさにも理論上の上限がありません。制度信用取引には返済期限（原則として6か月）が定められており、期限までに反対売買または現引き・現渡しで決済する必要があります。</p>
+<p>逆日歩の発生は、その銘柄で貸株の需要が供給を上回っている状態を示す情報でもあります。売り建て残高が買い建て残高を上回る状態は、信用倍率が1倍を下回る形で表されます。ただし、逆日歩の料率や信用残高の数字から将来の株価を判断できるわけではなく、あくまで需給の状態を示す指標です。貸株の調達が困難な銘柄では、新規の売り建てが制限される場合もあります。</p>
+<p>一般信用取引と制度信用取引では、返済期限の有無、対象銘柄、貸株料や金利の条件が異なります。一般信用取引は証券会社が条件を定める取引であり、貸株料が日ごとに変動する形や、無期限で保有できる形など、証券会社ごとに設計が異なります。どちらの区分で取引しているかによって、逆日歩が発生するかどうかも変わります。</p>
+<p>信用取引を行うには、証券会社との信用取引口座の契約が必要であり、取引の仕組みやリスクに関する確認が求められます。逆日歩や貸株料、金利は、建玉を保有している間ずっと発生し続けるコストであり、保有期間の長さそのものが損益に影響します。株価の動きによる損益と、保有コストによる損益を分けて計算することが、信用取引の損益を読み解く手順です。料率や条件は日本証券金融、東京証券取引所、利用する証券会社の公表情報で確認できます。</p>
+<p>逆日歩の公表情報では、銘柄ごとに当日の料率と、過去の料率の推移が確認できます。料率が数日続けて発生している銘柄では、保有日数が延びるほど負担額が積み上がるため、建玉の損益計算では株価の動きによる損益と逆日歩の累計額を並べて確認する形になります。貸株の需給が逼迫した銘柄では、証券会社が新規の売り建てを制限したり、一般信用取引の貸株料を引き上げたりする場合があります。これは、株式の調達コストが上がっている状態を反映した措置です。また、株式分割や配当の権利確定など、企業のコーポレートアクションの前後では貸株の需給が変化し、逆日歩が発生しやすくなる場合があります。信用残高、信用倍率、逆日歩の有無は、いずれも需給の状態を示す公表情報であり、株価の将来の動きを示すものではありません。信用取引の建玉については、保証金の維持率とあわせて、保有コストの累計額を確認することが、損益を正確に把握する手順になります。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>逆日歩は、制度信用取引で貸株が不足したときに売り方が負担する品貸料であり、日ごとに料率が決まって保有日数分だけ積み上がります。買い方では金利が日割りで発生します。</p>
+<p>本ページは2026年12月13日確認時点の制度の一般的な説明であり、特定の銘柄や取引を示すものではありません。信用取引は保証金を上回る損失が生じ得る取引です。料率や条件、リスクの詳細は、日本証券業協会、東京証券取引所、利用する証券会社の公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>逆日歩は貸株不足の際に売り方が負担する品貸料で、1株当たりの日額として日ごとに決まります。</li>
+<li>逆日歩の負担額は「1株当たりの逆日歩×株数×対象日数」で計算され、保有期間に比例して積み上がります。</li>
+<li>買い建てでは借入金に対する金利が年率の日割りで発生します。</li>
+<li>一般信用取引では逆日歩ではなく、証券会社ごとの貸株料の条件が適用される場合があります。</li>
+<li>信用取引は保証金を上回る損失が生じ得り、空売りでは損失に理論上の上限がありません。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/shinyou-torihiki.html"><span class="card-body"><span class="article-headline">信用取引のしくみ｜買いと空売り、保証金と追証、現物取引との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/tokutei-koza.html"><span class="card-body"><span class="article-headline">特定口座と源泉徴収のしくみ｜一般口座との違いと、確定申告が要る場合・要らない場合</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
