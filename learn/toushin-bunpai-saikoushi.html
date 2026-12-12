@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="投資信託の分配金が普通分配金と特別分配金（元本払戻金）に分かれる判定、分配金が支払われると基準価額が下がる仕組み、税金を差し引いた後の金額で口数が増える再投資の計算を、仮の基準価額と分配金での例とあわせて整理します。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/toushin-bunpai-saikoushi.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="投資信託の分配金が普通分配金と特別分配金（元本払戻金）に分かれる判定、分配金が支払われると基準価額が下がる仕組み、税金を差し引いた後の金額で口数が増える再投資の計算を、仮の基準価額と分配金での例とあわせて整理します。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/toushin-bunpai-saikoushi.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="投資信託の分配金が普通分配金と特別分配金（元本払戻金）に分かれる判定、分配金が支払われると基準価額が下がる仕組み、税金を差し引いた後の金額で口数が増える再投資の計算を、仮の基準価額と分配金での例とあわせて整理します。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算", "item": "https://invest.pug-o.jp/learn/toushin-bunpai-saikoushi.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算", "description": "投資信託の分配金が普通分配金と特別分配金（元本払戻金）に分かれる判定、分配金が支払われると基準価額が下がる仕組み、税金を差し引いた後の金額で口数が増える再投資の計算を、仮の基準価額と分配金での例とあわせて整理します。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/toushin-bunpai-saikoushi.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：投資信託</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">投資信託の分配金再投資のしくみ｜普通分配金と特別分配金、口数が増える計算</h1>
+<section class="post-summary">
+<p>投資信託の分配金は、運用で得た収益だけから支払われるとは限りません。分配金のうち、投資家が購入した価格（個別元本）を基準に、収益に当たる部分が普通分配金、元本の一部が払い戻される部分が特別分配金（元本払戻金）として区別されます。分配金を受け取る方法には、現金で受け取る方法と、自動で同じ投資信託を買い付ける再投資の方法があります。再投資では口数が増えていくため、複利の計算と似た形になりますが、分配金の支払い自体で基準価額が下がる点と合わせて理解する必要があります。</p>
+</section>
+<section>
+<h2>分配金は「普通分配金」と「特別分配金」に分かれる</h2>
+<p>投資信託の基準価額は、純資産総額を総口数で割って計算される1万口当たりの価格です。分配金が支払われると、その分だけ純資産総額が減るため、市場変動がないと仮定すれば、分配金の金額だけ基準価額は下がります。分配金は保有資産の外側から追加されるお金ではなく、投資信託の資産の一部が投資家へ払い出される形です。このため、分配金の金額の大きさだけでは、運用の成果は判断できません。</p>
+<p>普通分配金と特別分配金の区別は、投資家ごとの購入価格である個別元本と、分配金が支払われた後の基準価額との比較で判定されます。分配後の基準価額が個別元本以上であれば分配金の全額が普通分配金となり、分配後の基準価額が個別元本を下回る場合は、その下回る部分が特別分配金、残りが普通分配金となります。同じ投資信託の同じ分配金でも、購入時期や購入価格によって、投資家ごとに内訳が異なる場合があります。</p>
+<p>税金の扱いも内訳で異なります。普通分配金は配当所得として、課税口座では20.315％の源泉徴収の対象になります。特別分配金は元本の払い戻しであるため非課税ですが、その分だけ個別元本が引き下げられます。個別元本が下がると、将来の売却時や分配時の判定基準も変わります。分配金の内訳は、証券会社から交付される分配金の明細や取引報告書で確認できます。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>普通分配金と特別分配金の整理</caption>
+<thead><tr><th>項目</th><th>普通分配金</th><th>特別分配金（元本払戻金）</th></tr></thead>
+<tbody>
+<tr><td>性質</td><td>運用収益からの分配</td><td>投資元本の一部の払い戻し</td></tr>
+<tr><td>判定</td><td>分配後の基準価額が個別元本以上の部分</td><td>分配後の基準価額が個別元本を下回る部分</td></tr>
+<tr><td>税金（課税口座）</td><td>配当所得として20.315％の源泉徴収</td><td>非課税</td></tr>
+<tr><td>個別元本への影響</td><td>変わらない</td><td>特別分配金の分だけ引き下げられる</td></tr>
+<tr><td>基準価額への影響</td><td>分配金の分だけ下がる（市場変動を除く）</td><td>同左</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>再投資は「税引き後の分配金で口数を買い増す」仕組み</h2>
+<p>分配金の受取方法として再投資を選ぶと、分配金は現金で入金される代わりに、税金が差し引かれた後の金額で同じ投資信託が自動的に買い付けられ、保有口数が増えます。普通分配金であれば、再投資を選んでも一度分配金を受け取ったものとして課税される点は、現金で受け取る場合と変わりません。NISA口座で保有している場合は分配金は非課税ですが、再投資による買い付けは非課税投資枠を消費します。</p>
+<p>口数が増えることは、次回の分配金の計算対象となる口数が増えることにつながります。分配金が1万口当たりの金額で決まる仕組みでは、保有口数が多いほど受け取る分配金の総額は大きくなります。再投資を繰り返すと口数が積み上がっていくため、利息が元本に組み入れられて次の利息を生む複利の計算と似た形になります。ただし、基準価額そのものは市場の動きで変動し、分配金が支払われるたびに下がるため、口数の増加がそのまま資産額の増加を意味するわけではありません。</p>
+<p>分配金を出さずに投資信託の内部で収益を再投資する設計の商品もあります。この場合は分配金として払い出されないため、その時点では課税されず、NISAの枠も消費しません。分配金を払い出して再投資する形と、内部で再投資する形では、税金と枠の扱いが異なります。どちらの設計かは、目論見書の分配方針で確認できます。</p>
+<div class="example-box">
+<h3>分配金500円の内訳と再投資で増える口数の計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、個別元本が1万口当たり10,000円の投資信託を1万口保有し、分配金支払い前の基準価額が10,200円、分配金が1万口当たり500円だとします。分配後の基準価額は、市場変動を除けば10,200円－500円＝9,700円です。分配後の基準価額9,700円が個別元本10,000円を300円下回るため、分配金500円のうち300円が特別分配金、残りの200円が普通分配金となります。</p>
+<p>課税口座の場合、普通分配金200円に対する源泉徴収は200円×20.315％＝約41円で、再投資に回る金額は500円－41円＝459円です。分配後の基準価額9,700円で買い付けると、増える口数は459円÷9,700円×10,000口＝約473口となり、保有口数は約10,473口になります。評価額は9,700円×（10,473口÷10,000口）＝約10,159円です。特別分配金300円の分だけ個別元本は10,000円から9,700円に引き下げられます。仮に再投資で口数が毎年3％ずつ増える状態が10年続くと、口数は1.03の10乗＝約1.344倍になる計算ですが、実際の分配金や基準価額は変動するため、これは口数の積み上がり方を示す算数の例です。</p>
+</div>
+</section>
+<section>
+<h2>分配頻度と分配方針の確認方法</h2>
+<p>分配金の支払い頻度は投資信託ごとに定められており、毎月、隔月、年1回、分配を行わない方針など、商品によって異なります。決算日ごとに分配金額が決められ、運用状況によっては分配金が支払われない場合もあります。分配金額は運用会社が決算のたびに決定するもので、将来の分配金額が約束されているわけではありません。</p>
+<p>分配金の原資には、組み入れ資産から得た配当や利息などの収益のほか、売買益や、場合によっては元本に相当する部分が含まれることがあります。運用報告書では、分配金の原資の内訳や、基準価額と分配金の推移が開示されています。分配金の金額と基準価額の動きを並べて確認することが、分配の性質を読み解く手順です。</p>
+<p>再投資と現金受取の選択は、証券会社や投資信託ごとに、購入時に指定し、後から変更できる場合があります。変更の受付期限は決算日との関係で定められています。選択によって変わるのは分配金の受け取り方であり、投資信託の運用内容そのものは変わりません。税金とNISA枠の扱いの違いを含めて、仕組みとして確認する事項です。</p>
+<p>再投資による口数の増加は、分配金が支払われる設計の投資信託に限られた話です。分配を行わない方針の投資信託では、収益は純資産の中に留まり、基準価額に反映される形で積み上がります。どちらの設計でも、運用で得た収益が次の運用の元手になるという点は共通しています。違いは、収益が一度投資家へ払い出されて課税と買い付けの手続きを経るかどうか、という経路の違いです。分配方針は目論見書で確認できる事項であり、分配金の有無そのものが運用成果の大小を示すものではありません。分配金の明細では、普通分配金と特別分配金の内訳、源泉徴収税額、再投資に回った金額と口数が確認できます。保有口数の推移とあわせて見ることで、再投資で口数がどう積み上がってきたかを追跡できます。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>分配金は投資信託の資産から払い出されるため、支払われると基準価額はその分下がります。内訳は個別元本との比較で普通分配金と特別分配金に分かれ、税金の扱いが異なります。</p>
+<p>本ページは仕組みの一般的な説明であり、特定の投資信託や分配金の受取方法を示すものではありません。分配方針や原資の内訳は、目論見書や運用報告書、投資信託協会の公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>分配金が支払われると、市場変動を除けば、その金額だけ基準価額は下がります。</li>
+<li>普通分配金と特別分配金の内訳は、分配後の基準価額と個別元本の比較で投資家ごとに判定されます。</li>
+<li>普通分配金は課税口座で20.315％の源泉徴収対象、特別分配金は非課税で個別元本が引き下げられます。</li>
+<li>再投資では税引き後の分配金で口数が買い増され、次回の分配対象口数が増えます。</li>
+<li>NISA口座では分配金は非課税ですが、再投資による買い付けは非課税投資枠を消費します。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.toushin.or.jp/" target="_blank" rel="noopener">投資信託協会 公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/toushin-shikumi.html"><span class="card-body"><span class="article-headline">投資信託のしくみ｜基準価額と純資産総額、分配金の出どころ</span><span class="article-meta">しくみ解説｜テーマ：投資信託</span></span></a>
+<a class="article-card" href="/learn/haitou-zeikin.html"><span class="card-body"><span class="article-headline">配当金・分配金にかかる税金の基本</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
+<a class="article-card" href="/learn/fukuri-shikumi.html"><span class="card-body"><span class="article-headline">複利のしくみ｜利息にも利息がつく計算と、単利との違い</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
