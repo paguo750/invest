@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/kabu-chumon-shurui.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/kabu-chumon-shurui.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由", "item": "https://invest.pug-o.jp/learn/kabu-chumon-shurui.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由", "description": "株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-chumon-shurui.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由</h1>
+<section class="post-summary">
+<p>株式の注文方法の基本は、価格を指定する指値注文と、価格を指定しない成行注文です。これに、条件価格に達したら注文を発動する逆指値注文が、証券会社のサービスとして加わります。注文方法によって、約定価格がどこまで確定しているかと、約定のしやすさが変わります。ここでは3つの注文方法の仕組みと、価格が決まる原則を確認します。内容は2026年12月13日に確認した時点のものです。</p>
+</section>
+<section>
+<h2>指値は価格を確定させ、成行は約定を優先させる注文</h2>
+<p>指値注文は「980円以下で買う」「1,050円以上で売る」のように価格を指定する注文です。買いでは指定価格が上限、売りでは下限になるため、指定より不利な価格で約定することはありません。一方、その価格で売買したい相手がいなければ約定しません。成行注文は価格を指定せず、その時点の相場で約定させる注文です。取引所の原則では成行注文は指値注文より優先されるため約定しやすい反面、約定価格は注文時点では確定しておらず、想定と異なる価格で約定する場合があります。</p>
+<p>取引所で価格が決まる原則は、価格優先（買いでは高い価格、売りでは安い価格が優先）と時間優先（同じ価格では先に出された注文が優先）です。寄り付きや引けでは、注文を集めて一つの価格で約定させる板寄せ方式が使われます。注文の有効期限（当日限り、週末までなど）や、寄付・引け条件付き注文の取扱いは証券会社ごとに定められています。</p>
+<p>注文方法の選択は、価格と約定のどちらを確定させるかというトレードオフの形になっています。指値は価格を確定させますが約定は確定せず、成行は約定の可能性を高めますが価格は確定しません。逆指値は発動条件を確定させますが、発動後の約定価格は確定しません。どの注文方法でも、価格と約定の両方を同時に保証する仕組みはありません。注文の有効期限や執行条件を組み合わせることで、確定させる要素の範囲が変わります。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>注文方法の整理（2026年12月13日確認時点）</caption>
+<thead><tr><th>項目</th><th>指値注文</th><th>成行注文</th><th>逆指値注文</th></tr></thead>
+<tbody>
+<tr><td>価格の指定</td><td>指定する（買いは上限、売りは下限）</td><td>指定しない</td><td>発動条件の価格を指定する</td></tr>
+<tr><td>約定価格</td><td>指定価格か、それより有利な価格</td><td>その時点の相場で決まる</td><td>発動後の注文方法による</td></tr>
+<tr><td>約定のしやすさ</td><td>相手がいなければ約定しない</td><td>優先され、約定しやすい</td><td>条件に達しなければ発動しない</td></tr>
+<tr><td>提供主体</td><td>取引所の注文方法</td><td>取引所の注文方法</td><td>証券会社のサービス</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>逆指値は条件価格に達したら注文を発動する仕組み</h2>
+<p>逆指値注文は、株価が指定した価格以上になったら買い付け、以下になったら売り付けるという、通常の指値とは逆向きの条件を付ける注文です。日本取引所グループの用語集では、損失を一定の範囲に限定する使い方などが紹介されています。逆指値は取引所の機能ではなく各証券会社のサービスであるため、利用できるかどうか、発動後に成行と指値のどちらで発注されるかは証券会社ごとに異なります。</p>
+<p>注意点は、発動条件の価格と約定価格が一致するとは限らないことです。発動後に成行注文として発注される設定では、その時点の相場で約定するため、価格が急に動いた場面では条件価格から離れた価格で約定する場合があります。発動後に指値注文となる設定では、指定価格で相手がいなければ約定しない場合があります。つまり逆指値は、損失の上限や売却価格そのものを保証する仕組みではありません。</p>
+<div class="example-box">
+<h3>注文方法で約定金額が変わる計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、株価が1,000円前後の株式を100株買う場合、980円の指値買いが980円で約定すれば金額は980円×100株＝98,000円です。成行買いが1,020円で約定すれば102,000円となり、差は4,000円です。指値では980円以下でなければ約定せず、株価が980円まで下がらなければ買えないまま終わる場合があります。</p>
+<p>逆指値の仮の数値例として、保有株に950円以下の逆指値売りを設定し、株価が950円に達して発動した後、成行注文として940円で約定した場合、売却金額は940円×100株＝94,000円です。条件価格950円との差は1,000円で、発動後の価格の動きによって約定価格がずれることが計算から確認できます。手数料と税金は含めていない単純計算です。</p>
+</div>
+</section>
+<section>
+<h2>注文の条件を確認する項目</h2>
+<p>注文を出す際の確認項目は、注文方法のほかに、株数、有効期限、執行条件です。有効期限を長く設定した指値注文は、価格が指定水準に達した時点で自動的に約定するため、決算発表など価格が大きく動く場面でも注文が残っている場合があります。注文の取消しや変更ができる時間帯も証券会社ごとに定められています。</p>
+<p>値幅制限（ストップ高・ストップ安）に達している銘柄では、成行注文を出しても約定しない場合があります。売買停止中の銘柄や、取引所の休業日には注文自体が受け付けられない、または翌営業日に持ち越されるなど、取扱いは証券会社と取引所の規則によります。PTS（私設取引システム）での注文は、取引所とは別の価格形成と注文方法が使われる場合があります。</p>
+<p>信用取引では、注文方法の基本は現物取引と同じですが、返済期限や保証金の維持率など、注文以外の条件が加わります。逆指値で返済注文を発動させる設定が使えるかどうかも、証券会社ごとに異なります。注文方法の名称が同じでも、発動条件の判定に使う価格（取引所の価格か、PTSの価格かなど）が異なる場合があるため、サービスの説明で確認する事項です。</p>
+<p>注文の出し方には、寄り付きで約定させる寄付条件や、引けで約定させる引け条件など、執行のタイミングを指定する条件もあります。寄り付きと引けは板寄せ方式で価格が決まるため、その時点の注文の集まりによって価格が大きく動く場合があります。条件付き注文の種類と受付時間は証券会社ごとに異なります。</p>
+<p>また、注文数量が大きい場合や、売買の少ない銘柄では、成行注文によって価格が大きく動く場合があります。板に並ぶ注文の数量に対して自分の注文が占める割合が大きいほど、約定価格は想定から離れやすくなります。指値注文でも、指定価格に並ぶ注文の数量が多い場合は、時間優先の原則により自分の注文まで約定が回らない場合があります。</p>
+<p>注文を出す前に、注文方法、有効期限、執行条件の組み合わせを確認することで、想定と異なる約定の形を避ける材料になります。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>指値注文は約定価格の上限・下限を確定させる代わりに約定しない場合があり、成行注文は約定を優先させる代わりに約定価格が確定しません。逆指値注文は条件価格で発動する証券会社のサービスで、約定価格が条件価格と一致するとは限りません。</p>
+<p>本ページは2026年12月13日確認時点の一般的な説明であり、特定の注文方法を示すものではありません。注文の条件やサービスの仕様は、利用する証券会社と日本取引所グループの公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>指値注文は指定価格より不利な価格で約定しませんが、約定しない場合があります。</li>
+<li>成行注文は指値注文より優先され約定しやすい反面、約定価格は事前に確定しません。</li>
+<li>価格が決まる原則は価格優先と時間優先で、寄り付き・引けは板寄せ方式です。</li>
+<li>逆指値注文は取引所の機能ではなく証券会社のサービスで、仕様は会社ごとに異なります。</li>
+<li>逆指値の条件価格と約定価格は一致するとは限らず、損失の上限を保証する仕組みではありません。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jpx.co.jp/glossary/ka/107.html" target="_blank" rel="noopener">日本取引所グループ（JPX）「用語集：逆指値注文」</a></li>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kabu-pts-yakan.html"><span class="card-body"><span class="article-headline">PTS・夜間取引のしくみ｜私設取引システムと取引所との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/shinyou-torihiki.html"><span class="card-body"><span class="article-headline">信用取引のしくみ｜買いと空売り、保証金と追証、現物取引との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
