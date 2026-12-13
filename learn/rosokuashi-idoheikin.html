@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="ローソク足が一定期間の始値・高値・安値・終値を一つの図形で示すものであること、陽線と陰線、実体とヒゲの読み方、移動平均線が過去の終値の平均を結んだ線であること、5日移動平均の計算とゴールデンクロス・デッドクロスの定義を仮の株価の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/rosokuashi-idoheikin.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="ローソク足が一定期間の始値・高値・安値・終値を一つの図形で示すものであること、陽線と陰線、実体とヒゲの読み方、移動平均線が過去の終値の平均を結んだ線であること、5日移動平均の計算とゴールデンクロス・デッドクロスの定義を仮の株価の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/rosokuashi-idoheikin.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="ローソク足が一定期間の始値・高値・安値・終値を一つの図形で示すものであること、陽線と陰線、実体とヒゲの読み方、移動平均線が過去の終値の平均を結んだ線であること、5日移動平均の計算とゴールデンクロス・デッドクロスの定義を仮の株価の数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算", "item": "https://invest.pug-o.jp/learn/rosokuashi-idoheikin.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算", "description": "ローソク足が一定期間の始値・高値・安値・終値を一つの図形で示すものであること、陽線と陰線、実体とヒゲの読み方、移動平均線が過去の終値の平均を結んだ線であること、5日移動平均の計算とゴールデンクロス・デッドクロスの定義を仮の株価の数値例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/rosokuashi-idoheikin.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">ローソク足と移動平均線の基礎｜始値・高値・安値・終値の読み方と平均の計算</h1>
+<section class="post-summary">
+<p>ローソク足は、1日や1週間といった期間の始値、高値、安値、終値の4つの価格を一つの図形で表すチャートの描き方です。移動平均線は、過去の一定期間の終値の平均を日ごとに計算して結んだ線です。どちらも過去の価格を整理して表示する道具であり、将来の価格を保証するものではありません。ここでは読み方と計算方法を確認します。制度内容は2026年12月13日に確認した時点のものです。</p>
+</section>
+<section>
+<h2>ローソク足は始値・高値・安値・終値の4価格を表す</h2>
+<p>ローソク足の太い部分を実体、上下に伸びる細い線をヒゲと呼びます。終値が始値より高い場合は陽線、終値が始値より安い場合は陰線として、色や塗り分けで区別されます。実体の上端と下端が始値と終値、上ヒゲの先が高値、下ヒゲの先が安値です。1本の足から、その期間の価格の範囲と、始まりから終わりまでの方向が読み取れます。</p>
+<p>日足は1日、週足は1週間、月足は1か月の価格を1本で表します。期間が長い足ほど大まかな流れが、短い足ほど細かい動きが見えます。同じ銘柄でも、見る期間によって足の並びの印象は変わります。出来高は足の下に棒グラフで併記されることが多く、価格の動きと取引の量をあわせて確認できます。</p>
+<p>ローソク足の形には、実体が長いもの、ヒゲが長いもの、始値と終値がほぼ同じものなど、さまざまな形があります。形の名前や解釈は多くの解説で紹介されていますが、同じ形が現れてもその後の価格の動きは一定ではありません。足の形は過去の価格の記録であり、将来の動きを決めるものではない点が前提です。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>ローソク足の読み方の整理（2026年12月13日確認時点）</caption>
+<thead><tr><th>部分</th><th>表す価格</th></tr></thead>
+<tbody>
+<tr><td>実体の上端・下端</td><td>始値と終値（陽線は下が始値・上が終値、陰線は逆）</td></tr>
+<tr><td>上ヒゲの先</td><td>期間中の高値</td></tr>
+<tr><td>下ヒゲの先</td><td>期間中の安値</td></tr>
+<tr><td>陽線</td><td>終値が始値より高い</td></tr>
+<tr><td>陰線</td><td>終値が始値より安い</td></tr>
+<tr><td>日足・週足・月足</td><td>1日・1週間・1か月の価格を1本で表示</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>移動平均線の計算と、交差の定義</h2>
+<p>移動平均線は、直近の一定期間の終値の平均を計算し、日が進むごとに期間をずらして計算し直した値を結んだ線です。5日移動平均、25日移動平均、75日移動平均などがよく使われ、期間が短いほど直近の価格に近く、期間が長いほどなだらかな線になります。平均であるため、価格の動きに対して線は遅れて反応する性質があります。</p>
+<p>短期の移動平均線が長期の移動平均線を下から上に抜ける形をゴールデンクロス、上から下に抜ける形をデッドクロスと呼びます。これらは線の交差という事実の名前であり、交差したからといってその後の価格の動きが一方向に決まるわけではありません。横ばいの局面では交差が繰り返し現れる場合もあります。</p>
+<div class="example-box">
+<h3>ローソク足の寸法と5日移動平均の計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、始値100円、高値108円、安値99円、終値105円の日足は、終値が始値より高いため陽線です。実体の長さは105円－100円＝5円、上ヒゲは108円－105円＝3円、下ヒゲは100円－99円＝1円、価格の範囲全体は108円－99円＝9円です。</p>
+<p>移動平均の仮の数値例として、直近5日の終値が100円、102円、101円、103円、104円の場合、5日移動平均は（100＋102＋101＋103＋104）÷5＝510÷5＝102円です。翌日の終値が106円になると、計算対象は102円、101円、103円、104円、106円に変わり、平均は516÷5＝103.2円です。古い日の終値が外れて新しい終値が入ることで、平均が少しずつ動く仕組みが確認できます。</p>
+</div>
+</section>
+<section>
+<h2>チャートを読む際の前提と、他の情報との関係</h2>
+<p>チャートは過去の価格と出来高の記録です。決算や適時開示などの新しい情報が出ると、価格はその時点で大きく動く場合があり、過去の足の並びにはその情報は含まれていません。価格の動きの背景を確認するには、開示資料や決算短信などの情報とあわせて見る必要があります。</p>
+<p>株式分割や株式併合が行われると、株価の水準が比例して変わるため、チャートでは過去の価格を調整して表示するのが一般的です。調整の方法は情報提供会社によって異なる場合があります。配当落ちの前後でも価格の水準が変わるため、足の変化がそのまま値動きの大きさを表すとは限りません。</p>
+<p>移動平均線の期間の選び方は任意であり、5日と25日、25日と75日など、組み合わせによって交差の現れる時期は変わります。どの期間が正しいという決まりはなく、表示している期間を確認したうえで読むことが前提です。</p>
+<p>指数のチャートと個別銘柄のチャートでは、価格の決まり方が異なります。指数は構成銘柄の価格から計算される値であり、ローソク足の高値・安値は指数の計算値の範囲を示します。板情報や注文の仕組みとは別の、価格の記録としての表示です。</p>
+<p>移動平均線と価格の位置関係も、表示の読み方の一つです。価格が移動平均線より上にあるか下にあるかは、直近の価格が過去の平均と比べてどの水準にあるかを示します。平均の期間が長いほど、価格が線から離れている期間も長くなります。位置関係は過去の価格との比較であり、その後の動きを決めるものではありません。</p>
+<p>チャートの縦軸の目盛りは、表示範囲によって印象が変わります。価格の範囲を狭く取ると小さな動きが大きく見え、広く取ると同じ動きが小さく見えます。足の長さや線の傾きを読む際は、目盛りの幅と表示期間を確認することが前提です。対数表示と通常表示でも、同じ価格変化の見え方は異なります。</p>
+<p>分足や時間足は、1日の中の価格の動きを細かく分けて表示するものです。期間の短い足ほど本数が多く、細かい変動が見えます。日足、週足、月足とあわせて、どの期間の足を見ているかを確認しないと、同じ銘柄でも異なる印象の並びに見えます。足の期間は表示の前提として常に確認する事項です。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>ローソク足は始値・高値・安値・終値を実体とヒゲで表し、陽線と陰線で方向を示します。移動平均線は過去の終値の平均を結んだ線で、期間が短いほど直近の価格に近くなります。どちらも過去の記録の整理であり、将来の価格を保証するものではありません。</p>
+<p>本ページは2026年12月13日確認時点の一般的な説明であり、特定の銘柄や売買の判断を示すものではありません。価格や開示の情報は、JPXと発行会社の公表情報で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>ローソク足は始値・高値・安値・終値の4価格を実体とヒゲで表します。</li>
+<li>終値が始値より高ければ陽線、安ければ陰線です。</li>
+<li>移動平均線は過去の終値の平均を結んだ線で、価格より遅れて反応します。</li>
+<li>ゴールデンクロスとデッドクロスは線の交差の名前で、その後の動きを決めるものではありません。</li>
+<li>チャートは過去の記録であり、決算や開示などの新しい情報は含まれていません。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
+<li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/index-shurui.html"><span class="card-body"><span class="article-headline">指数（インデックス）とは何か・代表的な指数の違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabuka-shihyo.html"><span class="card-body"><span class="article-headline">PER・PBR・ROEのしくみ｜株価指標の計算式と、分子・分母が表すもの</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
