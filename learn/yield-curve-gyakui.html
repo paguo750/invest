@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む｜しくみ解説｜投資のしっぽ</title>
+<meta name="description" content="イールドカーブが、同じ発行体の債券の満期までの期間と利回りの関係を線で示したものであること、右上がりの順イールド、横ばいのフラット、短期金利が長期金利を上回る逆イールドの形の違い、長短金利差（スプレッド）の計算を仮の利回りの数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<link rel="canonical" href="https://invest.pug-o.jp/learn/yield-curve-gyakui.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="投資のしっぽ">
+<meta property="og:title" content="イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む｜しくみ解説｜投資のしっぽ">
+<meta property="og:description" content="イールドカーブが、同じ発行体の債券の満期までの期間と利回りの関係を線で示したものであること、右上がりの順イールド、横ばいのフラット、短期金利が長期金利を上回る逆イールドの形の違い、長短金利差（スプレッド）の計算を仮の利回りの数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta property="og:url" content="https://invest.pug-o.jp/learn/yield-curve-gyakui.html">
+<meta property="og:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む｜しくみ解説｜投資のしっぽ">
+<meta name="twitter:description" content="イールドカーブが、同じ発行体の債券の満期までの期間と利回りの関係を線で示したものであること、右上がりの順イールド、横ばいのフラット、短期金利が長期金利を上回る逆イールドの形の違い、長短金利差（スプレッド）の計算を仮の利回りの数値例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta name="twitter:image" content="https://invest.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む｜しくみ解説｜投資のしっぽ">
+<link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む", "item": "https://invest.pug-o.jp/learn/yield-curve-gyakui.html"}]}</script>
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む", "description": "イールドカーブが、同じ発行体の債券の満期までの期間と利回りの関係を線で示したものであること、右上がりの順イールド、横ばいのフラット、短期金利が長期金利を上回る逆イールドの形の違い、長短金利差（スプレッド）の計算を仮の利回りの数値例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/yield-curve-gyakui.html", "dateModified": "2026-12-13"}</script>
+<body>
+<header class="hb hb--invest">
+<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/news/">ニュース</a>
+      <a href="/zukan/">銘柄図鑑</a>
+      <a href="/learn/">しくみ解説</a>
+      <a href="/tools/">資産管理ツール</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main>
+<div class="wrap">
+<p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む</p>
+<article class="post">
+<p class="post-meta">しくみ解説｜テーマ：金利・経済指標</p>
+<p class="post-meta">最終更新日：2026年12月13日</p>
+<h1 class="post-title">イールドカーブと逆イールドのしくみ｜満期ごとの利回りの並びで、長短金利の差を読む</h1>
+<section class="post-summary">
+<p>イールドカーブは、国債など同じ発行体の債券について、横軸に満期までの期間、縦軸に利回りを取って点を結んだ線です。短期の利回りと長期の利回りのどちらが高いかで線の形が変わり、順イールド、フラット、逆イールドと呼び分けられます。ここでは線の形の意味と、長短金利差の計算方法を確認します。制度内容は2026年12月13日に確認した時点のものです。</p>
+</section>
+<section>
+<h2>イールドカーブは満期と利回りの関係を示す線</h2>
+<p>債券の利回りは満期までの期間によって異なります。1年後に償還される国債と10年後に償還される国債では、利回りが同じとは限りません。期間の短いものから長いものまで利回りを並べて結んだ線がイールドカーブです。発行体が同じ国債で描くことが多く、信用リスクの違いではなく期間の違いによる利回りの差を見るための図です。</p>
+<p>長期の利回りが短期より高い右上がりの形を順イールド、両者がほぼ同じ水準で横ばいの形をフラット、短期の利回りが長期を上回る右下がりの形を逆イールドと呼びます。形は日々変化し、どの期間とどの期間を比べるかで判定が変わる場合もあります。代表的な比べ方として、10年国債利回りから2年国債利回りを引いた長短金利差が使われます。</p>
+<p>長期金利には、将来の短期金利の見通しの平均に、期間の長さに対する上乗せであるタームプレミアムが加わったもの、という整理が一般に使われます。中央銀行が政策金利を引き上げると短期金利が上がりやすく、将来の利下げが見込まれる局面では長期金利が短期ほど上がらないため、線が平らになったり逆転したりする場合があります。これは仕組みの整理であり、将来の金利の動きを決めるものではありません。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>イールドカーブの形の整理（2026年12月13日確認時点）</caption>
+<thead><tr><th>形</th><th>短期と長期の関係</th><th>線の向き</th></tr></thead>
+<tbody>
+<tr><td>順イールド</td><td>長期金利が短期金利より高い</td><td>右上がり</td></tr>
+<tr><td>フラット</td><td>短期金利と長期金利がほぼ同じ</td><td>横ばい</td></tr>
+<tr><td>逆イールド</td><td>短期金利が長期金利より高い</td><td>右下がり</td></tr>
+<tr><td>長短金利差</td><td>10年金利－2年金利などで計算</td><td>プラスなら順イールド側、マイナスなら逆イールド側</td></tr>
+<tr><td>タームプレミアム</td><td>期間の長さに対する利回りの上乗せ部分</td><td>長期金利の構成要素の一つ</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>長短金利差の計算と、形が変わる例</h2>
+<p>長短金利差は、長期金利から短期金利を引いて求めます。差がプラスかマイナスかで、順イールドか逆イールドかの判定が分かれます。差の大きさはパーセント表示のほか、ベーシスポイント（1ベーシスポイント＝0.01％）で示されることがあります。</p>
+<div class="example-box">
+<h3>順イールドと逆イールドの利回り差の計算例</h3>
+<p>数値例：仮の数値例（一般的な説明のための設定）として、2年国債の利回りが0.3％、10年国債の利回りが1.1％の場合、長短金利差は1.1％－0.3％＝0.8％、つまり80ベーシスポイントのプラスで、順イールドの形です。額面100万円で利回りの差を単純に金額へ直すと、100万円×0.8％＝年8,000円の差になります。ただし10年債は価格変動の幅も大きく、途中で売却する場合は価格が変わっている点が異なります。</p>
+<p>別の仮の数値例として、2年国債の利回りが1.2％、10年国債の利回りが0.9％の場合、長短金利差は0.9％－1.2％＝－0.3％、つまりマイナス30ベーシスポイントで逆イールドです。利回りの差を金額に直すと100万円×0.3％＝年3,000円分、短期の方が高い計算です。満期までの期間と価格変動の大きさが異なるため、利回りの高低だけで条件の良し悪しは決まりません。</p>
+</div>
+</section>
+<section>
+<h2>逆イールドが注目される理由と、読み方の注意</h2>
+<p>逆イールドは、短期金利の高さと、将来の金利低下の見込みが同時に表れた形として、経済指標の一つとして注目されることがあります。ただし、形が現れたからといって、その後の景気や金利の動きが一方向に決まるわけではありません。過去の局面との関係は、時期や国によって異なります。</p>
+<p>金融機関の収益構造との関係も説明されることがあります。短期で資金を調達し長期で貸し出す形では、長短金利差が小さいほど利ざやが圧縮される方向に働きます。逆に、順イールドの局面では期間の差による利ざやが確保しやすい構造になります。これは一般的な仕組みの説明であり、個別の金融機関の収益は手数料収入など他の要素でも変わります。</p>
+<p>住宅ローンの固定金利や企業の社債発行の条件は、長期金利の影響を受けます。イールドカーブの形が変わると、期間の選び方による借入コストの差も変わります。債券ファンドでは、保有債券の平均的な残存期間が、金利変動への感応度と関係します。</p>
+<p>イールドカーブを確認する際は、どの発行体の、どの期間の利回りを比べているかをそろえることが重要です。国ごとに政策金利や需給が異なるため、日本と米国のカーブの形は別々に動きます。財務省や日本銀行の公表資料では、国債の期間ごとの利回りが確認できます。</p>
+<p>イールドカーブの形は、短期・中期・長期のどこが動いたかでも変わります。短期金利が上がって線全体の左側が持ち上がる形、長期金利が下がって右側が下がる形など、逆イールドに至る経路は一様ではありません。長短金利差の符号だけでなく、2年、5年、10年、30年といった期間ごとの利回りの水準を並べて見ることで、どの期間の金利が動いたかを確認できます。</p>
+<p>債券の価格は利回りと逆方向に動くため、イールドカーブの変化は保有債券の価格にも関係します。残存期間の長い債券ほど金利変動への感応度が大きく、長期金利の小さな変化でも価格の変化幅は大きくなります。債券ファンドの運用報告書に記載される平均残存期間やデュレーションは、カーブのどの部分の動きに影響を受けやすいかを見る材料になります。</p>
+<p>個人向け国債や定期預金の金利も、期間の長さによって水準が異なります。預金金利は金融機関が設定するもので、国債のイールドカーブそのものではありませんが、期間と金利の関係という考え方は共通しています。満期まで保有する場合と途中で解約・売却する場合では、受け取る金額の決まり方が異なる点もあわせて確認する事項です。</p>
+</section>
+<section>
+<h2>押さえておきたいポイント</h2>
+<p>イールドカーブは満期までの期間と利回りの関係を示す線で、長期が高い順イールド、横ばいのフラット、短期が高い逆イールドという形があります。長短金利差は長期金利から短期金利を引いて計算します。</p>
+<p>本ページは2026年12月13日確認時点の一般的な説明であり、金利や景気の見通しを示すものではありません。利回りの水準は、財務省・日本銀行の公表資料で確認してください。</p>
+<div class="points-box">
+<h3>押さえるポイント</h3>
+<ul>
+<li>イールドカーブは、同じ発行体の債券の満期と利回りの関係を結んだ線です。</li>
+<li>長期金利が短期より高い形が順イールド、短期が高い形が逆イールドです。</li>
+<li>長短金利差は10年金利－2年金利などで計算し、符号で形が判定できます。</li>
+<li>長期金利は将来の短期金利の見通しとタームプレミアムで整理されます。</li>
+<li>逆イールドの形から、その後の景気や金利が一方向に決まるわけではありません。</li>
+</ul>
+</div>
+</section>
+<section class="post-sources">
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.boj.or.jp/" target="_blank" rel="noopener">日本銀行（公式サイト）</a></li>
+<li><a href="https://www.mof.go.jp/" target="_blank" rel="noopener">財務省（公式サイト）</a></li>
+<li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener">金融庁（公式サイト）</a></li>
+</ul>
+<p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
+</section>
+<section class="zukan-related">
+<h2>関連する銘柄図鑑</h2>
+<div class="article-list">
+<a class="article-card" data-recirc="next" href="/zukan/nikkei225.html"><span class="card-body"><span class="article-headline">日経平均株価</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+<a class="article-card" data-recirc="next" href="/zukan/topix.html"><span class="card-body"><span class="article-headline">TOPIX（東証株価指数）</span><span class="article-meta">指数　基準日：2026年12月8日</span></span></a>
+</div>
+</section>
+<section class="zukan-related">
+<h2>関連するしくみ解説</h2>
+<div class="article-list">
+<a class="article-card" href="/learn/kinri-shihyo.html"><span class="card-body"><span class="article-headline">金利と経済指標の見方｜政策金利から暮らしの金利までの伝わり方</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/saiken-rimawari.html"><span class="card-body"><span class="article-headline">債券の利回りと価格の関係｜金利が動くと価格が逆に動く理由</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+<a class="article-card" href="/learn/saiken-shikumi.html"><span class="card-body"><span class="article-headline">債券のしくみ｜利率と利回りの違い、価格が金利と逆に動く理由</span><span class="article-meta">しくみ解説｜テーマ：金利・経済指標</span></span></a>
+</div>
+</section>
+<section class="disclaimer">
+<h2>免責</h2>
+<p>本サイトの情報は、ニュースの要約と公表データの整理を目的としたものであり、特定の銘柄・商品の売買を推奨するものではありません。投資の最終判断は、ご自身の責任において行ってください。</p>
+</section>
+</article>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+<div class="pug-ad-pc"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="9976874312" data-ad-format="autorelaxed"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav">
+      <a href="/search.html">サイト内検索</a>
+      <a href="/about/">このサイトについて</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+  <img class="footer-paguo" src="/images/paguo-slide.png" alt="" aria-hidden="true" width="104" height="104" loading="lazy">
+</footer>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body>
+</html>
