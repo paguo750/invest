@@ -23,7 +23,7 @@
 <meta name="twitter:image:alt" content="信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク｜しくみ解説｜投資のしっぽ">
 <link rel="alternate" type="application/rss+xml" title="投資のしっぽ 新着ニュース" href="https://invest.pug-o.jp/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://invest.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "しくみ解説", "item": "https://invest.pug-o.jp/learn/"}, {"@type": "ListItem", "position": 3, "name": "信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク", "item": "https://invest.pug-o.jp/learn/kabu-gyakuhibu.html"}]}</script>
-<link rel="stylesheet" href="/style.css?v=20261211a">
+<link rel="stylesheet" href="/style.css?v=20261213a">
 <!-- favicon は暫定の流用アイコン。専用アイコンは未決定 -->
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -43,12 +43,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "信用取引の逆日歩と貸株料のしくみ｜空売りのコストが日ごとに積み上がる仕組みとリスク", "description": "制度信用取引で貸株が不足したときに発生する逆日歩（品貸料）の決まり方、買い方の金利や貸株料との違い、空売り保有日数に応じてコストが積み上がる計算を、仮の株価と料率での数値例とあわせて整理します。信用取引は元本を上回る損失が生じ得る取引です。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-gyakuhibu.html", "dateModified": "2026-12-13"}</script>
 <body>
 <header class="hb hb--invest">
-<div class="hb-row1"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
-<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
-      <a href="/news/">ニュース</a>
-      <a href="/zukan/">銘柄図鑑</a>
-      <a href="/learn/">しくみ解説</a>
-      <a href="/tools/">資産管理ツール</a></nav>
+<div class="hb-bar"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/zukan/"><span class="hb-p-full">銘柄図鑑</span><span class="hb-p-short">図鑑</span></a><a href="/learn/"><span class="hb-p-full">しくみ解説</span><span class="hb-p-short">解説</span></a><a href="/tools/"><span class="hb-p-full">資産管理ツール</span><span class="hb-p-short">ツール</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/">トップ</a><a href="/news/">ニュース</a><a href="/zukan/">銘柄図鑑</a><a href="/learn/">しくみ解説</a><a href="/tools/">資産管理ツール</a><a href="/game/">投資人生ゲーム</a></div><div class="hb-panel-sub"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -110,6 +105,16 @@
 <p>逆日歩の公表情報では、銘柄ごとに当日の料率と、過去の料率の推移が確認できます。料率が数日続けて発生している銘柄では、保有日数が延びるほど負担額が積み上がるため、建玉の損益計算では株価の動きによる損益と逆日歩の累計額を並べて確認する形になります。貸株の需給が逼迫した銘柄では、証券会社が新規の売り建てを制限したり、一般信用取引の貸株料を引き上げたりする場合があります。これは、株式の調達コストが上がっている状態を反映した措置です。また、株式分割や配当の権利確定など、企業のコーポレートアクションの前後では貸株の需給が変化し、逆日歩が発生しやすくなる場合があります。信用残高、信用倍率、逆日歩の有無は、いずれも需給の状態を示す公表情報であり、株価の将来の動きを示すものではありません。信用取引の建玉については、保証金の維持率とあわせて、保有コストの累計額を確認することが、損益を正確に把握する手順になります。</p>
 </section>
 <section>
+<!-- pug-adsense-slot-long-mid -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2194126794" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="4066058778" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-long-mid -->
 <h2>押さえておきたいポイント</h2>
 <p>逆日歩は、制度信用取引で貸株が不足したときに売り方が負担する品貸料であり、日ごとに料率が決まって保有日数分だけ積み上がります。買い方では金利が日割りで発生します。</p>
 <p>本ページは2026年12月13日確認時点の制度の一般的な説明であり、特定の銘柄や取引を示すものではありません。信用取引は保証金を上回る損失が生じ得る取引です。料率や条件、リスクの詳細は、日本証券業協会、東京証券取引所、利用する証券会社の公表情報で確認してください。</p>
@@ -145,6 +150,17 @@
 <div class="article-list">
 <a class="article-card" href="/learn/shinyou-torihiki.html"><span class="card-body"><span class="article-headline">信用取引のしくみ｜買いと空売り、保証金と追証、現物取引との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
 <a class="article-card" href="/learn/kabushiki-shikumi.html"><span class="card-body"><span class="article-headline">株式のしくみ｜会社が株を発行する理由と、株主が持つ権利・株価が決まる流れ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<!-- pug-adsense-slot-related-infeed -->
+<div class="pug-ad-related-infeed" style="margin:18px 0;padding:0;box-sizing:border-box;text-align:center;clear:both">
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="3599168226" data-ad-format="fluid" data-ad-layout-key="-6t+ed+2i-1n-4w"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</div>
+<!-- /pug-adsense-slot-related-infeed -->
+
 <a class="article-card" href="/learn/tokutei-koza.html"><span class="card-body"><span class="article-headline">特定口座と源泉徴収のしくみ｜一般口座との違いと、確定申告が要る場合・要らない場合</span><span class="article-meta">しくみ解説｜テーマ：税金・制度</span></span></a>
 </div>
 </section>
