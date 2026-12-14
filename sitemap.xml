@@ -15292,6 +15292,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/hoshino-reit-oct2026-revpar-dec14.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/boj-tankan-dec2026-loan-rate-di70.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/ethereum-etf-outflow-11weeks-dec14.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-average-morning-close-58771-dec14.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/stellavia-first-fund-start-dec14-1200.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
@@ -15427,6 +15452,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/STELLAVIA.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/TOB.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
@@ -15448,6 +15478,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E3%82%A4%E3%83%BC%E3%82%B5%E3%83%AA%E3%82%A2%E3%83%A0.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E3%82%A4%E3%83%BC%E3%82%B5%E3%83%AA%E3%82%A2%E3%83%A0ETF.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
   </url>
@@ -15618,6 +15653,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%89%8D%E5%BC%95%E3%81%91.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
   </url>
