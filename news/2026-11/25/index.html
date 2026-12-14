@@ -55,7 +55,6 @@
 </div>
 <!-- /pug-adsense-slot-top -->
 
-
 <main>
 <div class="wrap">
 <section class="hub-head">
@@ -69,7 +68,6 @@
 <a class="article-card arch-card" href="/news/ny-market-dow-50000.html" data-rank="4" data-order="6"><span class="card-body"><span class="article-headline"><span class="rank-num">3</span> NY市場は高安まちまち　ダウは5万ドル台を回復、ハイテク株は反落</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">株式・指数</span> <span class="tag-mini">S&amp;P500</span> <span class="tag-mini">ドル円</span></span></span></a>
 <a class="article-card arch-card arch-hidden" href="/news/bitcoin-below-60000.html" data-rank="7" data-order="5"><span class="card-body"><span class="article-headline"><span class="rank-num">4</span> ビットコインが6万ドルを割り込む　暗号資産ファンドからの資金流出が重荷に</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">仮想通貨</span> <span class="tag-mini">ビットコイン</span> <span class="tag-mini">イーサリアム</span></span></span></a>
 <a class="article-card arch-card arch-hidden" href="/news/tse-reit-index-1124.html" data-rank="5" data-order="4"><span class="card-body"><span class="article-headline"><span class="rank-num">5</span> 東証REIT指数、24日は1,662.50と小幅に下落　売買代金は401億円</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">不動産・REIT</span> <span class="tag-mini">東証REIT指数</span> <span class="tag-mini">J-REIT</span></span></span></a>
-
 <a class="article-card arch-card arch-hidden" href="/news/jre-50th-results.html" data-rank="6" data-order="3"><span class="card-body"><span class="article-headline"><span class="rank-num">6</span> ジャパンリアルエステイト投資法人、第50期決算を発表　1口当たり分配金は2,561円</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">不動産・REIT</span> <span class="tag-mini">ジャパンリアルエステイト投資法人</span> <span class="tag-mini">J-REIT</span></span></span></a>
 <a class="article-card arch-card arch-hidden" href="/news/boj-takata-neutral-rate.html" data-rank="2" data-order="2"><span class="card-body"><span class="article-headline"><span class="rank-num">7</span> 日銀の高田委員、政策金利を中立金利の中央近くへ「早い段階で」　現在の政策金利は1.25%程度</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">金利・経済指標</span> <span class="tag-mini">日銀</span> <span class="tag-mini">政策金利</span></span></span></a>
 <a class="article-card arch-card arch-hidden" href="/news/gdp-2026q3-negative.html" data-rank="1" data-order="1"><span class="card-body"><span class="article-headline"><span class="rank-num">8</span> 7〜9月期の実質GDPは年率0.1%減　4四半期ぶりのマイナス成長</span><span class="article-meta">2026年11月25日（水）（23時）　<span class="tag-mini">金利・経済指標</span> <span class="tag-mini">GDP</span></span></span></a>
@@ -88,6 +86,8 @@
       if(rn){ rn.textContent=i+1; }
       c.classList.toggle('arch-hidden', !expanded && i>=3);
     });
+    // インフィードは展開時のみ、10件に1枠の位置へ置き直す
+    // （並び替えで広告が固まらないように。Ikeda 2026-12-15）。
     var ads=[].slice.call(box.querySelectorAll('.pug-ad-infeed'));
     ads.forEach(function(ad,i){
       var c=cards[(i+1)*10-1];
@@ -129,9 +129,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </li>
 <!-- /pug-adsense-slot-infeed -->
-
-<li><a href="/">トップ</a></li></ul><details class="more-list"><summary>もっと見る</summary><ul class="archive-list"><li><a href="/news/">投資ニュース一覧</a></li><li><a href="/zukan/">銘柄図鑑</a></li><li><a href="/learn/">しくみ解説</a></li><li><a href="/tools/">資産管理ツール</a></li><li><a href="/game/">投資人生ゲーム</a></li><li><a href="/search.html">サイト内検索</a></li></ul></details>
-</section>
+<li><a href="/">トップ</a></li></ul><details class="more-list"><summary>もっと見る</summary><ul class="archive-list"><li><a href="/news/">投資ニュース一覧</a></li><li><a href="/zukan/">銘柄図鑑</a></li><li><a href="/learn/">しくみ解説</a></li><li><a href="/tools/">資産管理ツール</a></li><li><a href="/game/">投資人生ゲーム</a></li><li><a href="/search.html">サイト内検索</a></li></ul></details></section>
 </div>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
