@@ -15817,6 +15817,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-close-58198-dec15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-close-1708-dec15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/long-term-rate-2570-dec15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-liquidations-660m-dec15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/sekisui-house-reit-distribution-forecast-dec15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
@@ -16203,6 +16228,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E5%9B%BD%E5%9C%9F%E4%BA%A4%E9%80%9A%E7%9C%81.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%A4%A7%E5%BC%95%E3%81%91.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
