@@ -5,7 +5,35 @@
     <link>https://invest.pug-o.jp/news/</link>
     <description>投資関連ニュースの要約と、指数・銘柄の指標を整理するサイト「投資のしっぽ」の更新情報です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:16:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:20:00 +0900</lastBuildDate>
+    <item>
+      <title>NYダウ平均株価とは　12月17日の昼時点で1.82％高の4万8,790ドル、ナスダック総合指数は3.50％高</title>
+      <link>https://invest.pug-o.jp/news/ny-stocks-midday-dec17.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/ny-stocks-midday-dec17.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0900</pubDate>
+      <description>12月17日のニューヨーク株式市場は、半導体関連株を中心とした買いが続き、主要指数がそろって高い水準で推移した。米東部時間午前11時35分時点では、ダウ工業株30種平均が前日比1.82％高の4万8,790ドル、S&amp;P500種指数が2.64％高の7,158、ナスダック総合指数が3.50％高の2万4,270となったと報じられた。エヌビディアは10％を超える上昇となり、ラトニック米商務長官の上院銀行委員</description>
+    </item>
+    <item>
+      <title>ビットコイン価格とは　12月17日に4万6,247ドルまで水準を上げ、24時間の清算額は4億6,200万ドル</title>
+      <link>https://invest.pug-o.jp/news/bitcoin-above-46000-dec17.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/bitcoin-above-46000-dec17.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0900</pubDate>
+      <description>ビットコイン価格は12月17日の取引で一時4万6,247ドルまで水準を上げ、4万6,000ドル台に乗せる場面があったと報じられた。前日の12月16日には4万2,456ドル近辺まで下げる場面があったとされ、高値までの値幅は約9％となった。米東部時間12時5分時点では4万5,900ドル近辺で、24時間比では6％を超える高い水準だったと伝えられている。デリバティブ市場では24時間で合計4億6,200万ド</description>
+    </item>
+    <item>
+      <title>ヒューリックリート投資法人（3295）の分配金とは　2027年2月期予想を1口4,040円へ増額、経常利益予想は58.1億円</title>
+      <link>https://invest.pug-o.jp/news/hulic-reit-distribution-revision-dec17.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/hulic-reit-distribution-revision-dec17.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0900</pubDate>
+      <description>ヒューリックリート投資法人は12月17日の取引終了後、2027年2月期の運用状況の予想修正を発表した。経常利益の予想は従来の52億7,000万円から58億1,000万円へ10.2％引き上げられ、前期の57億5,000万円と比べると1.1％増の見通しとなった。あわせて、1口当たり分配金の予想は従来計画の4,000円から4,040円へ40円増額され、前期実績の4,000円を上回る水準とされた。修正の理</description>
+    </item>
+    <item>
+      <title>米新規失業保険申請件数とは　12月12日までの週は18万1,000件、11月の住宅着工件数は119万1,000戸</title>
+      <link>https://invest.pug-o.jp/news/us-jobless-claims-housing-dec17.html</link>
+      <guid isPermaLink="true">https://invest.pug-o.jp/news/us-jobless-claims-housing-dec17.html</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0900</pubDate>
+      <description>米労働省が12月17日に発表した新規失業保険申請件数は、12月12日までの週で18万1,000件となり、前週から1万4,000件減少した。市場予想の19万5,000件を下回り、2026年の最低水準に並んだと報じられている。4週間移動平均は18万7,000件だった。一方で、複数の州の失業保険システムへのサイバー攻撃により手続きが遅れた可能性が報じられており、労働省の発表自体には手続きの混乱への言及は</description>
+    </item>
     <item>
       <title>NYダウ平均株価の寄り付きとは　12月17日は313ドル80セント高の4万8,230ドル27セント、ナスダックは1.85％高</title>
       <link>https://invest.pug-o.jp/news/ny-dow-open-dec17.html</link>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://invest.pug-o.jp/news/jgb-20y-auction-dec17-bid-cover-373.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0900</pubDate>
       <description>財務省は12月17日、20年利付国債（第198回、表面利率年3.8％）の価格競争入札の結果を公表した。応募額は1兆9,840億円、募入決定額は5,317億円で、募入最低価格は100円あたり103円20銭（募入最高利回り3.525％）、募入平均価格は103円42銭（同3.506％）だった。応札倍率は3.73倍で、前回の3.64倍を上回ったものの、過去12カ月の平均3.95倍は下回ったと報じられている</description>
-    </item>
-    <item>
-      <title>Coinbaseのトークン化ETFとは　BlackRockのiShares参照トークン11銘柄をBaseで12月16日に追加</title>
-      <link>https://invest.pug-o.jp/news/coinbase-tokenized-ishares-etfs-base-dec16.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/coinbase-tokenized-ishares-etfs-base-dec16.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0900</pubDate>
-      <description>米Coinbaseは12月16日、自社のトークン化株式サービス「Coinbase Tokenized Stocks」に、BlackRockのiShares ETFを参照するトークン11銘柄を追加したと発表した。各トークンは、規制下のカストディアン（保管機関）に信託として保有される裏付けのETF持分によって裏付けられるが、トークン自体はiShares ETFの持分ではなく、Coinbaseが発行する</description>
-    </item>
-    <item>
-      <title>Robinhoodの信託銀行申請とは　仮想通貨カストディ向けに米OCCへ12月16日に公表</title>
-      <link>https://invest.pug-o.jp/news/robinhood-national-trust-bank-occ-dec16.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/robinhood-national-trust-bank-occ-dec16.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0900</pubDate>
-      <description>米金融テクノロジー企業のRobinhoodは、米国通貨監督庁（OCC）にナショナル・トラスト・バンクの設立を申請したと12月16日に公表した。ロイターによると、同社の広報担当者は、承認されれば信託銀行が顧客向けに受託者としての仮想通貨カストディ（保管）と、顧客の指示に基づく取引関連サービスを提供すると説明している。申請書類は12月8日付で、OCCの記録では12月9日に受領され、公衆からの意見募集は</description>
-    </item>
-    <item>
-      <title>ユナイテッド・アーバン投資法人（8960）のホテル取得とは　都内の宿泊特化型3物件を計158.3億円で取得へ</title>
-      <link>https://invest.pug-o.jp/news/united-urban-hotel-three-acquisitions-dec15.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/united-urban-hotel-three-acquisitions-dec15.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0900</pubDate>
-      <description>ユナイテッド・アーバン投資法人（8960）は、「ザ・ビー新橋」を含む東京都内の宿泊特化型ホテル3物件の国内不動産信託受益権を取得すると開示した。適時開示の投稿日時は12月15日16時で、3物件の取得額は合計158.3億円と報じられている。売主はスポンサーグループであるみずほ丸紅リースとされている。宿泊特化型ホテルは、宴会場や大型レストランなどを持たず、客室での宿泊を中心に運営する形態のホテルを指す</description>
-    </item>
-    <item>
-      <title>家計の金融資産とは　2026年9月末は2,522兆円で過去最大、前年比8.8％増と日銀が発表</title>
-      <link>https://invest.pug-o.jp/news/boj-flow-of-funds-household-assets-sep2026.html</link>
-      <guid isPermaLink="true">https://invest.pug-o.jp/news/boj-flow-of-funds-household-assets-sep2026.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0900</pubDate>
-      <description>日本銀行が12月17日に発表した2026年7〜9月期の資金循環統計（速報）によると、家計が保有する金融資産の残高は9月末時点で2,522兆円となり、過去最大を更新した。前年同月末と比べた増加率は8.8％で、報道では株価の上昇や少額投資非課税制度（NISA）の利用が残高を押し上げたと説明されている。内訳を見ると、株式等は37.4％増の493兆円、投資信託は26.5％増の194兆円で、いずれも過去最大</description>
     </item>
   </channel>
 </rss>
