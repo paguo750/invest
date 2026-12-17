@@ -1045,3 +1045,8 @@ a{color:#e0c184}
 .zukan-group>h2,.related-tags h2{color:#f0e8d8}
 .article-card .article-headline{color:#f0e8d8}
 }
+.affiliate-box{background:#fdf6e9;color:#333;border:1px solid #e8d9b8;border-radius:12px;padding:16px 18px;margin:24px 0}
+.affiliate-box h2{color:#333;margin:4px 0 8px}
+.affiliate-box p{color:#444}
+.affiliate-box a{color:#8a6a3b;font-weight:700}
+.pr-badge{display:inline-block;background:#8a6a3b;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:2px 8px}
