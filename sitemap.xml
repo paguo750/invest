@@ -16542,6 +16542,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-close-59765-dec17.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-index-close-169140-dec17.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jgb-10y-close-2655-usdjpy-dec17.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-rebound-45000-etf-outflow-dec17.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
@@ -17298,6 +17318,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E8%B3%87%E9%87%91%E3%83%95%E3%83%AD%E3%83%BC.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E8%B3%87%E9%87%91%E6%B5%81%E5%87%BA.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
   </url>
