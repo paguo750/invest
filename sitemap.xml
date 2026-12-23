@@ -17237,11 +17237,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://invest.pug-o.jp/news/crowdfunding-weekly-report-dec20.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://invest.pug-o.jp/news/reit-yield-ranking-dec18.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
@@ -18002,6 +17997,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-morning-close-dec23-60341.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bond-futures-open-dec23-12705.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/anthropic-postquantum-notes-dec22.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/reit-etf-1488-dec23-1130-1788.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
@@ -18503,6 +18518,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E4%BE%A1%E6%A0%BC.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%82%B5%E5%88%B8%E5%85%88%E7%89%A9.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
@@ -19045,5 +19065,10 @@
     <loc>https://invest.pug-o.jp/tags/%E9%A6%96%E9%83%BD%E5%9C%8F.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/crowdfunding-weekly-report-dec20.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
