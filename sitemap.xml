@@ -17977,6 +17977,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-1100-dec23-60542.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-dec23-1030-16167.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec23-1000-47287.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/kamigumi-sanritsu-tob-dec22-3300.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/fukuoka-reit-dec23-1054-187300.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
@@ -18828,6 +18853,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E7%9B%AE%E6%A8%99%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E7%A6%8F%E5%B2%A1%E3%83%AA%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
