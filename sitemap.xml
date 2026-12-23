@@ -18062,6 +18062,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-1500-dec23-60208.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-1500-dec23-16171.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/kurabo-buyback-dec23-tostnet3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/remixpoint-btc-dec22-1073.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/reit-etf-1343-dec23-1454-1871.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
@@ -18503,6 +18528,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E3%83%A9%E3%82%B5%E3%83%BC%E3%83%AB%E3%83%AD%E3%82%B8%E3%83%9D%E3%83%BC%E3%83%88%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
