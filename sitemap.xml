@@ -92,7 +92,7 @@
     <loc>https://invest.pug-o.jp/privacy/</loc>
     <priority>0.3</priority>
   </url>
-<url>
+  <url>
     <loc>https://invest.pug-o.jp/terms/</loc>
     <priority>0.3</priority>
   </url>
@@ -18212,6 +18212,26 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/news/mof-fdi-list-update-dec23.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-open-dec24-60687.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/boj-services-ppi-nov-37.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/mof-securities-flows-dec13-19.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-ethereum-dec24-0900.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
