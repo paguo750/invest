@@ -18281,6 +18281,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-maebike-dec24-60517.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jgb-2y-492-auction-dec24.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-ethereum-dec24-1204.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-reit-etf-1343-dec24-1130.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/birdman-third-party-committee-dec18.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.5</priority>
@@ -18882,6 +18907,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E5%9B%BD%E5%82%B5.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%9B%BD%E5%82%B5%E5%85%A5%E6%9C%AD.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.5</priority>
   </url>
