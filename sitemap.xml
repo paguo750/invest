@@ -18706,6 +18706,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-close-dec25-60245.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/shinmado-kokusai-2y-jan2027-dec25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/housing-starts-nov-dec25-62434.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/xrp-ledger-post-quantum-dec25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/alternabank-id1240-dec25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
@@ -18942,6 +18967,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/USDT.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/XRP.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
