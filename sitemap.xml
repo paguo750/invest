@@ -18581,6 +18581,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec25-1100-60460.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jgb-futures-open-dec25-12691.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/us-stablecoin-final-rule-dec23.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/reit-acquisition-date-dec25-mirai-jmf.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/funds-rizap-operation-start-dec25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
@@ -19262,6 +19287,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E6%8A%95%E8%B3%87%E4%BF%A1%E8%A8%97.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E6%8A%95%E8%B3%87%E6%B3%95%E4%BA%BA%E3%81%BF%E3%82%89%E3%81%84.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
