@@ -18911,6 +18911,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nbi-kyoto-kabin-5hotels-dec25.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/economic-calendar-dec28-31-boj-fomc.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jpysc-public-chain-jan6-dec25.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/tse-prime-turnover-dec25-year-low.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/crowdfunding-principal-loss-subordinate-dec25.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -19057,6 +19082,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/J-REIT.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/JPYSC.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
@@ -19586,6 +19616,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%A3%B2%E8%B2%B7%E4%BB%A3%E9%87%91.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/%E5%A4%89%E5%8B%95%E9%87%91%E5%88%A9.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -20051,6 +20086,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/%E9%95%B7%E6%9C%9F%E9%87%91%E5%88%A9.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -20071,9 +20111,4 @@
     <priority>0.5</priority>
   </url>
 <url><loc>https://invest.pug-o.jp/tags/%E3%83%A9%E3%83%B3%E3%83%89%E3%83%8D%E3%83%83%E3%83%88.html</loc></url>
-  <url>
-    <loc>https://invest.pug-o.jp/news/crowdfunding-weekly-report-dec20.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.7</priority>
-  </url>
 </urlset>
