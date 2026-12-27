@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#16293f">
 <title>指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由｜しくみ解説｜投資のしっぽ</title>
 <meta name="description" content="株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://invest.pug-o.jp/learn/kabu-chumon-shurui.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
@@ -41,7 +42,7 @@
   gtag('config', 'G-669BYPTSKL');
 </script>
 </head>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由", "description": "株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-chumon-shurui.html", "dateModified": "2026-12-13"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由", "description": "株式の注文方法である指値注文、成行注文、逆指値注文について、価格を指定するかどうかで約定価格と約定のしやすさがどう変わるか、価格優先・時間優先の原則、逆指値が証券会社のサービスであること、トリガー後に約定価格がずれる場合を仮の株価の計算例で整理します。制度は2026年12月13日確認時点の内容です。", "image": ["https://invest.pug-o.jp/images/ogp.png"], "author": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "投資のしっぽ", "url": "https://invest.pug-o.jp/"}, "mainEntityOfPage": "https://invest.pug-o.jp/learn/kabu-chumon-shurui.html", "dateModified": "2026-12-27"}</script>
 <body>
 <header class="hb hb--invest">
 <div class="hb-bar"><a class="hb-brand" href="/"><span class="brand-text-only">投資のしっぽ<small>invest.pug-o.jp｜投資のデータと道具</small></span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/zukan/"><span class="hb-p-full">図鑑</span><span class="hb-p-short">図鑑</span></a><a href="/tools/"><span class="hb-p-full">ツール</span><span class="hb-p-short">ツール</span></a><a href="/game/"><span class="hb-p-full">ゲーム</span><span class="hb-p-short">ゲーム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/">トップ</a><a href="/news/">ニュース</a><a href="/zukan/">銘柄図鑑</a><a href="/learn/">しくみ解説</a><a href="/tools/">資産管理ツール</a><a href="/game/">投資人生ゲーム</a></div><div class="hb-panel-sub"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></div></nav></div></details></div>
@@ -62,7 +63,7 @@
 <p class="crumbs"><a href="/">トップ</a> ＞ <a href="/learn/">しくみ解説</a> ＞ 指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由</p>
 <article class="post">
 <p class="post-meta">しくみ解説｜テーマ：株式・指数</p>
-<p class="post-meta">最終更新日：2026年12月13日</p>
+<p class="post-meta">最終更新日：2026年12月27日</p>
 <h1 class="post-title">指値・成行・逆指値のしくみ｜株式の注文方法で約定価格と約定のしやすさが変わる理由</h1>
 <section class="post-summary">
 <p>株式の注文方法の基本は、価格を指定する指値注文と、価格を指定しない成行注文です。これに、条件価格に達したら注文を発動する逆指値注文が、証券会社のサービスとして加わります。注文方法によって、約定価格がどこまで確定しているかと、約定のしやすさが変わります。ここでは3つの注文方法の仕組みと、価格が決まる原則を確認します。内容は2026年12月13日に確認した時点のものです。</p>
@@ -105,6 +106,23 @@
 <p>注文を出す前に、注文方法、有効期限、執行条件の組み合わせを確認することで、想定と異なる約定の形を避ける材料になります。</p>
 </section>
 <section>
+<h2>2026年12月27日追記：年末の注文は注文日・約定日・受渡日を分けて確認する</h2>
+<p>明日2026年12月28日（月）は、国内株式の普通取引で年内受渡しになる約定の最終日です。受渡しは原則として約定日の2営業日後なので、12月28日に約定した分は12月30日（水）に受渡しとなり、12月29日に約定した分は2027年1月4日（月）、大納会の12月30日に約定した分は2027年1月5日（火）に受渡しとなります。東京証券取引所は12月31日から2027年1月3日まで休業し、2027年の大発会は1月4日です（日本取引所グループ公表、2026年12月27日確認）。</p>
+<p>注文方法との関係では、指値注文や逆指値注文を出した日と、実際に約定する日がずれる場合がある点が重要です。12月28日中に出した注文でも、その日に約定しなければ年内受渡しにはなりません。有効期限を複数日に設定した注文が12月29日以降に約定すれば、受渡しは2027年になります。成行注文も、値幅制限や売買停止などの条件で約定しない場合があるため、注文を出したこと自体では約定日は確定しません。</p>
+<p>12月31日を基準日とする配当・株主優待では、権利付最終日は12月28日、権利落ち日は12月29日です。権利の有無は注文日ではなく、基準日までに受渡しが済む約定かどうかで決まります。注文画面では、注文方法に加えて有効期限、約定の有無、受渡日を分けて確認する項目になります。単元未満株、PTS、海外株式、投資信託では締切や受渡しの扱いが異なる場合があるため、利用する証券会社の年末年始案内で確認してください。</p>
+<div class="zukan-table-wrap">
+<table class="data-table">
+<caption>2026年末の国内株式・普通取引の約定日と受渡日（2026年12月27日確認）</caption>
+<thead><tr><th>約定日</th><th>受渡日</th><th>年内受渡しか</th></tr></thead>
+<tbody>
+<tr><td>2026年12月28日（月）</td><td>2026年12月30日（水）</td><td>年内</td></tr>
+<tr><td>2026年12月29日（火）</td><td>2027年1月4日（月）</td><td>年明け</td></tr>
+<tr><td>2026年12月30日（水）・大納会</td><td>2027年1月5日（火）</td><td>年明け</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
 <h2>押さえておきたいポイント</h2>
 <p>指値注文は約定価格の上限・下限を確定させる代わりに約定しない場合があり、成行注文は約定を優先させる代わりに約定価格が確定しません。逆指値注文は条件価格で発動する証券会社のサービスで、約定価格が条件価格と一致するとは限りません。</p>
 <p>本ページは2026年12月13日確認時点の一般的な説明であり、特定の注文方法を示すものではありません。注文の条件やサービスの仕様は、利用する証券会社と日本取引所グループの公表情報で確認してください。</p>
@@ -125,6 +143,7 @@
 <li><a href="https://www.jpx.co.jp/glossary/ka/107.html" target="_blank" rel="noopener">日本取引所グループ（JPX）「用語集：逆指値注文」</a></li>
 <li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）公式サイト</a></li>
 <li><a href="https://www.jsda.or.jp/" target="_blank" rel="noopener">日本証券業協会 公式サイト</a></li>
+<li><a href="https://www.jpx.co.jp/" target="_blank" rel="noopener">日本取引所グループ（JPX）「2026年大納会・2027年大発会について」・営業時間／休業日一覧（2026年12月27日確認）</a></li>
 </ul>
 <p class="muted">本文の図解・表・数値例は、出典の公表情報をもとにこのサイトで独自に組み立てたものです。数値例は一般的な説明のための仮の設定で、実在の商品・銘柄の数値ではありません。</p>
 </section>
@@ -153,6 +172,8 @@
 
 <a class="article-card" href="/learn/shinyou-torihiki.html"><span class="card-body"><span class="article-headline">信用取引のしくみ｜買いと空売り、保証金と追証、現物取引との違い</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
 <a class="article-card" href="/learn/ita-joho-kehai.html"><span class="card-body"><span class="article-headline">板情報・気配値の見方｜買い気配と売り気配、スプレッドと注文の優先順位のしくみ</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/kabushiki-yutai.html"><span class="card-body"><span class="article-headline">株主優待のしくみ｜権利確定日と配当との違い、優待利回りの計算</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
+<a class="article-card" href="/learn/haitou-rimawari.html"><span class="card-body"><span class="article-headline">配当利回りの見方｜計算方法と数字が動く理由</span><span class="article-meta">しくみ解説｜テーマ：株式・指数</span></span></a>
 </div>
 </section>
 <section class="affiliate-box"><p><span class="pr-badge">PR（広告）</span></p><!-- pug-adsense-slot-long-mid -->
@@ -188,7 +209,7 @@
     <nav class="footer-nav">
       <a href="/search.html">サイト内検索</a>
       <a href="/about/">このサイトについて</a>
-      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/privacy/">プライバシーポリシー</a>／<a href="/terms/">利用規約</a>
       <a href="/contact/">お問い合わせ</a>
     </nav>
   </div>
