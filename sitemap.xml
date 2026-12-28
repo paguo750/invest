@@ -19221,6 +19221,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec28-1245-60079.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-dec28-1300-16223.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec28-morning-48800.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/mlit-real-estate-price-index-sep2026.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
@@ -19727,6 +19747,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E4%B8%8D%E5%8B%95%E7%94%A3%E3%83%BBREIT.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E4%B8%8D%E5%8B%95%E7%94%A3%E4%BE%A1%E6%A0%BC%E6%8C%87%E6%95%B0.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
