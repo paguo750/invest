@@ -19691,6 +19691,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/us-stocks-dec29-close-50455.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-dec30-7h-16276.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec30-7h-48081.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/one-etf-tse-reit-2556-dec29-1825.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/levechy-crowdfunding-dec29-26390.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
@@ -20302,6 +20327,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E5%84%9F%E9%82%84.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E5%84%9F%E9%82%84%E5%AE%9F%E7%B8%BE.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
