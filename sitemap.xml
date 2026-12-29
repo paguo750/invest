@@ -19456,6 +19456,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec29-915-60440.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/usdjpy-dec29-10am-16265.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/metaplanet-wallet-7832btc-dec28.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/gold-dec29-914-3601.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%9B%BD%E5%82%B5.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
@@ -19937,6 +19957,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E3%83%9F%E3%83%A9%E3%83%AA%E3%82%BF.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E3%83%A1%E3%82%BF%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
