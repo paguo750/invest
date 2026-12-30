@@ -19861,6 +19861,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/nikkei-dec30-1400-60958.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/boj-loan-data-correction-dec30.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/bitcoin-dec30-1407-48200.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/jreit-yield-dec21-55.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/camel-permit-number-augen-dec29.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
@@ -20997,6 +21022,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E8%B2%A1%E5%8B%99%E7%9C%81.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E8%B2%B8%E5%87%BA%E9%87%91%E5%88%A9.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
