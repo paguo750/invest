@@ -20191,6 +20191,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/land-price-survey-2026-national.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/china-nonmanufacturing-pmi-dec-50-0.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/zec-dash-dec31-coindesk.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/hang-seng-close-dec31-annual.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -20477,6 +20497,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/XRP.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/Zcash.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
@@ -20787,6 +20812,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E4%B8%AD%E5%9B%BD.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E4%B8%AD%E5%9B%BDPMI.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
