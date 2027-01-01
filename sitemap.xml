@@ -20406,6 +20406,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/news/jpx-2026-annual-trading-reit.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/boj-etf-sales-pace-january-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/kodomo-nisa-january-2027-start.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/news/upbit-usdgo-popcat-turbo-listing.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/10%E5%B9%B4%E5%82%B5%E5%88%A9%E5%9B%9E%E3%82%8A.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -20621,6 +20641,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://invest.pug-o.jp/tags/REIT.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://invest.pug-o.jp/tags/REIT%20ETF.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -20712,6 +20737,11 @@
   </url>
   <url>
     <loc>https://invest.pug-o.jp/tags/%E3%81%84%E3%81%A1%E3%81%94%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%88.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://invest.pug-o.jp/tags/%E3%81%93%E3%81%A9%E3%82%82NISA.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
